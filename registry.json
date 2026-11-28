@@ -873,7 +873,17 @@
         "commit": "f6b5478b0a82aca594f74e895707d14bd6bbe1e0"
       },
       "committedAt": "2026-11-28T17:32:14+01:00",
-      "note": "protocol seal: the protocol and every pre-registered input published in full here; units, keys and results private until reveal"
+      "note": "protocol seal: the protocol and every pre-registered input published in full here; units, keys and results private until reveal",
+      "amendments": [
+        {
+          "number": 1,
+          "file": "docs/AMENDMENT-1.md",
+          "commit": "6cb10707637432d36ba095ab16021522f08191bc",
+          "sha256": "18ace6c7136aed880cfc8eb56646bf8444100a35a3c1fb57220b8fa8989e3cbd",
+          "committedAt": "2026-11-28T23:58:21+01:00",
+          "note": "qwen3.8-27b reviews Claude's entries; the review sample's four judges are claude-opus-5-5 instead of claude-fable-5-2"
+        }
+      ]
     }
   ]
 }
