@@ -9,15 +9,15 @@ import re
 
 from .paths import norm
 
-LABELS = ("must-fire", "must-not-fire", "clean", "not-applicable", "score-band")
-SINGLE_CONCEPT_LABELS = ("must-fire", "must-not-fire", "not-applicable")
+LABELS = ("must-fire", "must-not-fire", "clean", "not-applicable", "score-band", "withdrawn")
+SINGLE_CONCEPT_LABELS = ("must-fire", "must-not-fire", "not-applicable", "withdrawn")
 TOP_KEYS = {"$schema", "schema", "schemaVersion", "repo", "keyVersion", "languages", "theme", "lineTolerance", "entries"}
 ENTRY_KEYS = {"id", "label", "concept", "concepts", "cwe", "file", "lines", "commit", "subject", "band", "rationale",
               "scannerHints"}
-SCHEMA_VERSIONS = ("1.0", "1.1", "1.2")
+SCHEMA_VERSIONS = ("1.0", "1.1", "1.2", "1.3")
 COMMIT_RE = re.compile(r"^[0-9a-fA-F]{7,40}$")
-COMMIT_LABELS = ("must-fire", "must-not-fire")
-SUBJECT_LABELS = ("must-fire", "must-not-fire", "clean")
+COMMIT_LABELS = ("must-fire", "must-not-fire", "withdrawn")
+SUBJECT_LABELS = ("must-fire", "must-not-fire", "clean", "withdrawn")
 CONCEPT_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CWE_RE = re.compile(r"^CWE-[0-9]+$")
 REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
@@ -231,6 +231,10 @@ def validate_key(key, taxonomy=None):
 
     for i, e in enumerate(entries):
         p += _check_entry(i, e)
+    if key.get("schemaVersion") in ("1.0", "1.1", "1.2"):
+        for i, e in enumerate(entries):
+            if isinstance(e, dict) and e.get("label") == "withdrawn":
+                p.append(f"entries[{i}]: label 'withdrawn' needs schemaVersion 1.3 (contract 1.10)")
 
     seen = {}
     for i, e in enumerate(entries):

@@ -22,7 +22,8 @@
       "enum": [
         "1.0",
         "1.1",
-        "1.2"
+        "1.2",
+        "1.3"
       ]
     },
     "repo": {
@@ -80,7 +81,8 @@
             "must-not-fire",
             "clean",
             "not-applicable",
-            "score-band"
+            "score-band",
+            "withdrawn"
           ]
         },
         "concept": {
@@ -134,7 +136,7 @@
           "type": "string",
           "minLength": 1,
           "pattern": "\\S",
-          "description": "Contract 1.2: what the entry is about when a scanner reports it without a site — a package id (NuGet/npm/…) or a framework moniker such as net6.0. Besides matching on its site, the entry matches a result of its concept that has no location or is located in a dependency manifest when the subject occurs in the result's message as a whole token, case-insensitive. Only on must-fire / must-not-fire / clean."
+          "description": "Contract 1.2: what the entry is about when a scanner reports it without a site \u2014 a package id (NuGet/npm/\u2026) or a framework moniker such as net6.0. Besides matching on its site, the entry matches a result of its concept that has no location or is located in a dependency manifest when the subject occurs in the result's message as a whole token, case-insensitive. Only on must-fire / must-not-fire / clean."
         },
         "band": {
           "type": "array",
@@ -186,7 +188,8 @@
                 "enum": [
                   "must-fire",
                   "must-not-fire",
-                  "not-applicable"
+                  "not-applicable",
+                  "withdrawn"
                 ]
               }
             },
