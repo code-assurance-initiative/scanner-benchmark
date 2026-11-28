@@ -250,8 +250,7 @@
       "kind": "finding",
       "description": "A non-cryptographic PRNG generating keys, tokens, salts or identifiers that must be unguessable.",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
@@ -275,6 +274,7 @@
       "kind": "finding",
       "description": "A state-changing or data-returning endpoint reachable without an authorization check.",
       "dimensions": [
+        "AXA1",
         "C2",
         "D29"
       ]
@@ -309,7 +309,6 @@
       "kind": "finding",
       "description": "TLS/X.509 validation disabled or replaced by a check that accepts invalid certificates.",
       "dimensions": [
-        "C1",
         "D29",
         "S1"
       ]
@@ -322,8 +321,7 @@
       "kind": "finding",
       "description": "JWT/security-token validation that skips signature verification or expiry/lifetime validation.",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
@@ -356,6 +354,7 @@
       "kind": "finding",
       "description": "Personal data, credentials or tokens reaching a log or console sink.",
       "dimensions": [
+        "D29",
         "D32"
       ]
     },
@@ -367,6 +366,7 @@
       "kind": "finding",
       "description": "Personal data or secrets placed in a URL, path or query string.",
       "dimensions": [
+        "D29",
         "D32"
       ]
     },
@@ -378,6 +378,7 @@
       "kind": "finding",
       "description": "Personal data or tokens persisted in localStorage/sessionStorage/IndexedDB or non-HttpOnly cookies.",
       "dimensions": [
+        "D29",
         "D32"
       ]
     },
@@ -389,8 +390,7 @@
       "kind": "finding",
       "description": "A password, secret, payment-card number or card verification value written into the claims of a signed but unencrypted token (JWT), where every holder of the token can read it.",
       "dimensions": [
-        "D29",
-        "D32"
+        "D29"
       ]
     },
     {
@@ -401,6 +401,7 @@
       "kind": "finding",
       "description": "An integer length read from an untrusted stream/reader used for an allocation or bulk read without an upper bound.",
       "dimensions": [
+        "D29",
         "X15"
       ]
     },
@@ -412,6 +413,7 @@
       "kind": "finding",
       "description": "A recursive walk over a caller-supplied document (JSON/XML tree) with no depth limit.",
       "dimensions": [
+        "D29",
         "X17"
       ]
     },
@@ -433,7 +435,9 @@
       "family": "security",
       "kind": "finding",
       "description": "Pipeline secrets made available to untrusted code: privileged triggers that build fork code, secrets passed to third-party steps or promoted to job-wide environment.",
-      "dimensions": []
+      "dimensions": [
+        "D29"
+      ]
     },
     {
       "id": "secret-in-process-arguments",
@@ -453,7 +457,9 @@
       "family": "security",
       "kind": "finding",
       "description": "A CI workflow or job runs with the platform's default (often write-all) automatic token, or grants it scopes wider than its steps use, so any compromised step inherits write access to code, releases or packages.",
-      "dimensions": []
+      "dimensions": [
+        "D29"
+      ]
     },
     {
       "id": "unpinned-ci-action",
@@ -474,6 +480,7 @@
       "kind": "finding",
       "description": "curl|sh, Invoke-WebRequest|iex or an unverified installer download in build scripts, Dockerfiles or CI.",
       "dimensions": [
+        "D29",
         "D31"
       ]
     },
@@ -484,7 +491,9 @@
       "family": "security",
       "kind": "finding",
       "description": "A page includes a script or stylesheet from a third-party origin (CDN, analytics, widget host) without a Subresource Integrity hash, so whatever that origin serves executes with the page's privileges.",
-      "dimensions": []
+      "dimensions": [
+        "D29"
+      ]
     },
     {
       "id": "container-excessive-privilege",
@@ -907,6 +916,7 @@
       "kind": "posture",
       "description": "HTTPS redirection / HSTS or an explicit TLS-terminating proxy configuration.",
       "dimensions": [
+        "AXH1",
         "C1",
         "S1"
       ]
@@ -920,6 +930,7 @@
       "description": "An authentication or session cookie issued without the Secure flag (and/or HttpOnly / SameSite).",
       "dimensions": [
         "AXK1",
+        "D29",
         "S1"
       ]
     },
@@ -1040,9 +1051,7 @@
       "family": "compliance",
       "kind": "judged",
       "description": "Which source types carry genuine personal data (as opposed to fictional/test/config values).",
-      "dimensions": [
-        "D32"
-      ]
+      "dimensions": []
     },
     {
       "id": "environment-separation",
@@ -1098,7 +1107,8 @@
       "description": "A class with too many lines or members that concentrates unrelated responsibilities.",
       "matchScope": "file",
       "dimensions": [
-        "D3"
+        "D3",
+        "D6"
       ]
     },
     {
@@ -1211,6 +1221,7 @@
       "kind": "finding",
       "description": "A branch, case label or conditional-compilation region that can never execute.",
       "dimensions": [
+        "D17",
         "IC1",
         "X12"
       ]
@@ -1299,9 +1310,7 @@
       "family": "codehealth",
       "kind": "finding",
       "description": "An asynchronous operation (promise, task, future) is started and then neither awaited, returned, kept nor given a failure handler, so its failure is never observed (an unhandled rejection) and its completion is not ordered with the code that follows it; includes async callbacks handed to APIs that ignore what the callback returns (forEach, a Promise executor).",
-      "dimensions": [
-        "X1"
-      ]
+      "dimensions": []
     },
     {
       "id": "missing-cancellation-propagation",
@@ -2297,7 +2306,6 @@
       "kind": "posture",
       "description": "Benchmarks exist (BenchmarkDotNet, tinybench …), track allocations and run in CI.",
       "dimensions": [
-        "P3",
         "PF1"
       ]
     },
@@ -2426,7 +2434,8 @@
       "description": "Inputs, selects, textareas and buttons without an associated label or accessible name (WCAG 1.3.1, 4.1.2).",
       "matchScope": "element",
       "dimensions": [
-        "AC2"
+        "AC2",
+        "AXR1"
       ]
     },
     {
@@ -2438,7 +2447,8 @@
       "description": "Missing lang/title/main landmark, skipped heading levels, zoom-disabling viewport, untitled iframe, meta refresh.",
       "matchScope": "element",
       "dimensions": [
-        "AC3"
+        "AC3",
+        "AXR1"
       ]
     },
     {
@@ -2462,7 +2472,8 @@
       "description": "Invalid/abstract roles, missing required ARIA state, aria-hidden on focusable elements (WCAG 4.1.2).",
       "matchScope": "element",
       "dimensions": [
-        "AC5"
+        "AC5",
+        "AXR1"
       ]
     },
     {
@@ -2473,7 +2484,8 @@
       "kind": "finding",
       "description": "Umbrella of focus-outline-removed and motion-without-reduced-motion (their `parent`). As a concept of its own: insufficient text contrast, and any visual or motion hazard no child names.",
       "dimensions": [
-        "AC6"
+        "AC6",
+        "AXR1"
       ]
     },
     {
@@ -2485,7 +2497,8 @@
       "description": "A style removes the focus outline (outline: none / 0) of focusable elements without providing a visible replacement focus style, so a keyboard user cannot see where focus is (WCAG 2.4.7).",
       "parent": "visual-and-motion-safety",
       "dimensions": [
-        "AC6"
+        "AC6",
+        "AXR1"
       ]
     },
     {
@@ -2509,7 +2522,9 @@
       "kind": "finding",
       "description": "A validation error message is shown next to a field but is not tied to it (no aria-describedby / aria-errormessage, no aria-invalid, no live region), so assistive technology does not announce which field is wrong or why (WCAG 3.3.1, 1.3.1).",
       "matchScope": "element",
-      "dimensions": []
+      "dimensions": [
+        "AXR1"
+      ]
     },
     {
       "id": "modal-focus-not-managed",
@@ -2712,7 +2727,6 @@
       "kind": "finding",
       "description": "The server decides WHO the caller is, or WHAT role it has, from a value the client sends and the server never verifies: an unsigned cookie holding a user id or an admin flag, a header, a hidden form field, a query parameter or a body field naming the acting user. Anyone can set the value, so anyone can be anyone. It differs from `missing-authorization` (there IS an identity check, but its input is forgeable) and from `missing-ownership-check` (there the identity is genuine and the RECORD is not scoped to it). A signed or server-side session value is not this concept.",
       "dimensions": [
-        "C2",
         "D29"
       ]
     },
@@ -2724,7 +2738,8 @@
       "kind": "finding",
       "description": "An authenticated caller reads, changes or deletes a record named by an identifier the caller supplies (a path id, a query or body field), and nothing scopes the record to the caller: the lookup is by id alone and no comparison of the record's owner with the caller's genuine identity decides the response. The caller is signed in — that is what separates it from `missing-authorization` — but may act on everyone's records. The site is the lookup or write that uses the caller's id unscoped.",
       "dimensions": [
-        "C2"
+        "C2",
+        "D29"
       ]
     },
     {
@@ -2747,8 +2762,7 @@
       "kind": "finding",
       "description": "A request that changes state is authenticated only by credentials the browser attaches on its own (a session cookie, basic auth) and the server checks no anti-forgery token, origin or equivalent, so another site can make the victim's browser send it. The site is the handler, or the framework set-up that disables or omits the protection (`site: file` where there is no single line).",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
@@ -2792,8 +2806,7 @@
       "kind": "finding",
       "description": "After a successful login the application keeps the session identifier the browser arrived with, instead of issuing a new one, so an attacker who planted that identifier before login holds the authenticated session afterwards.",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
@@ -2826,8 +2839,7 @@
       "kind": "finding",
       "description": "A session or authentication token is issued with no idle or absolute lifetime (no maxAge / expires, no server-side expiry), so it stays valid until an explicit logout, and one captured once, or left open on a shared machine, stays usable indefinitely. The site is the session or token configuration that omits it.",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
@@ -2871,8 +2883,7 @@
       "kind": "finding",
       "description": "The same symmetric key, with a fixed or repeated IV or nonce, is used both to mint a security value (an authentication token, a signature) and to encrypt values a user can choose and read back, so the user obtains the ciphertext of any plaintext — including a valid token for another identity.",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
@@ -2884,6 +2895,7 @@
       "description": "A field holding high-sensitivity data (a national identity number, payment card, bank account) or a secret that proves identity on its own (a TOTP seed, a recovery code, an API secret) is written to the store in plaintext, not encrypted under a key held outside that store, so read access to the store or its backups is enough to read it or impersonate the account. The repository-wide posture \"no encryption of stored personal data anywhere\" is the suite concept `data-encryption-controls`; this concept is one named field the documentation says is left unprotected. Passwords are `insufficient-password-hashing`.",
       "dimensions": [
         "C1",
+        "D29",
         "D32"
       ]
     },
@@ -2895,8 +2907,7 @@
       "kind": "finding",
       "description": "A template engine's or serializer's automatic output encoding is turned off for the whole application (template autoescape set to false, HTML-entity escaping in JSON disabled), so every output the framework would have encoded is written raw. The site is the setting. Each sink that then writes untrusted text into markup is `cross-site-scripting` on its own.",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
@@ -2940,8 +2951,7 @@
       "kind": "finding",
       "description": "The application turns on its framework's debug mode (Flask/Werkzeug `debug=True`, `app.debug`, Django `DEBUG = True`, a developer exception page) in code or configuration the shipped entry point uses, so error responses carry stack traces, settings and locals and, with Werkzeug, an interactive console that runs code. The site is the statement that enables it; a value read from the environment with a false default is not this concept.",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
@@ -2952,7 +2962,7 @@
       "kind": "finding",
       "description": "The application sends a Content-Security-Policy whose script directives do not restrict which scripts run: they allowlist hosts that serve arbitrary user-supplied content (public CDNs for npm/GitHub files, paste sites), allow `'unsafe-inline'` or `'unsafe-eval'`, or use a nonce that is constant rather than fresh per response, so an injected script runs although a policy is present. A missing policy is `security-response-headers`.",
       "dimensions": [
-        "S1"
+        "D29"
       ]
     },
     {
@@ -2974,7 +2984,8 @@
       "kind": "finding",
       "description": "A handler performs a security-relevant action — a successful or failed sign-in, a password or role change, a lockout — and completes it without writing any audit record, so the event can be neither detected nor reconstructed. The site is the branch with no logging call. Logging that exists but is incomplete is this concept only where the documentation names the missing event.",
       "dimensions": [
-        "C3"
+        "C3",
+        "D29"
       ]
     },
     {
@@ -2984,7 +2995,9 @@
       "family": "security",
       "kind": "finding",
       "description": "A business value from the request — a quantity, price, rating, coupon, date, balance or step — is used without the range or consistency check the business rule needs (negative quantities, a zero-star rating the UI forbids, an expired coupon), so the caller obtains an outcome the rule excludes. Used in K only where the application's documentation names the missing check; it is never a catch-all for \"input not validated\".",
-      "dimensions": []
+      "dimensions": [
+        "D29"
+      ]
     },
     {
       "id": "exposed-directory-listing",
@@ -3060,8 +3073,7 @@
       "kind": "finding",
       "description": "A secret value (a MAC tag, signature, token, password verifier) is compared with caller-supplied input by a routine whose running time depends on how much of the input matches — a byte loop that returns at the first difference, a plain string equality — so repeated timing measurements reveal the secret piece by piece. A comparison made for authentication values (`MessageDigest.isEqual`, `CryptographicOperations.FixedTimeEquals`, `crypto.timingSafeEqual`, `hmac.compare_digest`) is not this concept.",
       "dimensions": [
-        "D29",
-        "S1"
+        "D29"
       ]
     },
     {
