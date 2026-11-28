@@ -1,0 +1,3359 @@
+dimension	language	applies	yes_votes	votes	doubts
+AC1	C#	no	0	5	Left out. The page names Razor views, but by the rules markup in a server-side template is an HTML cell, not a C# cell. | Razor view markup counts as HTML, not C#. | Razor views are server-side templates, so they count as HTML cells, not C# cells. | Razor views are counted as HTML cells, not C# cell
+AC1	F#	no	0	5	
+AC1	Visual Basic .NET	no	0	5	
+AC1	Java	no	0	5	
+AC1	Kotlin	no	0	5	
+AC1	Scala	no	0	5	
+AC1	Python	no	0	5	
+AC1	PHP	no	0	5	
+AC1	Ruby	no	0	5	
+AC1	Elixir	no	0	5	
+AC1	Erlang	no	0	5	
+AC1	Go	no	0	5	
+AC1	Swift	no	0	5	
+AC1	Objective-C	no	0	5	
+AC1	Dart	no	0	5	
+AC1	Rust	no	0	5	
+AC1	JavaScript	yes	5	5	Included because the page names JSX, TSX, Vue and Svelte component files. | Included for markup in JSX and Vue or Svelte components, which the page names. Plain DOM-building script is not read, since content added at run time is not seen. | Included because the page names markup inside UI components
+AC1	TypeScript	yes	5	5	Included because the page names TSX and component files. | Included for TSX markup, which the page names. Plain DOM-building script is not read. | Included because the page names TSX component markup.
+AC1	HTML	yes	5	5	
+AC1	CSS	no	1	5	Left out. The page reads styles only to find hidden elements. Every unit is an HTML element, so CSS is an input to the reading and not code that is judged. | The page says styles matter only where they hide an element. The dimension's units are markup elements, so CSS is only a modifier, not an appl
+AC1	C	no	0	5	
+AC1	C++	no	0	5	
+AC1	R	no	0	5	
+AC2	C#	yes	5	5	Included because the page covers markup 'in any language' built by HTML builder calls or string literals, for example Blazor's RenderTreeBuilder. Razor markup itself is an HTML cell.
+AC2	F#	yes	5	5	Included via HTML builder libraries such as Giraffe ViewEngine or Feliz/Fable, and HTML string literals.
+AC2	Visual Basic .NET	yes	5	5	Included because VB.NET has XML literals and string literals that can hold HTML. | Included because the page covers HTML builders and string literals in any language (for example XML literals or TagBuilder). | Included through XML literals and HTML strings, which can build markup. This is uncommon t
+AC2	Java	yes	5	5	Included via HTML builder libraries such as j2html or Vaadin element APIs, and HTML string literals. JSP and Thymeleaf markup are HTML cells.
+AC2	Kotlin	yes	5	5	Included via kotlinx.html and Compose HTML builders.
+AC2	Scala	yes	5	5	Included via Scalatags and Laminar element builders.
+AC2	Python	yes	5	5	Included via HTML builders (dominate, htpy) and HTML string literals. Jinja markup is an HTML cell.
+AC2	PHP	yes	5	5	Included because HTML is commonly echoed as string literals in PHP code. Blade and Twig markup are HTML cells.
+AC2	Ruby	yes	5	5	Included via Phlex and Arbre builders and HTML string literals. ERB and Haml are HTML cells.
+AC2	Elixir	yes	5	5	Included via Phoenix tag helpers and inline markup in code. HEEx markup is an HTML cell.
+AC2	Erlang	yes	5	5	Markup in string literals or iolists is possible, but uncommon. | Included because the page covers markup built by code in any language (for example Nitrogen). Uncommon. | Included through HTML builders and string literals (for example Nitrogen). This is uncommon. | Included under 'in any language' 
+AC2	Go	yes	5	5	Included via builders such as gomponents and HTML string literals. Go templates are HTML cells.
+AC2	Swift	yes	5	5	HTML builder libraries and string literals exist (for example server-side Swift), but they are less common. | Included because the page covers HTML builder libraries in any language (for example Vapor or Plot DSLs). | Included through server-side HTML builders and string literals (for example Vapor 
+AC2	Objective-C	yes	5	5	HTML written as string literals is possible (for example for web views), but uncommon for a web UI. | Included because the page covers markup built by code or written as string literals in any language. Web UI markup in Objective-C is rare. | Included because HTML can be written as string literals i
+AC2	Dart	yes	5	5	Included through DOM factory calls and markup strings in Dart web code. Flutter widgets are not HTML markup. | Included via dart:html or package:web DOM factory calls and Jaspr. Flutter widgets are not HTML markup.
+AC2	Rust	yes	5	5	Included via Yew, Leptos and Dioxus markup macros and element builders.
+AC2	JavaScript	yes	5	5	
+AC2	TypeScript	yes	5	5	
+AC2	HTML	yes	5	5	
+AC2	CSS	no	0	5	Left out. The page covers markup only. Styles are not mentioned as an input or a target. | Left out. The page covers markup in any language. CSS holds no form fields, buttons or links, so it has no units. | Styles only decide whether an element is hidden. CSS holds no markup units, so it is excluded
+AC2	C	yes	5	5	The page says 'in any language and however the source writes it', including HTML string literals and builder calls. C can hold HTML strings (for example in CGI), but this is rare in practice. | Included because the page covers markup built by code or written as string literals in any language. Web U
+AC2	C++	yes	5	5	Same as C. HTML in string literals is possible but uncommon. | Included because the page covers markup built by code or written as string literals in any language. Web UI markup in C++ is uncommon (for example Wt or Emscripten DOM calls). | Included only through HTML string literals or builder calls
+AC2	R	yes	5	5	Included because Shiny and htmltools build HTML elements through calls in code, which the page names. | Included through HTML builder calls such as Shiny or htmltools tags. | Included via Shiny and htmltools tag builder calls (tags$input and similar).
+AC3	C#	no	0	5	Left out. Razor markup is an HTML cell under the rules. Script-built and code-built markup is out of scope, apart from framework title and viewport exports, which the page shows with JS/TS route modules. | Razor markup is an HTML cell, not a C# cell, so C# is left out. | Razor and Blazor markup coun
+AC3	F#	no	0	5	
+AC3	Visual Basic .NET	no	0	5	Left out. VB XML literals are markup written in code, but the page gives no such example.
+AC3	Java	no	0	5	
+AC3	Kotlin	no	0	5	Left out. HTML builder DSLs (kotlinx.html) build elements in code, which is closer to the out-of-scope element-by-element building than to markup.
+AC3	Scala	no	0	5	Left out. Scala XML literals are markup written in code, but the page gives no such example.
+AC3	Python	no	0	5	Left out. Code-declared title or viewport is given only with a route-module example, which is typically JS or TS.
+AC3	PHP	no	0	5	
+AC3	Ruby	no	0	5	
+AC3	Elixir	no	0	5	HEEx templates count as HTML cells. A framework declaring the page title in code is named with a JS/TS-style route module as the example, so Elixir is left out. | Excluded: HEEx markup inside .ex files is a template, so it is an HTML cell, not an Elixir cell.
+AC3	Erlang	no	0	5	
+AC3	Go	no	0	5	
+AC3	Swift	no	0	5	
+AC3	Objective-C	no	0	5	
+AC3	Dart	no	0	5	Excluded: element building in code is out of scope ('built element by element at runtime').
+AC3	Rust	no	0	5	Left out. Macro markup such as Leptos or Yew could be read as 'component files that hold markup', but the page names only JSX/TSX, Vue, Svelte and Razor. | Left out. Markup-like macros (Yew html!, Leptos view!) could be read as markup written as markup, but the examples name only HTML, JSX/TSX, Vue,
+AC3	JavaScript	yes	5	5	Applies through the JSX markup the page names and through route modules that declare a title or viewport in code.
+AC3	TypeScript	yes	5	5	Applies through the TSX markup the page names and through route modules that declare a title or viewport in code.
+AC3	HTML	yes	5	5	
+AC3	CSS	no	0	5	Left out. The page reads stylesheet rules only to find hidden markup. No checkpoint is a CSS unit. | Left out. The page is about markup structure only. | Left out because CSS holds no checkpoints. Stylesheet rules only remove hidden markup from the population.
+AC3	C	no	0	5	
+AC3	C++	no	0	5	
+AC3	R	no	0	5	
+AC4	C#	no	0	5	Left out. The page names Razor components and views, but by the rules their markup is an HTML cell. | Razor views and components are HTML cells, so C# is left out. | Razor views and components hold markup, but under the rules that markup is an HTML cell, not a C# cell. | Excluded: Razor component ma
+AC4	F#	no	0	5	
+AC4	Visual Basic .NET	no	0	5	
+AC4	Java	no	0	5	
+AC4	Kotlin	no	0	5	
+AC4	Scala	no	0	5	
+AC4	Python	no	0	5	
+AC4	PHP	no	0	5	
+AC4	Ruby	no	0	5	
+AC4	Elixir	no	0	5	
+AC4	Erlang	no	0	5	
+AC4	Go	no	0	5	
+AC4	Swift	no	0	5	
+AC4	Objective-C	no	0	5	
+AC4	Dart	no	0	5	
+AC4	Rust	no	0	5	Left out. Markup macros in Rust UI frameworks are not among the named forms (HTML, JSX/TSX, Vue, Svelte, Razor).
+AC4	JavaScript	yes	5	5	Applies only through the JSX markup the page names. | Included because the page names JSX and single-file components as markup it reads.
+AC4	TypeScript	yes	5	5	Applies only through the TSX markup the page names.
+AC4	HTML	yes	5	5	
+AC4	CSS	yes	5	5	
+AC4	C	no	0	5	
+AC4	C++	no	0	5	
+AC4	R	no	0	5	
+AC5	C#	no	0	5	Excluded. Razor component and view markup counts as an HTML cell, not a cell of the C# host language. | Razor components are HTML cells, so C# is left out. | Razor markup counts as an HTML cell, not a C# cell. | Razor components and views are named, but their markup counts as an HTML cell, not a C# 
+AC5	F#	no	0	5	
+AC5	Visual Basic .NET	no	0	5	
+AC5	Java	no	0	5	
+AC5	Kotlin	no	0	5	
+AC5	Scala	no	0	5	
+AC5	Python	no	0	5	
+AC5	PHP	no	0	5	
+AC5	Ruby	no	0	5	
+AC5	Elixir	no	0	5	
+AC5	Erlang	no	0	5	
+AC5	Go	no	0	5	
+AC5	Swift	no	0	5	
+AC5	Objective-C	no	0	5	
+AC5	Dart	no	0	5	
+AC5	Rust	no	0	5	Left out. 'Any file kind that holds it' might reach markup macros in Rust, but the examples name only HTML, JSX/TSX, Vue, Svelte, Razor and templates.
+AC5	JavaScript	yes	5	5	Applies only through the JSX markup the page names. | The page names JSX and Vue/Svelte single-file components as markup forms. That markup is written in JavaScript files, so it counts as a JavaScript cell as well as an HTML cell.
+AC5	TypeScript	yes	5	5	Applies only through the TSX markup the page names. | The page names TSX and single-file components, so markup written in TypeScript code is also a TypeScript cell.
+AC5	HTML	yes	5	5	
+AC5	CSS	no	0	5	Excluded. The page reads only markup. Class-based hiding uses styles only to decide scope; it does not judge CSS code. | Left out. The page reads styles only to decide whether an element is rendered; the ARIA units are in markup. | Styles only decide which elements count as hidden (population scope)
+AC5	C	no	0	5	
+AC5	C++	no	0	5	
+AC5	R	no	0	5	
+AC6	C#	no	0	5	Excluded. Razor view markup and styles are HTML and CSS cells, not C# cells. | Razor views are server-side templates, so their markup counts as HTML, not C#. | Blazor or Razor code could in principle start motion, but 'script code' for web UI reads as browser JavaScript or TypeScript, so C# is left 
+AC6	F#	no	0	5	
+AC6	Visual Basic .NET	no	0	5	
+AC6	Java	no	0	5	
+AC6	Kotlin	no	0	5	
+AC6	Scala	no	0	5	
+AC6	Python	no	0	5	
+AC6	PHP	no	0	5	Markup in PHP templates is counted as HTML, not PHP.
+AC6	Ruby	no	0	5	
+AC6	Elixir	no	0	5	
+AC6	Erlang	no	0	5	
+AC6	Go	no	0	5	
+AC6	Swift	no	0	5	
+AC6	Objective-C	no	0	5	
+AC6	Dart	no	0	5	Excluded. Script code that starts motion or reads the reduced-motion preference is read in a web UI context, which the rules tie to JavaScript and TypeScript; the page does not name Dart. | Dart can drive web UI motion through dart:html, but the page's script-code clause reads as browser script (JS/
+AC6	Rust	no	0	5	
+AC6	JavaScript	yes	5	5	Applies through JSX, CSS-in-JS, and script that starts motion or reads the reduced-motion preference. | This is included through JSX and component markup, CSS-in-JS, and script code that starts motion or reads the reduced-motion preference.
+AC6	TypeScript	yes	5	5	Applies through TSX, CSS-in-JS, and script that starts motion or reads the reduced-motion preference. | This is included the same way: TSX, CSS-in-JS, and script code that starts motion.
+AC6	HTML	yes	5	5	
+AC6	CSS	yes	5	5	
+AC6	C	no	0	5	
+AC6	C++	no	0	5	
+AC6	R	no	0	5	
+AX1	C#	yes	5	5	
+AX1	F#	yes	5	5	Not named on the page, but it can use the .NET service container. | Not named, but F# can use the .NET service container. | Not named, but it can use the .NET service container with its lifetimes. | Can use the .NET service container, which has lifetimes, though idiomatic F# often avoids containers.
+AX1	Visual Basic .NET	yes	5	5	Not named on the page, but it can use the .NET service container. | Not named, but VB.NET can use the .NET service container. | Not named, but it can use the .NET service container with its lifetimes. | Can use the .NET service container, which has lifetimes. | Visual Basic .NET can use the .NET ser
+AX1	Java	yes	5	5	
+AX1	Kotlin	yes	5	5	
+AX1	Scala	yes	5	5	
+AX1	Python	yes	5	5	
+AX1	PHP	yes	5	5	
+AX1	Ruby	yes	5	5	
+AX1	Elixir	no	0	5	Excluded. Process-based design rarely uses lifetime DI containers. | Excluded. A process-based design does not normally use lifetime DI containers. | Excluded: no common DI container with service lifetimes. A home-made container is possible but unusual. | Excluded: there is no common DI container wi
+AX1	Erlang	no	0	5	Excluded. Process-based design rarely uses lifetime DI containers. | Excluded. A process-based design does not normally use lifetime DI containers. | Excluded: no common DI container with service lifetimes. | Excluded for the same reason as Elixir. | Erlang is excluded for the same reason as Elixir.
+AX1	Go	yes	5	5	Common containers (dig/fx/wire) are mostly singleton-only. Included because a container the repository writes for itself also counts. | Not named. Containers such as samber/do and dig exist, and some offer transient lifetimes. | Not named. Containers such as samber/do or dig exist, and some offer mo
+AX1	Swift	yes	5	5	
+AX1	Objective-C	yes	5	5	The Typhoon container offers singleton and prototype scopes. | Not named. Typhoon gives singleton and prototype scopes. | Not named. Typhoon offers singleton and prototype scopes. | Typhoon offers singleton and prototype scopes. | The Typhoon container gives services prototype and singleton scopes.
+AX1	Dart	yes	5	5	
+AX1	Rust	yes	5	5	Containers with lifetimes exist (for example shaku), and hand-written containers count. | Not named. Containers such as shaku have singleton and provider lifetimes. | Not named. Containers such as shaku offer singleton and per-resolution provider components. | Containers with lifetimes exist (for ex
+AX1	JavaScript	yes	5	5	
+AX1	TypeScript	yes	5	5	
+AX1	HTML	no	0	5	
+AX1	CSS	no	0	5	
+AX1	C	no	0	5	Excluded. There are no idiomatic DI containers with service lifetimes. | Excluded. There is no common lifetime-aware container, although a self-written one would count. | Excluded: no lifetime-based DI containers in common use. | Excluded: there are no lifetime-scoped DI containers in practice. | C 
+AX1	C++	yes	5	5	Containers with lifetime scopes exist (for example Boost.DI), and hand-written containers count. | Not named. Boost.DI offers singleton and unique scopes. | Not named. Boost.DI has singleton and unique scopes. | Boost.DI has singleton and unique scopes; such containers are uncommon. | Boost.DI has s
+AX1	R	no	0	5	Excluded. There are no idiomatic DI containers with service lifetimes. | Excluded. There is no common lifetime-aware DI container. | Excluded: no lifetime-based DI containers in common use. | Excluded: there are no lifetime-scoped DI containers in practice. | R is excluded because it has no establis
+AX2	C#	yes	5	5	
+AX2	F#	yes	5	5	Applies, except F# compiled to JavaScript (Fable), which the page excludes. | Applies except when compiled to JavaScript (for example with Fable). | Applies, except F# compiled to JavaScript (Fable), which the page excludes. | It applies except when compiled to JavaScript (for example with Fable), w
+AX2	Visual Basic .NET	yes	5	5	Applies as a shared-memory language. It is reported as not measured, not as not applicable. | The page says the dimension applies to it, but the result is reported as not measured. | A shared-memory language with no counted-instance definition, so not measured rather than not applicable. It still ap
+AX2	Java	yes	5	5	
+AX2	Kotlin	yes	5	5	
+AX2	Scala	yes	5	5	
+AX2	Python	yes	5	5	
+AX2	PHP	no	0	5	
+AX2	Ruby	yes	5	5	
+AX2	Elixir	no	0	5	
+AX2	Erlang	no	0	5	
+AX2	Go	yes	5	5	
+AX2	Swift	yes	5	5	
+AX2	Objective-C	yes	5	5	Applies as a shared-memory language. It is reported as not measured, not as not applicable. | The page says the dimension applies to it, but the result is reported as not measured. | Not measured rather than not applicable, per the page. It still applies. | The page has no counted-instance definitio
+AX2	Dart	no	0	5	
+AX2	Rust	no	0	5	
+AX2	JavaScript	no	0	5	
+AX2	TypeScript	no	0	5	
+AX2	HTML	no	0	5	
+AX2	CSS	no	0	5	
+AX2	C	yes	5	5	Applies as a shared-memory language. It is reported as not measured, not as not applicable. | The page says the dimension applies to it, but the result is reported as not measured. | Not measured rather than not applicable, per the page. It still applies. | The page has no counted-instance definitio
+AX2	C++	yes	5	5	Applies as a shared-memory language. It is reported as not measured, not as not applicable. | The page says the dimension applies to it, but the result is reported as not measured. | Not measured rather than not applicable, per the page. It still applies. | The page has no counted-instance definitio
+AX2	R	no	0	5	Excluded. R is essentially single-threaded, and its parallelism is mostly process-based, with no shared mutable memory between concurrent callers. | Excluded. R is essentially single-threaded and has no shared-memory concurrent callers in normal use. | Excluded: R is single-threaded, and its paralle
+AX3	C#	yes	5	5	
+AX3	F#	yes	5	5	
+AX3	Visual Basic .NET	yes	5	5	
+AX3	Java	yes	5	5	
+AX3	Kotlin	yes	5	5	
+AX3	Scala	yes	5	5	
+AX3	Python	yes	5	5	
+AX3	PHP	yes	5	5	
+AX3	Ruby	yes	5	5	
+AX3	Elixir	yes	5	5	
+AX3	Erlang	yes	5	5	
+AX3	Go	yes	5	5	
+AX3	Swift	yes	5	5	
+AX3	Objective-C	yes	5	5	Covered through the Xcode, Tuist or XcodeGen targets the page lists, not through a language-specific manifest. | Included through Xcode targets. | Covered through Xcode, Tuist or XcodeGen targets. | Covered through the Xcode, Tuist and XcodeGen targets the page names.
+AX3	Dart	yes	5	5	
+AX3	Rust	yes	5	5	
+AX3	JavaScript	yes	5	5	
+AX3	TypeScript	yes	5	5	
+AX3	HTML	no	0	5	Excluded. Markup has no build that declares projects and references between them. | Excluded: markup has no build that declares projects and the references between them. | Excluded. Markup has no build that declares projects and the references between them. | Excluded. HTML is markup, and no build d
+AX3	CSS	no	0	5	Excluded. Styles have no build that declares projects and references between them. | Excluded: styles have no build that declares projects and the references between them. | Excluded. Styles have no build that declares projects and the references between them. | Excluded. CSS is a style language, an
+AX3	C	yes	5	5	Covered through CMake or Bazel targets. | Included through CMake or Bazel targets. | Covered through CMake or Bazel targets. | Covered through the CMake and Bazel targets the page names.
+AX3	C++	yes	5	5	Included through CMake or Bazel targets. | Covered through the CMake and Bazel targets the page names.
+AX3	R	yes	5	5	Not among the page's examples. R packages do declare themselves and their dependencies in a DESCRIPTION file, so R meets the stated condition of a build that declares modules and references between them. | Not named, but R packages declare dependencies between packages in their DESCRIPTION files. | 
+AX4	C#	yes	5	5	
+AX4	F#	yes	5	5	
+AX4	Visual Basic .NET	yes	5	5	
+AX4	Java	yes	5	5	
+AX4	Kotlin	yes	5	5	
+AX4	Scala	yes	5	5	
+AX4	Python	yes	5	5	
+AX4	PHP	yes	5	5	
+AX4	Ruby	yes	5	5	
+AX4	Elixir	yes	5	5	
+AX4	Erlang	yes	5	5	
+AX4	Go	yes	5	5	
+AX4	Swift	yes	5	5	
+AX4	Objective-C	yes	5	5	
+AX4	Dart	yes	5	5	
+AX4	Rust	yes	5	5	
+AX4	JavaScript	yes	5	5	
+AX4	TypeScript	yes	5	5	
+AX4	HTML	yes	5	5	The module-level check says 'any language' with no exclusion, so markup is included by rule. In practice, layer-named modules of pure markup with import links are unlikely. | The module-edge part says 'any language' with no exclusion, so markup is included. In practice HTML has few module imports or
+AX4	CSS	yes	5	5	The module-level check says 'any language' with no exclusion, so styles are included by rule. In practice, layer-named modules of pure styles with import links are unlikely. | The module-edge part says 'any language' with no exclusion, so styles are included. In practice CSS has few module imports o
+AX4	C	yes	5	5	Covered by the module-edge part. C has no namespaces or packages, so the folder-layer part does not apply.
+AX4	C++	yes	5	5	
+AX4	R	yes	5	5	Covered by the module-edge part. R has no namespaces or packages in the page's sense, so the folder-layer part likely does not apply.
+AX5	C#	yes	5	5	
+AX5	F#	yes	5	5	
+AX5	Visual Basic .NET	yes	5	5	Included under the recognised-styles part as well as the project-based parts, since its types are declared in namespaces.
+AX5	Java	yes	5	5	
+AX5	Kotlin	yes	5	5	
+AX5	Scala	yes	5	5	
+AX5	Python	yes	5	5	Included. Python classes sit in modules and packages, which act as namespaces. | Python declares classes inside modules and packages, which count as the equivalent of namespaces. Included. | Classes in modules and packages count as types in a namespace equivalent. | Included. Classes live in modules
+AX5	PHP	yes	5	5	
+AX5	Ruby	yes	5	5	Included. Classes are nested in modules, which act as namespaces.
+AX5	Elixir	yes	5	5	Elixir modules nest, which counts as module nesting. Included. | Declares structs and protocols inside nested modules. Module nesting counts as the equivalent. | Included. Modules, structs and nested module names act as namespaces.
+AX5	Erlang	no	2	5	Excluded. Erlang declares modules, but in a flat namespace with no nesting or package equivalent. | Erlang declares modules, but its module namespace is flat. Included because the page lists modules as types. | Modules are a flat namespace. Types and records live in modules, so a module is read as t
+AX5	Go	yes	5	5	Structs and interfaces in packages with import paths fit the description. | Included. Structs and interfaces are declared in packages with import paths.
+AX5	Swift	yes	5	5	Included. Types are declared in modules, which serve as namespaces.
+AX5	Objective-C	no	0	5	Excluded. Objective-C declares classes and protocols but has no namespaces; it uses name prefixes instead. | Objective-C declares classes but has no namespaces, only name prefixes. Excluded. | Declares classes but has no namespaces or equivalent (it uses one global namespace with name prefixes), so 
+AX5	Dart	yes	5	5	Included. Types are declared in libraries reached by import paths.
+AX5	Rust	yes	5	5	
+AX5	JavaScript	yes	5	5	Included. JavaScript declares classes, and ES module import paths act as the namespace equivalent. | JavaScript declares classes inside ES modules, which arguably act as import paths. Included on that reading. | Has classes, and ES modules give import paths. That counts as the namespace equivalent, 
+AX5	TypeScript	yes	5	5	
+AX5	HTML	no	0	5	
+AX5	CSS	no	0	5	
+AX5	C	no	0	5	Excluded. C declares structs and enums but has no namespace or package equivalent. | C declares structs but has no namespaces. Excluded. | Has structs but no namespaces or equivalent, so it is excluded. | It has structs and enums, but no namespaces or equivalent, so I excluded it. | Left out. Struct
+AX5	C++	yes	5	5	
+AX5	R	no	1	5	Included. R declares classes (S4/R5) and packages provide namespaces, but its type system is unusual. | R's class systems and package namespaces are weak equivalents of declared types in namespaces. Excluded. | Its class systems (S4/R5) are not organised in namespaces the way the page describes, so 
+AX6	C#	yes	5	5	
+AX6	F#	yes	5	5	
+AX6	Visual Basic .NET	no	0	5	
+AX6	Java	yes	5	5	
+AX6	Kotlin	yes	5	5	
+AX6	Scala	yes	5	5	
+AX6	Python	yes	5	5	
+AX6	PHP	yes	5	5	
+AX6	Ruby	yes	5	5	
+AX6	Elixir	no	0	5	
+AX6	Erlang	yes	5	5	
+AX6	Go	yes	5	5	
+AX6	Swift	yes	5	5	
+AX6	Objective-C	no	0	5	
+AX6	Dart	yes	5	5	
+AX6	Rust	yes	5	5	
+AX6	JavaScript	no	0	5	Excluded. It counts toward the covered share, but the page says it cannot declare a contract and that a JavaScript-only repository is 'not applicable'. | JavaScript counts toward the covered share, but the page says it cannot declare a contract and holds nothing to judge. Excluded. | It counts towar
+AX6	TypeScript	yes	5	5	
+AX6	HTML	no	0	5	
+AX6	CSS	no	0	5	
+AX6	C	no	0	5	
+AX6	C++	no	0	5	
+AX6	R	no	0	5	
+AX7	C#	yes	5	5	
+AX7	F#	yes	5	5	
+AX7	Visual Basic .NET	yes	5	5	
+AX7	Java	yes	5	5	
+AX7	Kotlin	yes	5	5	
+AX7	Scala	yes	5	5	
+AX7	Python	yes	5	5	
+AX7	PHP	yes	5	5	
+AX7	Ruby	yes	5	5	
+AX7	Elixir	yes	5	5	
+AX7	Erlang	yes	5	5	
+AX7	Go	yes	5	5	
+AX7	Swift	yes	5	5	
+AX7	Objective-C	yes	5	5	
+AX7	Dart	yes	5	5	
+AX7	Rust	yes	5	5	
+AX7	JavaScript	yes	5	5	
+AX7	TypeScript	yes	5	5	
+AX7	HTML	yes	5	5	The page says 'Any language' and does not exclude markup, so HTML is included. However, HTML declares no types, functions or constants, so in practice it has no referencing units or foreign symbols. | The page says 'any language' with no exclusion, so markup is included. HTML has no types or symbols
+AX7	CSS	yes	5	5	The page says 'Any language' and does not exclude styles, so CSS is included. However, CSS declares no types or functions that could form cross-slice couplings. | The page says 'any language' with no exclusion, so styles are included. CSS has no types or symbols to act as referencing units. | The pa
+AX7	C	yes	5	5	
+AX7	C++	yes	5	5	
+AX7	R	yes	5	5	R is included under 'any language'. Vertical-slice organisation with cross-slice symbol references is uncommon in R repositories. | Included under 'any language'. Code outside any type gives R one referencing unit per file.
+AX8	C#	yes	5	5	
+AX8	F#	yes	5	5	
+AX8	Visual Basic .NET	yes	5	5	
+AX8	Java	yes	5	5	
+AX8	Kotlin	yes	5	5	
+AX8	Scala	yes	5	5	
+AX8	Python	yes	5	5	
+AX8	PHP	yes	5	5	
+AX8	Ruby	yes	5	5	
+AX8	Elixir	yes	5	5	
+AX8	Erlang	yes	5	5	
+AX8	Go	yes	5	5	
+AX8	Swift	yes	5	5	
+AX8	Objective-C	yes	5	5	Modules come from Xcode targets or CocoaPods and Swift Package Manager declarations, so it is included.
+AX8	Dart	yes	5	5	
+AX8	Rust	yes	5	5	
+AX8	JavaScript	yes	5	5	
+AX8	TypeScript	yes	5	5	
+AX8	HTML	no	0	5	Excluded. HTML has no build or package system that declares modules, and pages linking to each other do not form production and test modules that reference one another. | Excluded. The page is about modules that a build or package system declares, or components formed by source imports, with product
+AX8	CSS	no	0	5	Excluded. CSS @import can link stylesheets, but CSS has no module or test-project structure in the sense this page means. | Excluded. CSS @import links stylesheets, but stylesheets are not modules with production/test projects in the page's sense. | @import exists, but CSS is not split into declared
+AX8	C	yes	5	5	Included. C has no module system of its own, but build systems declare modules (for example CMake or Make targets and libraries), and the page's fallback rule (components formed by layout and includes) also covers C. | Included. C has no language-level module system, but build targets (CMake, Make) 
+AX8	C++	yes	5	5	Included. C++ has no native package system, but build systems such as CMake or Make targets declare modules that reference one another. | Included. C++ has no native package system, but build targets or the source layout of headers and includes form the modules.
+AX8	R	yes	5	5	Included. R packages and their DESCRIPTION dependencies form modules.
+AX9	C#	yes	5	5	
+AX9	F#	yes	5	5	
+AX9	Visual Basic .NET	yes	5	5	
+AX9	Java	yes	5	5	
+AX9	Kotlin	yes	5	5	
+AX9	Scala	yes	5	5	
+AX9	Python	yes	5	5	
+AX9	PHP	yes	5	5	
+AX9	Ruby	yes	5	5	
+AX9	Elixir	yes	5	5	
+AX9	Erlang	yes	5	5	
+AX9	Go	yes	5	5	
+AX9	Swift	yes	5	5	
+AX9	Objective-C	yes	5	5	
+AX9	Dart	yes	5	5	
+AX9	Rust	yes	5	5	
+AX9	JavaScript	yes	5	5	
+AX9	TypeScript	yes	5	5	
+AX9	HTML	no	0	5	
+AX9	CSS	no	0	5	
+AX9	C	yes	5	5	
+AX9	C++	yes	5	5	
+AX9	R	yes	5	5	
+AX10	C#	yes	5	5	
+AX10	F#	yes	5	5	
+AX10	Visual Basic .NET	yes	5	5	
+AX10	Java	yes	5	5	
+AX10	Kotlin	yes	5	5	
+AX10	Scala	yes	5	5	
+AX10	Python	yes	5	5	
+AX10	PHP	yes	5	5	
+AX10	Ruby	yes	5	5	
+AX10	Elixir	yes	5	5	The production-lines list is not shown, so I assumed this general-purpose language is on it.
+AX10	Erlang	yes	5	5	The production-lines list is not shown, so I assumed this general-purpose language is on it. | Included. The production-lines list is not shown on this page, so Erlang is assumed to be on it.
+AX10	Go	yes	5	5	
+AX10	Swift	yes	5	5	
+AX10	Objective-C	yes	5	5	Assumed to be on the production-lines list (version 1), which is referenced but not shown on the page. | Included. The production-lines list is not shown on this page, so Objective-C is assumed to be on it.
+AX10	Dart	yes	5	5	
+AX10	Rust	yes	5	5	
+AX10	JavaScript	yes	5	5	
+AX10	TypeScript	yes	5	5	
+AX10	HTML	no	0	5	
+AX10	CSS	no	0	5	
+AX10	C	yes	5	5	
+AX10	C++	yes	5	5	
+AX10	R	yes	5	5	Included, but uncertain. R is mainly a statistical language, and the production-lines list in production-code.md is not shown here, so it is unclear whether R counts as general-purpose and appears on that list. | The page limits scope to general-purpose programming languages on a production-lines li
+AXA1	C#	yes	5	5	
+AXA1	F#	yes	5	5	
+AXA1	Visual Basic .NET	yes	5	5	
+AXA1	Java	yes	5	5	
+AXA1	Kotlin	yes	5	5	
+AXA1	Scala	yes	5	5	
+AXA1	Python	yes	5	5	
+AXA1	PHP	yes	5	5	
+AXA1	Ruby	yes	5	5	
+AXA1	Elixir	yes	5	5	
+AXA1	Erlang	yes	5	5	
+AXA1	Go	yes	5	5	
+AXA1	Swift	yes	5	5	
+AXA1	Objective-C	yes	5	5	Included because servers can be written in it (for example GCDWebServer), though this is uncommon. | HTTP servers in Objective-C are uncommon but possible, so it is included. | Included. An HTTP server is possible in Objective-C, though it is uncommon. | A server can be written in Objective-C (for e
+AXA1	Dart	yes	5	5	
+AXA1	Rust	yes	5	5	
+AXA1	JavaScript	yes	5	5	
+AXA1	TypeScript	yes	5	5	
+AXA1	HTML	no	2	5	The page says 'Any language', but it reads a running app's HTTP status codes and applies to no file kind. Under the boundary rule it covers only languages an HTTP server can be written in. HTML cannot serve, so it is excluded. | The page says 'Any language', which includes markup. HTML cannot itself
+AXA1	CSS	no	2	5	Excluded for the same reason as HTML: a stylesheet cannot be a running HTTP application. | 'Any language' includes styles, but CSS alone cannot form an application that serves screens with logged-in sessions. Included literally. | Excluded for the same reason as HTML: stylesheets do not produce HTTP
+AXA1	C	yes	5	5	
+AXA1	C++	yes	5	5	
+AXA1	R	yes	5	5	Included because R can serve HTTP with plumber, Shiny or httpuv, though this is less common. | R can serve screens over HTTP (for example Shiny or plumber), so it is included. | Included, because R web apps such as Shiny or Plumber can serve screens over HTTP with login sessions. | R can serve scree
+AXB1	C#	yes	5	5	
+AXB1	F#	yes	5	5	
+AXB1	Visual Basic .NET	yes	5	5	
+AXB1	Java	yes	5	5	
+AXB1	Kotlin	yes	5	5	
+AXB1	Scala	yes	5	5	
+AXB1	Python	yes	5	5	
+AXB1	PHP	yes	5	5	
+AXB1	Ruby	yes	5	5	
+AXB1	Elixir	yes	5	5	
+AXB1	Erlang	yes	5	5	
+AXB1	Go	yes	5	5	
+AXB1	Swift	yes	5	5	
+AXB1	Objective-C	yes	5	5	
+AXB1	Dart	yes	5	5	
+AXB1	Rust	yes	5	5	
+AXB1	JavaScript	yes	5	5	
+AXB1	TypeScript	yes	5	5	
+AXB1	HTML	yes	5	5	The page says 'Any language' and reads boot declarations, not source, so markup is included. A pure-markup repository may simply count as not measured. | The page says 'Any language' and does not exclude markup, so HTML is included. It reads boot declarations, not source code.
+AXB1	CSS	yes	5	5	The page says 'Any language', so styles are included, though a styles-only repository rarely has an application. | The page says 'Any language' and does not exclude styles, so CSS is included. It reads boot declarations, not source code.
+AXB1	C	yes	5	5	
+AXB1	C++	yes	5	5	
+AXB1	R	yes	5	5	
+AXB2	C#	yes	5	5	
+AXB2	F#	yes	5	5	
+AXB2	Visual Basic .NET	yes	5	5	
+AXB2	Java	yes	5	5	
+AXB2	Kotlin	yes	5	5	
+AXB2	Scala	yes	5	5	
+AXB2	Python	yes	5	5	
+AXB2	PHP	yes	5	5	
+AXB2	Ruby	yes	5	5	
+AXB2	Elixir	yes	5	5	
+AXB2	Erlang	yes	5	5	
+AXB2	Go	yes	5	5	
+AXB2	Swift	yes	5	5	
+AXB2	Objective-C	yes	5	5	
+AXB2	Dart	yes	5	5	
+AXB2	Rust	yes	5	5	
+AXB2	JavaScript	yes	5	5	
+AXB2	TypeScript	yes	5	5	
+AXB2	HTML	yes	5	5	The page says 'Any language', so markup is included. A repository's code in HTML is booted only through some declared mechanism, such as a container serving static files. | The page says 'Any language' and reads declared boot and test-framework declarations, so markup is included by the 'any languag
+AXB2	CSS	yes	5	5	The page says 'Any language', so styles are included. CSS cannot boot by itself and is only served as part of an application. | Same reason as HTML: styles are included by the 'any language' rule. | The page says 'Any language' with no exclusion. It reads boot declarations and test-framework declara
+AXB2	C	yes	5	5	
+AXB2	C++	yes	5	5	
+AXB2	R	yes	5	5	
+AXH1	C#	yes	5	5	
+AXH1	F#	yes	5	5	
+AXH1	Visual Basic .NET	yes	5	5	
+AXH1	Java	yes	5	5	
+AXH1	Kotlin	yes	5	5	
+AXH1	Scala	yes	5	5	
+AXH1	Python	yes	5	5	
+AXH1	PHP	yes	5	5	
+AXH1	Ruby	yes	5	5	
+AXH1	Elixir	yes	5	5	
+AXH1	Erlang	yes	5	5	
+AXH1	Go	yes	5	5	
+AXH1	Swift	yes	5	5	
+AXH1	Objective-C	yes	5	5	Included because Objective-C HTTP servers are possible, though uncommon. | Objective-C can host an HTTP server (for example GCDWebServer), so it is included. It is uncommon for web services. | Included. An HTTP server is possible in Objective-C, though it is uncommon. | A server can be written in Ob
+AXH1	Dart	yes	5	5	
+AXH1	Rust	yes	5	5	
+AXH1	JavaScript	yes	5	5	
+AXH1	TypeScript	yes	5	5	
+AXH1	HTML	no	0	5	The headers are read from the response that delivers the HTML document, but the server sets them, not the markup. The page also excludes static markup shown without a server. Excluded under the boundary rule. | The page says 'Any language', but it reads the HTTP responses of a running server. Under 
+AXH1	CSS	no	0	5	Sub-resource responses are explicitly out of scope, and CSS cannot write a server. Excluded. | The page says 'Any language', but it reads the HTTP responses of a running server. Under the boundary rule, it applies to languages in which a server can be written. Styles cannot be one, so CSS is exclude
+AXH1	C	yes	5	5	
+AXH1	C++	yes	5	5	
+AXH1	R	yes	5	5	Included because R can run HTTP servers (plumber, Shiny). | R can serve HTTP (Shiny, plumber), so it is included. It is an uncommon choice for web servers. | Included, because R can serve pages over HTTP through Shiny or Plumber. | R can serve pages over HTTP (Shiny, plumber), so it is included. | R
+AXI1	C#	yes	5	5	
+AXI1	F#	yes	5	5	
+AXI1	Visual Basic .NET	yes	5	5	
+AXI1	Java	yes	5	5	
+AXI1	Kotlin	yes	5	5	
+AXI1	Scala	yes	5	5	
+AXI1	Python	yes	5	5	
+AXI1	PHP	yes	5	5	
+AXI1	Ruby	yes	5	5	
+AXI1	Elixir	yes	5	5	
+AXI1	Erlang	yes	5	5	
+AXI1	Go	yes	5	5	
+AXI1	Swift	yes	5	5	
+AXI1	Objective-C	yes	5	5	
+AXI1	Dart	yes	5	5	
+AXI1	Rust	yes	5	5	
+AXI1	JavaScript	yes	5	5	
+AXI1	TypeScript	yes	5	5	
+AXI1	HTML	yes	5	5	The page says 'any language' and reads running containers, not source. Under the rules that includes markup, though HTML itself never runs in a container. | The page says 'Any language', and it reads containers, not code. It applies to an HTML repository only when that repository has container confi
+AXI1	CSS	yes	5	5	The page says 'any language' and reads running containers, not source. Under the rules that includes styles, though CSS itself never runs in a container. | The page says 'Any language', and it reads containers, not code. It applies to a CSS repository only when that repository has container configur
+AXI1	C	yes	5	5	
+AXI1	C++	yes	5	5	
+AXI1	R	yes	5	5	
+AXK1	C#	yes	5	5	
+AXK1	F#	yes	5	5	
+AXK1	Visual Basic .NET	yes	5	5	
+AXK1	Java	yes	5	5	
+AXK1	Kotlin	yes	5	5	
+AXK1	Scala	yes	5	5	
+AXK1	Python	yes	5	5	
+AXK1	PHP	yes	5	5	
+AXK1	Ruby	yes	5	5	
+AXK1	Elixir	yes	5	5	
+AXK1	Erlang	yes	5	5	
+AXK1	Go	yes	5	5	
+AXK1	Swift	yes	5	5	
+AXK1	Objective-C	yes	5	5	Included because Objective-C HTTP servers are possible, though uncommon. | Objective-C can implement an HTTP server, so it is included. It is uncommon for this use. | A server can be written in Objective-C, so it is included, although this is uncommon. | An HTTP server is possible in Objective-C, th
+AXK1	Dart	yes	5	5	
+AXK1	Rust	yes	5	5	
+AXK1	JavaScript	yes	5	5	
+AXK1	TypeScript	yes	5	5	
+AXK1	HTML	no	0	5	The page reads Set-Cookie headers from a running server and excludes static sites, so HTML is excluded. | This is a boundary dimension that reads Set-Cookie headers from a running server. Static markup is explicitly 'not measured', so HTML is excluded. | The page says 'any language', but it reads a 
+AXK1	CSS	no	0	5	CSS cannot be an HTTP server, so it is excluded. | This is a boundary dimension that reads a running server's responses. Styles cannot implement a server, so CSS is excluded. | The page says 'any language', but it reads a running HTTP server's responses. An HTTP server cannot be written in CSS, so C
+AXK1	C	yes	5	5	
+AXK1	C++	yes	5	5	
+AXK1	R	yes	5	5	Included because R can serve HTTP (plumber, Shiny). | R can run an HTTP server that sets cookies (Shiny, plumber), so it is included. | Included because R can serve HTTP (for example with plumber or Shiny), though this is uncommon. | An R HTTP server (Shiny, plumber) can set cookies, so R is include
+AXO1	C#	yes	5	5	
+AXO1	F#	yes	5	5	
+AXO1	Visual Basic .NET	yes	5	5	
+AXO1	Java	yes	5	5	
+AXO1	Kotlin	yes	5	5	
+AXO1	Scala	yes	5	5	
+AXO1	Python	yes	5	5	
+AXO1	PHP	yes	5	5	
+AXO1	Ruby	yes	5	5	
+AXO1	Elixir	yes	5	5	
+AXO1	Erlang	yes	5	5	
+AXO1	Go	yes	5	5	
+AXO1	Swift	yes	5	5	
+AXO1	Objective-C	yes	5	5	Included because an HTTP service is possible in Objective-C, though uncommon. | Included: HTTP servers can be written in Objective-C, though this is uncommon. | An HTTP service is possible in Objective-C, though uncommon. Included.
+AXO1	Dart	yes	5	5	
+AXO1	Rust	yes	5	5	
+AXO1	JavaScript	yes	5	5	
+AXO1	TypeScript	yes	5	5	
+AXO1	HTML	no	0	5	The dimension needs the app to run as an HTTP service. The file it reads is an OpenAPI/Swagger document, which is neither HTML nor CSS. Excluded. | The page applies to any language whose application runs as an HTTP service. HTML cannot be one, so it is excluded. | The page says 'any language' where 
+AXO1	CSS	no	0	5	CSS cannot be an HTTP service, so it is excluded. | The page applies to any language whose application runs as an HTTP service. CSS cannot be one, so it is excluded. | The page says 'any language' where the application runs as an HTTP service. An HTTP service cannot be written in CSS, so CSS is excl
+AXO1	C	yes	5	5	C can implement HTTP services, so it is included. Frameworks for it rarely publish OpenAPI descriptions.
+AXO1	C++	yes	5	5	
+AXO1	R	yes	5	5	Included because R can run HTTP APIs, and plumber even serves an OpenAPI description. | R's plumber runs HTTP APIs and serves OpenAPI descriptions, so R is included. | Included because R can serve an HTTP API (for example with plumber). | Included: HTTP services can be written in R (for example plum
+AXP1	C#	no	0	5	
+AXP1	F#	no	0	5	
+AXP1	Visual Basic .NET	no	0	5	
+AXP1	Java	no	0	5	
+AXP1	Kotlin	no	0	5	
+AXP1	Scala	no	0	5	
+AXP1	Python	no	0	5	
+AXP1	PHP	no	0	5	Server-side languages (PHP, Ruby, Python, C#, Java and so on) can produce the pages, but the page reads what the browser renders and loads. That makes this a cell of the rendered languages, not of the server language.
+AXP1	Ruby	no	0	5	
+AXP1	Elixir	no	0	5	
+AXP1	Erlang	no	0	5	
+AXP1	Go	no	0	5	
+AXP1	Swift	no	0	5	
+AXP1	Objective-C	no	0	5	
+AXP1	Dart	no	0	5	Dart can compile to JavaScript for the web. The rendered output is still JavaScript, HTML and CSS, so Dart itself is not a cell.
+AXP1	Rust	no	0	5	
+AXP1	JavaScript	yes	5	5	
+AXP1	TypeScript	yes	5	5	Browsers run TypeScript only after it is compiled to JavaScript. It is included because the page covers the scripts the rendered pages load, and the rules count rendered-page scripts as JavaScript and TypeScript cells. | TypeScript is not run directly in the browser; it is compiled to JavaScript. It
+AXP1	HTML	yes	5	5	
+AXP1	CSS	yes	5	5	
+AXP1	C	no	0	5	
+AXP1	C++	no	0	5	
+AXP1	R	no	0	5	
+AXR1	C#	no	0	5	Server-side frameworks such as Razor can produce the pages. The rule assigns a rendered page to the languages of what is rendered, not to the server language.
+AXR1	F#	no	0	5	
+AXR1	Visual Basic .NET	no	0	5	
+AXR1	Java	no	0	5	
+AXR1	Kotlin	no	0	5	
+AXR1	Scala	no	0	5	
+AXR1	Python	no	0	5	Jinja and Django templates produce HTML. The rendered output is assigned to HTML, CSS and JS.
+AXR1	PHP	no	0	5	PHP can generate the HTML, but the rendered output is HTML, CSS and JS, so PHP is excluded. | Any language can produce the pages on the server. The dimension reads the browser-rendered page, so it applies to what is rendered, not to the server language. The same holds for the other server-side langu
+AXR1	Ruby	no	0	5	ERB templates produce HTML. Per the rules that is an HTML cell, not a Ruby one.
+AXR1	Elixir	no	0	5	HEEx output is HTML, so Elixir itself is excluded.
+AXR1	Erlang	no	0	5	
+AXR1	Go	no	0	5	
+AXR1	Swift	no	0	5	
+AXR1	Objective-C	no	0	5	
+AXR1	Dart	no	0	5	Flutter web compiles to JavaScript or wasm rendered in the browser. The rendered languages are HTML, CSS and JS, not Dart source.
+AXR1	Rust	no	0	5	
+AXR1	JavaScript	yes	5	5	
+AXR1	TypeScript	yes	5	5	Browsers run TypeScript only after it is compiled to JavaScript. It is included because the page covers the scripts of the rendered web UI, and the rules count these as JavaScript and TypeScript cells. Server languages that produce the pages are excluded under the rendered-page rule.
+AXR1	HTML	yes	5	5	
+AXR1	CSS	yes	5	5	
+AXR1	C	no	0	5	
+AXR1	C++	no	0	5	
+AXR1	R	no	0	5	
+AXS1	C#	yes	5	5	
+AXS1	F#	yes	5	5	
+AXS1	Visual Basic .NET	yes	5	5	
+AXS1	Java	yes	5	5	
+AXS1	Kotlin	yes	5	5	
+AXS1	Scala	yes	5	5	
+AXS1	Python	yes	5	5	
+AXS1	PHP	yes	5	5	
+AXS1	Ruby	yes	5	5	
+AXS1	Elixir	yes	5	5	
+AXS1	Erlang	yes	5	5	
+AXS1	Go	yes	5	5	
+AXS1	Swift	yes	5	5	Server-side Swift exists (for example Vapor), so it can run as a declared stack.
+AXS1	Objective-C	yes	5	5	Server applications are rare, but Objective-C can run a network service in a container, so it is included. | Included. A containerized network service can be written in Objective-C, though this is uncommon. | The application is mostly client-side, but Objective-C can still be built into a containeri
+AXS1	Dart	yes	5	5	
+AXS1	Rust	yes	5	5	
+AXS1	JavaScript	yes	5	5	
+AXS1	TypeScript	yes	5	5	
+AXS1	HTML	yes	4	5	The page says 'Any language' and excludes nothing, so HTML is included. However, an application that opens network ports cannot be written in HTML alone, which the runtime-boundary rule would weigh against. | The page says 'Any language' with no exclusion, so markup is included. HTML cannot itself o
+AXS1	CSS	yes	4	5	The page says 'Any language' and excludes nothing, so CSS is included. However, an application that opens network ports cannot be written in CSS alone, which the runtime-boundary rule would weigh against. | Same as HTML: 'Any language' includes styles. CSS cannot open ports itself but can sit in a r
+AXS1	C	yes	5	5	
+AXS1	C++	yes	5	5	
+AXS1	R	yes	5	5	Included. R can run network services (for example Plumber or Shiny) inside a container stack, though it does so less often than general-purpose server languages. | R can serve over the network (for example Plumber or Shiny) inside containers.
+C1	C#	yes	5	5	
+C1	F#	yes	5	5	
+C1	Visual Basic .NET	yes	5	5	
+C1	Java	yes	5	5	
+C1	Kotlin	yes	5	5	
+C1	Scala	yes	5	5	
+C1	Python	yes	5	5	
+C1	PHP	yes	5	5	
+C1	Ruby	yes	5	5	
+C1	Elixir	yes	5	5	
+C1	Erlang	yes	5	5	
+C1	Go	yes	5	5	
+C1	Swift	yes	5	5	
+C1	Objective-C	yes	5	5	
+C1	Dart	yes	5	5	
+C1	Rust	yes	5	5	
+C1	JavaScript	yes	5	5	
+C1	TypeScript	yes	5	5	
+C1	HTML	yes	5	5	The page says 'Any language' and does not exclude markup, so HTML is included. The controls it checks are in application code and serving configuration, which HTML alone rarely contains. | The page says 'Any language' and does not exclude markup, so HTML is included. However, the dimension reads app
+C1	CSS	yes	5	5	The page says 'Any language' and does not exclude styles, so CSS is included. CSS cannot express any of the controls the page checks. | The page says 'Any language' and does not exclude styles, so CSS is included. However, CSS cannot hold any of the controls or store personal data. | The page says '
+C1	C	yes	5	5	
+C1	C++	yes	5	5	
+C1	R	yes	5	5	
+C2	C#	yes	5	5	
+C2	F#	no	0	5	
+C2	Visual Basic .NET	no	0	5	
+C2	Java	yes	5	5	
+C2	Kotlin	no	0	5	
+C2	Scala	no	0	5	
+C2	Python	yes	5	5	
+C2	PHP	yes	5	5	
+C2	Ruby	yes	5	5	
+C2	Elixir	yes	5	5	
+C2	Erlang	no	0	5	
+C2	Go	no	0	5	
+C2	Swift	no	0	5	
+C2	Objective-C	no	0	5	
+C2	Dart	yes	5	5	
+C2	Rust	yes	5	5	
+C2	JavaScript	yes	5	5	
+C2	TypeScript	yes	5	5	
+C2	HTML	no	1	5	Server-side templates count for this dimension, and the page's example is an authorization marker in a Razor page. But the page gives a closed list of languages that does not name HTML, so HTML is excluded. The Razor directive is C# code in the template. | HTML is not in the page's closed list. The 
+C2	CSS	no	0	5	
+C2	C	no	0	5	
+C2	C++	no	0	5	
+C2	R	no	0	5	
+C3	C#	yes	5	5	
+C3	F#	yes	5	5	
+C3	Visual Basic .NET	yes	5	5	
+C3	Java	yes	5	5	
+C3	Kotlin	yes	5	5	
+C3	Scala	yes	5	5	
+C3	Python	yes	5	5	
+C3	PHP	yes	5	5	
+C3	Ruby	yes	5	5	
+C3	Elixir	yes	5	5	
+C3	Erlang	yes	5	5	
+C3	Go	yes	5	5	
+C3	Swift	yes	5	5	
+C3	Objective-C	yes	5	5	
+C3	Dart	yes	5	5	
+C3	Rust	yes	5	5	
+C3	JavaScript	yes	5	5	
+C3	TypeScript	yes	5	5	
+C3	HTML	no	0	5	The page says 'any language in which an application stores data' and does not mention markup. HTML is markup and declares no persisted models, ORM hooks or triggers, so it is excluded. | Excluded because HTML is markup and an application cannot store data in it. | Excluded because markup is not a la
+C3	CSS	no	0	5	CSS is a style language. An application cannot store data in it, so it is excluded. | Excluded because CSS is a style language and an application cannot store data in it. | Excluded because styles cannot store application data. | Excluded. Styles cannot store data, so none of the audit mechanisms ca
+C3	C	yes	5	5	
+C3	C++	yes	5	5	
+C3	R	yes	5	5	R is mostly used for analysis, but R applications can store data, for example through DBI or database writes, so it is included. | R is mainly used for analysis, but an R application can persist data, for example to a database through DBI, so it qualifies. | Included. R can persist data (for example
+C4	C#	yes	5	5	
+C4	F#	yes	5	5	
+C4	Visual Basic .NET	yes	5	5	
+C4	Java	yes	5	5	
+C4	Kotlin	yes	5	5	
+C4	Scala	yes	5	5	
+C4	Python	yes	5	5	
+C4	PHP	yes	5	5	
+C4	Ruby	yes	5	5	
+C4	Elixir	yes	5	5	
+C4	Erlang	yes	5	5	
+C4	Go	yes	5	5	
+C4	Swift	yes	5	5	
+C4	Objective-C	yes	5	5	
+C4	Dart	yes	5	5	
+C4	Rust	yes	5	5	
+C4	JavaScript	yes	5	5	
+C4	TypeScript	yes	5	5	
+C4	HTML	no	0	5	
+C4	CSS	no	0	5	
+C4	C	yes	5	5	
+C4	C++	yes	5	5	
+C4	R	yes	5	5	R is mainly used for analysis rather than application storage, but R code can persist data (for example to databases or files), so it qualifies as a language in which code stores data.
+C5	C#	yes	5	5	
+C5	F#	yes	5	5	
+C5	Visual Basic .NET	yes	5	5	
+C5	Java	yes	5	5	
+C5	Kotlin	yes	5	5	
+C5	Scala	yes	5	5	
+C5	Python	yes	5	5	
+C5	PHP	yes	5	5	
+C5	Ruby	yes	5	5	
+C5	Elixir	yes	5	5	
+C5	Erlang	yes	5	5	
+C5	Go	yes	5	5	
+C5	Swift	yes	5	5	
+C5	Objective-C	yes	5	5	
+C5	Dart	yes	5	5	
+C5	Rust	yes	5	5	
+C5	JavaScript	yes	5	5	
+C5	TypeScript	yes	5	5	
+C5	HTML	no	0	5	
+C5	CSS	no	0	5	
+C5	C	yes	5	5	
+C5	C++	yes	5	5	
+C5	R	yes	5	5	
+D1	C#	yes	5	5	
+D1	F#	yes	5	5	
+D1	Visual Basic .NET	yes	5	5	
+D1	Java	yes	5	5	
+D1	Kotlin	yes	5	5	
+D1	Scala	yes	5	5	
+D1	Python	yes	5	5	
+D1	PHP	yes	5	5	
+D1	Ruby	yes	5	5	
+D1	Elixir	yes	5	5	The production-lines list is not shown. Elixir has functions and decision points, so I assume it is included. | Same reason as R: the production-lines list is not shown, so I assumed it includes Elixir.
+D1	Erlang	yes	5	5	The production-lines list is not shown. Erlang has functions and decision points (case, if, guards), so I assume it is included. | Same reason as R: the production-lines list is not shown, so I assumed it includes Erlang. | Depends on the production-lines list in production-code.md, which is not sho
+D1	Go	yes	5	5	
+D1	Swift	yes	5	5	
+D1	Objective-C	yes	5	5	The page limits scope to the production-lines list in production-code.md, which is not shown. Included on the assumption that the list covers mainstream programming languages.
+D1	Dart	yes	5	5	
+D1	Rust	yes	5	5	
+D1	JavaScript	yes	5	5	
+D1	TypeScript	yes	5	5	
+D1	HTML	no	0	5	
+D1	CSS	no	0	5	
+D1	C	yes	5	5	Depends on the production-lines list in production-code.md, which is not shown. Included on the assumption that the list covers mainstream programming languages.
+D1	C++	yes	5	5	Depends on the production-lines list in production-code.md, which is not shown. Included on the assumption that the list covers mainstream programming languages.
+D1	R	yes	5	5	The production-lines list in production-code.md is not shown. I assume it covers every listed programming language, including R, which has functions with branches. | Applicability depends on the production-lines list in production-code.md, which is not shown. I assumed it covers all the listed progr
+D2	C#	yes	5	5	
+D2	F#	yes	5	5	
+D2	Visual Basic .NET	yes	5	5	
+D2	Java	yes	5	5	
+D2	Kotlin	yes	5	5	
+D2	Scala	yes	5	5	
+D2	Python	yes	5	5	
+D2	PHP	yes	5	5	
+D2	Ruby	yes	5	5	
+D2	Elixir	yes	5	5	Same reason as R: the production-lines list is not shown, so I assumed it includes Elixir.
+D2	Erlang	yes	5	5	Same reason as R: the production-lines list is not shown, so I assumed it includes Erlang. | Depends on the production-lines list in production-code.md, which is not shown. Included on the assumption that the list covers mainstream programming languages.
+D2	Go	yes	5	5	
+D2	Swift	yes	5	5	
+D2	Objective-C	yes	5	5	Assumed to be on the production-lines list in production-code.md, which is not shown. | The page limits scope to the production-lines list in production-code.md, which is not shown. Included on the assumption that the list covers mainstream programming languages. | The production-lines list in produ
+D2	Dart	yes	5	5	
+D2	Rust	yes	5	5	
+D2	JavaScript	yes	5	5	
+D2	TypeScript	yes	5	5	
+D2	HTML	no	0	5	
+D2	CSS	no	0	5	
+D2	C	yes	5	5	Depends on the production-lines list in production-code.md, which is not shown. Included on the assumption that the list covers mainstream programming languages. | Not named on this page. D3 calls C 'production code', which suggests it is on the list.
+D2	C++	yes	5	5	Depends on the production-lines list in production-code.md, which is not shown. Included on the assumption that the list covers mainstream programming languages. | Not named on this page. D3 calls C++ 'production code', which suggests it is on the list.
+D2	R	yes	5	5	The page refers to the production-lines list in production-code.md, which is not shown. R is assumed to be on it as a programming language. | Applicability depends on the production-lines list in production-code.md, which is not shown. I assumed it covers all the listed programming languages. | Depe
+D3	C#	yes	5	5	
+D3	F#	yes	5	5	
+D3	Visual Basic .NET	yes	5	5	
+D3	Java	yes	5	5	
+D3	Kotlin	yes	5	5	
+D3	Scala	yes	5	5	
+D3	Python	yes	5	5	
+D3	PHP	yes	5	5	
+D3	Ruby	yes	5	5	
+D3	Elixir	yes	5	5	
+D3	Erlang	yes	5	5	
+D3	Go	yes	5	5	
+D3	Swift	yes	5	5	
+D3	Objective-C	yes	5	5	It is judged as a programming language, but it is not among the languages L reads. | Covered by 'any programming language', though the page never names it. | Not in L's language sets. Included under 'any programming language, read as source code'. | Covered by 'any programming language', but Objecti
+D3	Dart	yes	5	5	
+D3	Rust	yes	5	5	
+D3	JavaScript	yes	5	5	
+D3	TypeScript	yes	5	5	
+D3	HTML	yes	5	5	The page judges HTML pages for file length, but only by the script written inside them. Their markup is not judged, so HTML applies only partly. | The page says 'any programming language', which normally leaves HTML out. It still judges an HTML page for file length by the script inside it, so HTML i
+D3	CSS	no	0	5	
+D3	C	yes	5	5	C is a programming language, so it is judged, but the page leaves it out of the denominator L. | Judged as a programming language, but the page says C is left out of the denominator L. | The page applies to any programming language as source code, but C is left out of the denominator L and is not a 
+D3	C++	yes	5	5	C++ is a programming language, so it is judged, but the page leaves it out of the denominator L. | Judged as a programming language, but the page says C++ is left out of the denominator L. | The page applies to any programming language as source code, but C++ is left out of the denominator L. Includ
+D3	R	yes	5	5	It is judged as a programming language, but it is not among the languages L reads. | Covered by 'any programming language', though the page never names it. | Not in L's language sets. Included under 'any programming language, read as source code'. | Covered by 'any programming language', but R is no
+D4	C#	yes	5	5	
+D4	F#	yes	5	5	
+D4	Visual Basic .NET	yes	5	5	
+D4	Java	yes	5	5	
+D4	Kotlin	yes	5	5	
+D4	Scala	yes	5	5	
+D4	Python	yes	5	5	
+D4	PHP	yes	5	5	
+D4	Ruby	yes	5	5	
+D4	Elixir	yes	5	5	
+D4	Erlang	yes	5	5	The page applies to general-purpose languages on the production-lines list, which the page does not reproduce. Erlang is assumed to be on it.
+D4	Go	yes	5	5	
+D4	Swift	yes	5	5	
+D4	Objective-C	yes	5	5	Assumed to be on the production-lines list in production-code.md, which is not shown. | Scope depends on the production-lines list in production-code.md, which is not shown here. Assumed to be on it. | Assumed to be on the production-lines list, which the page does not reproduce. | It depends on Obj
+D4	Dart	yes	5	5	
+D4	Rust	yes	5	5	
+D4	JavaScript	no	0	5	
+D4	TypeScript	no	0	5	
+D4	HTML	no	0	5	
+D4	CSS	no	0	5	
+D4	C	yes	5	5	Scope depends on the production-lines list in production-code.md, which is not shown here. C is assumed to be on it, since D3 treats C as production code. | It depends on C being on the production-lines list, which is not shown. | The page applies to languages on production-code.md's production-line
+D4	C++	yes	5	5	Scope depends on the production-lines list in production-code.md, which is not shown here. C++ is assumed to be on it, since D3 treats C++ as production code. | It depends on C++ being on the production-lines list, which is not shown. | The page applies to languages on production-code.md's productio
+D4	R	yes	5	5	The page covers only general-purpose languages. R is domain-oriented (statistics) but is usually counted as general-purpose, and its presence on the production-lines list is assumed. | Scope depends on the production-lines list in production-code.md, which is not shown here. Assumed to be on it as a
+D5	C#	yes	5	5	
+D5	F#	yes	5	5	
+D5	Visual Basic .NET	yes	5	5	
+D5	Java	yes	5	5	
+D5	Kotlin	yes	5	5	
+D5	Scala	yes	5	5	
+D5	Python	yes	5	5	
+D5	PHP	yes	5	5	
+D5	Ruby	yes	5	5	
+D5	Elixir	yes	5	5	
+D5	Erlang	yes	5	5	
+D5	Go	yes	5	5	
+D5	Swift	yes	5	5	
+D5	Objective-C	yes	5	5	No build kind is named for it, but CMake or Xcode targets, or the directory fallback, cover it. | Not named. Applies through build targets, or through the rule that top-level directories become modules when no build declares them. | Covered by Xcode or CocoaPods targets, or by the directory fallback
+D5	Dart	yes	5	5	
+D5	Rust	yes	5	5	
+D5	JavaScript	yes	5	5	
+D5	TypeScript	yes	5	5	
+D5	HTML	no	0	5	Left out because it is markup, not a language whose code imports modules, even though the fallback treats any directory that imports from another as a module. | Excluded: it is markup, not code split into modules that import each other. | The page speaks of code split into modules that declare depen
+D5	CSS	no	0	5	Left out because it is a style language. CSS has @import, but the page is about code modules. | Excluded: it is styles. CSS can use @import, but that is not code depending on code. | CSS has @import, but it is styles, not code split into modules; excluded. | Excluded. CSS is a style language, not co
+D5	C	yes	5	5	Applies through CMake or Bazel targets, or through the top-level directory rule. | C modules come from CMake or Bazel targets or the directory fallback, so C is included. | C is covered by CMake or Bazel targets, which the page names, or by the top-level-directory fallback.
+D5	C++	yes	5	5	Applies through CMake or Bazel targets, or through the top-level directory rule.
+D5	R	yes	5	5	R packages declare their dependencies (Imports), and the directory fallback also covers R, so it applies. | Not named. R packages declare their dependencies, and the top-level directory rule also covers it. | R packages declare dependencies in DESCRIPTION, and the page also falls back to top-level d
+D6	C#	yes	5	5	
+D6	F#	yes	5	5	
+D6	Visual Basic .NET	yes	5	5	
+D6	Java	yes	5	5	
+D6	Kotlin	yes	5	5	
+D6	Scala	yes	5	5	
+D6	Python	yes	5	5	
+D6	PHP	yes	5	5	
+D6	Ruby	yes	5	5	
+D6	Elixir	yes	5	5	
+D6	Erlang	yes	5	5	
+D6	Go	yes	5	5	
+D6	Swift	yes	5	5	
+D6	Objective-C	yes	5	5	Not named in the page's examples, but it has real classes with instance variables and methods, so it is included. | Included: it has classes, though the page does not name it. | Objective-C has classes, but the page's examples do not name it; included by the feature rule. | Not named on the page, bu
+D6	Dart	yes	5	5	
+D6	Rust	yes	5	5	
+D6	JavaScript	yes	5	5	
+D6	TypeScript	yes	5	5	
+D6	HTML	no	0	5	
+D6	CSS	no	0	5	
+D6	C	no	0	5	C structs hold state, but C has no methods bound to them, only free functions that take a struct pointer. Under the page's definition of a type whose methods act on its state, C does not qualify, so it is excluded. | Excluded: C structs hold state but have no methods bound to instances, so C has no 
+D6	C++	yes	5	5	Included: it has classes, though the page does not name it. | Not named on the page, but it has classes with instance state and methods.
+D6	R	yes	5	5	R has Reference Classes (setRefClass) and R6 classes, whose instances hold mutable fields and have methods that act on them. That meets 'something like classes', so R is included. Its S3 and S4 systems alone would be weaker cases. | Included: Reference Classes and R6 give instances their own state a
+D7	C#	yes	5	5	
+D7	F#	yes	5	5	
+D7	Visual Basic .NET	yes	5	5	
+D7	Java	yes	5	5	
+D7	Kotlin	yes	5	5	
+D7	Scala	yes	5	5	
+D7	Python	yes	5	5	
+D7	PHP	yes	5	5	
+D7	Ruby	yes	5	5	
+D7	Elixir	yes	5	5	
+D7	Erlang	yes	5	5	
+D7	Go	yes	5	5	
+D7	Swift	yes	5	5	
+D7	Objective-C	yes	5	5	
+D7	Dart	yes	5	5	
+D7	Rust	yes	5	5	
+D7	JavaScript	yes	5	5	
+D7	TypeScript	yes	5	5	
+D7	HTML	yes	5	5	Rule conformance applies to 'code in any language', and under the rules 'any language' includes markup. HTML has dependency references (script src, link href) that can resolve into a repository path, so it is included, though such rules rarely target HTML. | The rule-conformance part says 'code in a
+D7	CSS	yes	5	5	'Any language' includes styles. CSS has @import and url() references that can resolve into a repository path, so it is included, though such rules rarely target CSS. | The rule-conformance part says 'code in any language', which includes styles. CSS @import can reference another path. Still, depende
+D7	C	yes	5	5	
+D7	C++	yes	5	5	
+D7	R	yes	5	5	
+D8	C#	yes	5	5	
+D8	F#	yes	5	5	
+D8	Visual Basic .NET	yes	5	5	
+D8	Java	yes	5	5	
+D8	Kotlin	yes	5	5	
+D8	Scala	yes	5	5	
+D8	Python	yes	5	5	
+D8	PHP	yes	5	5	
+D8	Ruby	yes	5	5	
+D8	Elixir	yes	5	5	
+D8	Erlang	yes	5	5	
+D8	Go	yes	5	5	
+D8	Swift	yes	5	5	
+D8	Objective-C	yes	5	5	
+D8	Dart	yes	5	5	
+D8	Rust	yes	5	5	
+D8	JavaScript	yes	5	5	
+D8	TypeScript	yes	5	5	
+D8	HTML	no	0	5	
+D8	CSS	no	0	5	
+D8	C	yes	5	5	
+D8	C++	yes	5	5	
+D8	R	yes	5	5	
+D10	C#	yes	5	5	
+D10	F#	yes	5	5	
+D10	Visual Basic .NET	yes	5	5	
+D10	Java	yes	5	5	
+D10	Kotlin	yes	5	5	
+D10	Scala	yes	5	5	
+D10	Python	yes	5	5	
+D10	PHP	yes	5	5	
+D10	Ruby	yes	5	5	
+D10	Elixir	yes	5	5	
+D10	Erlang	yes	5	5	
+D10	Go	yes	5	5	
+D10	Swift	yes	5	5	
+D10	Objective-C	yes	5	5	
+D10	Dart	yes	5	5	
+D10	Rust	yes	5	5	
+D10	JavaScript	yes	5	5	
+D10	TypeScript	yes	5	5	
+D10	HTML	no	0	5	
+D10	CSS	no	0	5	
+D10	C	yes	5	5	
+D10	C++	yes	5	5	
+D10	R	yes	5	5	
+D11	C#	yes	5	5	
+D11	F#	yes	5	5	
+D11	Visual Basic .NET	yes	5	5	
+D11	Java	yes	5	5	
+D11	Kotlin	yes	5	5	
+D11	Scala	yes	5	5	
+D11	Python	yes	5	5	
+D11	PHP	yes	5	5	
+D11	Ruby	yes	5	5	
+D11	Elixir	yes	5	5	
+D11	Erlang	yes	5	5	
+D11	Go	yes	5	5	
+D11	Swift	yes	5	5	
+D11	Objective-C	yes	5	5	
+D11	Dart	yes	5	5	
+D11	Rust	yes	5	5	
+D11	JavaScript	yes	5	5	
+D11	TypeScript	yes	5	5	
+D11	HTML	no	0	5	The page covers any language with a runnable test suite. HTML is markup and has no test suite of its own. Tests of HTML pages are written and run in JavaScript or TypeScript, so I excluded it. | The page says 'any language that has a test suite that can be run'. HTML has no test suite of its own; te
+D11	CSS	no	0	5	CSS is styles and has no test suite of its own. Visual or style tests are written in other languages, so I excluded it. | The page says 'any language that has a test suite that can be run'. CSS has no runnable test suite of its own, so it is excluded. | The page says 'any language', but only one tha
+D11	C	yes	5	5	
+D11	C++	yes	5	5	
+D11	R	yes	5	5	R has runnable test frameworks such as testthat, so it applies. It is listed here only because it is less common than the other languages.
+D12	C#	yes	5	5	
+D12	F#	yes	5	5	
+D12	Visual Basic .NET	yes	5	5	
+D12	Java	yes	5	5	
+D12	Kotlin	yes	5	5	
+D12	Scala	yes	5	5	
+D12	Python	yes	5	5	
+D12	PHP	yes	5	5	
+D12	Ruby	yes	5	5	
+D12	Elixir	yes	5	5	
+D12	Erlang	yes	5	5	Included. The page reads Hex through rebar3 by name, and rebar3 is Erlang's package manager.
+D12	Go	yes	5	5	
+D12	Swift	yes	5	5	
+D12	Objective-C	yes	5	5	Included because CocoaPods is a listed package manager and it serves Objective-C. | Included because CocoaPods, which the page reads alongside SwiftPM, commonly lists Objective-C dependencies. | Included because CocoaPods, which is on the list of read package managers, mainly serves Objective-C (and
+D12	Dart	yes	5	5	
+D12	Rust	yes	5	5	
+D12	JavaScript	yes	5	5	
+D12	TypeScript	yes	5	5	
+D12	HTML	no	0	5	HTML is markup and does not list packages in a manifest itself. Any npm manifest belongs to the JavaScript or TypeScript ecosystem. | Excluded because markup has no package manifest of its own. Front-end assets fetched through npm belong to the JavaScript/TypeScript ecosystem. | Excluded. Although n
+D12	CSS	no	0	5	CSS packages can come from npm, but the manifest is npm's, credited to JavaScript or TypeScript. CSS code itself lists no packages, so I excluded it. | Excluded because styles have no package manifest of its own. CSS packages fetched through npm are counted under npm, which is JavaScript/TypeScript.
+D12	C	no	0	5	No listed package manager serves C. Conan and vcpkg are not read, so nothing is measured. | Excluded because none of the listed package managers is C's (vcpkg and Conan are not read). C code can appear in CocoaPods or Cargo builds, but those manifests belong to other languages. | None of the listed 
+D12	C++	no	0	5	No listed package manager serves C++. Conan and vcpkg are not read, so nothing is measured. | Excluded because no C++ package manager (vcpkg, Conan) is among those the page reads. | None of the listed package managers serves C++ (Conan and vcpkg are not read), so nothing is measured. Excluded. | Exc
+D12	R	no	0	5	CRAN and renv are not among the listed package managers, so I excluded R. | Excluded because CRAN and renv are not among the package managers the page reads. | CRAN is not among the package managers read. Excluded. | Excluded. The page reads no R package manager (CRAN is not listed). | Excluded beca
+D13	C#	yes	5	5	
+D13	F#	yes	5	5	
+D13	Visual Basic .NET	yes	5	5	
+D13	Java	yes	5	5	
+D13	Kotlin	yes	5	5	
+D13	Scala	yes	5	5	
+D13	Python	yes	5	5	
+D13	PHP	yes	5	5	
+D13	Ruby	yes	5	5	
+D13	Elixir	yes	5	5	
+D13	Erlang	yes	5	5	
+D13	Go	yes	5	5	
+D13	Swift	yes	5	5	
+D13	Objective-C	yes	5	5	
+D13	Dart	yes	5	5	
+D13	Rust	yes	5	5	
+D13	JavaScript	yes	5	5	
+D13	TypeScript	yes	5	5	
+D13	HTML	yes	5	5	
+D13	CSS	yes	5	5	
+D13	C	yes	5	5	
+D13	C++	yes	5	5	
+D13	R	yes	5	5	
+D14	C#	yes	5	5	
+D14	F#	yes	5	5	
+D14	Visual Basic .NET	yes	5	5	
+D14	Java	yes	5	5	
+D14	Kotlin	yes	5	5	
+D14	Scala	yes	5	5	
+D14	Python	yes	5	5	
+D14	PHP	yes	5	5	
+D14	Ruby	yes	5	5	
+D14	Elixir	yes	5	5	
+D14	Erlang	yes	5	5	
+D14	Go	yes	5	5	
+D14	Swift	yes	5	5	
+D14	Objective-C	yes	5	5	
+D14	Dart	yes	5	5	
+D14	Rust	yes	5	5	
+D14	JavaScript	yes	5	5	
+D14	TypeScript	yes	5	5	
+D14	HTML	yes	5	5	The page says 'Any language' and does not exclude markup, so HTML applies. In practice it matters only through third-party code that ships, such as vendored libraries. | Included because the page says 'Any language', which covers markup. It also covers shipped vendored third-party code, which can in
+D14	CSS	yes	5	5	The page says 'Any language' and does not exclude styles, so CSS applies. Vendored third-party CSS, for example a copied framework, is shipped undeclared third-party code. | Included because the page says 'Any language', which covers styles. It also covers vendored third-party code such as copied-in
+D14	C	yes	5	5	Included. The page says 'Any language', but no C package manager is named. C is covered mainly through vendored third-party code.
+D14	C++	yes	5	5	Included. The page says 'Any language', but no C++ package manager is named. C++ is covered mainly through vendored third-party code.
+D14	R	yes	5	5	Included. The page says 'Any language', but CRAN is not named. R is covered through vendored code, or the repository may fall under the not-measured case for an unknown ecosystem.
+D15	C#	yes	5	5	
+D15	F#	yes	5	5	
+D15	Visual Basic .NET	yes	5	5	
+D15	Java	yes	5	5	
+D15	Kotlin	yes	5	5	
+D15	Scala	yes	5	5	
+D15	Python	yes	5	5	
+D15	PHP	yes	5	5	
+D15	Ruby	yes	5	5	
+D15	Elixir	yes	5	5	
+D15	Erlang	yes	5	5	
+D15	Go	yes	5	5	
+D15	Swift	yes	5	5	
+D15	Objective-C	yes	5	5	
+D15	Dart	yes	5	5	
+D15	Rust	yes	5	5	
+D15	JavaScript	yes	5	5	
+D15	TypeScript	yes	5	5	
+D15	HTML	yes	5	5	The page says 'any language', and changes to HTML count in the churn denominator. But an HTML file cannot itself be a hotspot, because a hotspot needs functions in a production programming language. | Included because the page says 'Any language' and explicitly counts HTML changes in the churn denom
+D15	CSS	yes	5	5	The page says 'any language', and changes to CSS count in the churn denominator. But a CSS file cannot itself be a hotspot, because a hotspot needs functions in a production programming language. | Included because the page says 'Any language' and explicitly counts CSS changes in the churn denominat
+D15	C	yes	5	5	
+D15	C++	yes	5	5	
+D15	R	yes	5	5	
+D16	C#	yes	5	5	
+D16	F#	yes	5	5	
+D16	Visual Basic .NET	yes	5	5	
+D16	Java	yes	5	5	
+D16	Kotlin	yes	5	5	
+D16	Scala	yes	5	5	
+D16	Python	yes	5	5	
+D16	PHP	yes	5	5	
+D16	Ruby	yes	5	5	
+D16	Elixir	yes	5	5	
+D16	Erlang	yes	5	5	
+D16	Go	yes	5	5	
+D16	Swift	yes	5	5	
+D16	Objective-C	yes	5	5	
+D16	Dart	yes	5	5	
+D16	Rust	yes	5	5	
+D16	JavaScript	yes	5	5	
+D16	TypeScript	yes	5	5	
+D16	HTML	yes	5	5	The page says 'any language', but it reads the history of production code only. Whether HTML counts as production code depends on production-code.md, which is not shown. | The page says any language, but it reads only production code as production-code.md defines it. That file is not shown here, so 
+D16	CSS	yes	5	5	The page says 'any language', but it reads the history of production code only. Whether CSS counts as production code depends on production-code.md, which is not shown. | The page says any language, but it reads only production code as production-code.md defines it. That file is not shown here, so i
+D16	C	yes	5	5	
+D16	C++	yes	5	5	
+D16	R	yes	5	5	
+D17	C#	yes	5	5	
+D17	F#	yes	5	5	
+D17	Visual Basic .NET	yes	5	5	
+D17	Java	yes	5	5	
+D17	Kotlin	yes	5	5	
+D17	Scala	yes	5	5	
+D17	Python	yes	5	5	
+D17	PHP	yes	5	5	
+D17	Ruby	yes	5	5	
+D17	Elixir	yes	5	5	
+D17	Erlang	yes	5	5	
+D17	Go	yes	5	5	
+D17	Swift	yes	5	5	
+D17	Objective-C	yes	5	5	
+D17	Dart	yes	5	5	
+D17	Rust	yes	5	5	
+D17	JavaScript	yes	5	5	
+D17	TypeScript	yes	5	5	
+D17	HTML	yes	5	5	Task tags apply to any language because they are comments, and HTML has comments. The denominator, however, is production lines, and whether HTML counts there depends on production-code.md. | Task tags apply to 'any language' and HTML has comments. Only task tags (and YAML commented-out config) appl
+D17	CSS	yes	5	5	Task tags apply to any language because they are comments, and CSS has comments. The denominator, however, is production lines, and whether CSS counts there depends on production-code.md. | Task tags apply to 'any language' and CSS has comments. Only task tags (and YAML commented-out config) apply o
+D17	C	yes	5	5	
+D17	C++	yes	5	5	
+D17	R	yes	5	5	
+D18	C#	yes	5	5	
+D18	F#	no	0	5	Explicitly excluded: F# projects are not read.
+D18	Visual Basic .NET	yes	5	5	
+D18	Java	no	0	5	
+D18	Kotlin	no	0	5	
+D18	Scala	no	0	5	
+D18	Python	no	0	5	
+D18	PHP	no	0	5	
+D18	Ruby	no	0	5	
+D18	Elixir	no	0	5	
+D18	Erlang	no	0	5	
+D18	Go	no	0	5	
+D18	Swift	no	0	5	
+D18	Objective-C	no	0	5	
+D18	Dart	no	0	5	
+D18	Rust	no	0	5	
+D18	JavaScript	no	0	5	
+D18	TypeScript	no	0	5	
+D18	HTML	no	0	5	Razor components and pages (.razor, .cshtml) are read, but only as evidence that a project has code of its own. The page scopes the dimension to C# and VB.NET solutions, so markup is not a scored cell.
+D18	CSS	no	0	5	
+D18	C	no	0	5	
+D18	C++	no	0	5	
+D18	R	no	0	5	
+D23	C#	yes	5	5	
+D23	F#	yes	5	5	
+D23	Visual Basic .NET	yes	5	5	
+D23	Java	yes	5	5	
+D23	Kotlin	yes	5	5	
+D23	Scala	yes	5	5	
+D23	Python	yes	5	5	
+D23	PHP	yes	5	5	
+D23	Ruby	yes	5	5	
+D23	Elixir	yes	5	5	Its named types are structs and modules rather than classes. Structs are named types with visible fields, so it is included. | Has named structs (defstruct) and @type declarations with visible fields, though no classes. Read as declaring named types. | It declares named types through structs and mod
+D23	Erlang	yes	5	5	Records and -type/-opaque declarations are named types whose fields can be exported. They are weaker than classes, but included. | Has records and -type/-opaque declarations that other modules can use. Weaker than class-based types, but read as named types. | Records and exported -type declarations 
+D23	Go	yes	5	5	
+D23	Swift	yes	5	5	
+D23	Objective-C	yes	5	5	
+D23	Dart	yes	5	5	
+D23	Rust	yes	5	5	
+D23	JavaScript	yes	5	5	It has named classes with public members but no static type declarations. The page counts types the authors wrote, so it is included. | Has no static type declarations, but ES classes are named types with public members. Read as applying. | ES classes are named types with visible members, but there 
+D23	TypeScript	yes	5	5	
+D23	HTML	no	0	5	
+D23	CSS	no	0	5	
+D23	C	yes	5	5	Structs, enums and typedefs in headers are named types with visible members, so it is included. | Structs and enums are named types with visible members, even without classes. | Structs, enums and typedefs in headers are named types that other code can see, so C qualifies. | Structs, enums and typed
+D23	C++	yes	5	5	
+D23	R	yes	5	5	S4 and R5 classes are named types with visible slots and fields. Much R code declares none, but the language has the feature. | S4 classes (setClass with slots) and Reference Classes declare named types with visible members. Less common in practice. | S4 and R5 classes declare named types with visib
+D26	C#	yes	5	5	
+D26	F#	yes	5	5	
+D26	Visual Basic .NET	yes	5	5	
+D26	Java	yes	5	5	
+D26	Kotlin	yes	5	5	
+D26	Scala	yes	5	5	
+D26	Python	yes	5	5	
+D26	PHP	yes	5	5	
+D26	Ruby	yes	5	5	
+D26	Elixir	yes	5	5	
+D26	Erlang	yes	5	5	Its projects are rebar3 or OTP applications. It is not in the examples, but it is covered by the no-build rule anyway. | Rebar3 and OTP applications are projects, though the page does not list them. Included because the page's list is only examples and any repository counts as at least one project. 
+D26	Go	yes	5	5	
+D26	Swift	yes	5	5	
+D26	Objective-C	yes	5	5	
+D26	Dart	yes	5	5	
+D26	Rust	yes	5	5	
+D26	JavaScript	yes	5	5	
+D26	TypeScript	yes	5	5	
+D26	HTML	yes	5	5	The page says 'any language' organised into projects, and a repository with no build is one project. HTML is not excluded and its lines count toward project lines, though it declares no types. | The page says 'any language whose code is organised into projects', and a repository with no build is sti
+D26	CSS	yes	5	5	Same as HTML: not excluded, and its production lines belong to a project, though it declares no types. | Same as HTML. It falls into a project by default, but it has no types, so it can only add lines. | The page says 'any language' organised into projects, and a repository with no declared build co
+D26	C	yes	5	5	Make and CMake targets are declared builds, and the no-build rule covers it anyway. | C has no visibility-based exported types like the page's examples. Non-static structs in headers are the closest equivalent. Projects (CMake or Make targets) still apply.
+D26	C++	yes	5	5	Same as C.
+D26	R	yes	5	5	R packages are a declared build unit, and a repository with no build still counts as one project. | R packages are projects. 'Exported types' map only loosely to S4, R5 or exported classes.
+D27	C#	yes	5	5	
+D27	F#	yes	5	5	
+D27	Visual Basic .NET	yes	5	5	
+D27	Java	yes	5	5	
+D27	Kotlin	yes	5	5	
+D27	Scala	yes	5	5	
+D27	Python	yes	5	5	
+D27	PHP	yes	5	5	
+D27	Ruby	yes	5	5	
+D27	Elixir	yes	5	5	
+D27	Erlang	yes	5	5	
+D27	Go	yes	5	5	
+D27	Swift	yes	5	5	
+D27	Objective-C	yes	5	5	
+D27	Dart	yes	5	5	
+D27	Rust	yes	5	5	
+D27	JavaScript	yes	5	5	
+D27	TypeScript	yes	5	5	
+D27	HTML	no	0	5	
+D27	CSS	no	0	5	
+D27	C	yes	5	5	
+D27	C++	yes	5	5	
+D27	R	yes	5	5	
+D28	C#	yes	5	5	
+D28	F#	yes	5	5	
+D28	Visual Basic .NET	yes	5	5	
+D28	Java	yes	5	5	
+D28	Kotlin	yes	5	5	
+D28	Scala	yes	5	5	
+D28	Python	yes	5	5	
+D28	PHP	yes	5	5	
+D28	Ruby	yes	5	5	
+D28	Elixir	yes	5	5	
+D28	Erlang	yes	5	5	
+D28	Go	yes	5	5	
+D28	Swift	yes	5	5	
+D28	Objective-C	yes	5	5	
+D28	Dart	yes	5	5	
+D28	Rust	yes	5	5	
+D28	JavaScript	yes	5	5	
+D28	TypeScript	yes	5	5	
+D28	HTML	yes	5	5	
+D28	CSS	yes	5	5	
+D28	C	yes	5	5	
+D28	C++	yes	5	5	
+D28	R	yes	5	5	
+D29	C#	yes	5	5	
+D29	F#	yes	5	5	
+D29	Visual Basic .NET	yes	5	5	
+D29	Java	yes	5	5	
+D29	Kotlin	yes	5	5	
+D29	Scala	yes	5	5	
+D29	Python	yes	5	5	
+D29	PHP	yes	5	5	
+D29	Ruby	yes	5	5	
+D29	Elixir	yes	5	5	
+D29	Erlang	yes	5	5	
+D29	Go	yes	5	5	
+D29	Swift	yes	5	5	
+D29	Objective-C	yes	5	5	
+D29	Dart	yes	5	5	
+D29	Rust	yes	5	5	
+D29	JavaScript	yes	5	5	
+D29	TypeScript	yes	5	5	
+D29	HTML	yes	5	5	
+D29	CSS	yes	5	5	The page says 'Any language', which by the rules includes styles. The page does not exclude CSS, but none of its examples names stylesheets. CSS is included on the plain reading of 'Any language'. | The page says 'Any language' and names markup (HTML) but never names styles. Under the rule that 'any
+D29	C	yes	5	5	
+D29	C++	yes	5	5	
+D29	R	yes	5	5	
+D31	C#	yes	5	5	The dimension reads only infrastructure and container manifests, never the language's source code. It applies to a repository 'whatever its programming language', so it is included for every language. The same caveat holds for all languages listed.
+D31	F#	yes	5	5	
+D31	Visual Basic .NET	yes	5	5	
+D31	Java	yes	5	5	
+D31	Kotlin	yes	5	5	
+D31	Scala	yes	5	5	
+D31	Python	yes	5	5	
+D31	PHP	yes	5	5	
+D31	Ruby	yes	5	5	
+D31	Elixir	yes	5	5	
+D31	Erlang	yes	5	5	
+D31	Go	yes	5	5	
+D31	Swift	yes	5	5	
+D31	Objective-C	yes	5	5	
+D31	Dart	yes	5	5	
+D31	Rust	yes	5	5	
+D31	JavaScript	yes	5	5	
+D31	TypeScript	yes	5	5	
+D31	HTML	yes	4	5	It applies to manifests 'in any repository, whatever its programming language'. HTML is not a programming language, and the dimension reads no markup, so I left it out. | The page covers manifests 'in any repository, whatever its programming language'. It reads Dockerfiles, Terraform and similar fil
+D31	CSS	yes	4	5	It applies to manifests 'in any repository, whatever its programming language'. CSS is not a programming language, and the dimension reads no styles, so I left it out. | Same reasoning as HTML. Applicability depends on the manifests in the repository, not on the language of its code. | The page says
+D31	C	yes	5	5	
+D31	C++	yes	5	5	
+D31	R	yes	5	5	
+D32	C#	yes	5	5	
+D32	F#	yes	5	5	
+D32	Visual Basic .NET	yes	5	5	
+D32	Java	yes	5	5	
+D32	Kotlin	yes	5	5	
+D32	Scala	yes	5	5	
+D32	Python	yes	5	5	
+D32	PHP	yes	5	5	
+D32	Ruby	yes	5	5	
+D32	Elixir	yes	5	5	
+D32	Erlang	yes	5	5	
+D32	Go	yes	5	5	
+D32	Swift	yes	5	5	
+D32	Objective-C	no	0	5	The page gives NSLog as an example of a log call, but the explicit language list leaves out Objective-C. NSLog can also be called from Swift, so I followed the closed list and excluded it. | The page cites NSLog as an example of a log call, but Objective-C is not in the closed list, and the page say
+D32	Dart	yes	5	5	
+D32	Rust	yes	5	5	
+D32	JavaScript	yes	5	5	
+D32	TypeScript	yes	5	5	
+D32	HTML	no	0	5	
+D32	CSS	no	0	5	
+D32	C	no	0	5	
+D32	C++	no	0	5	
+D32	R	no	0	5	
+D34	C#	yes	5	5	
+D34	F#	yes	5	5	
+D34	Visual Basic .NET	yes	5	5	
+D34	Java	yes	5	5	
+D34	Kotlin	yes	5	5	
+D34	Scala	yes	5	5	
+D34	Python	yes	5	5	
+D34	PHP	yes	5	5	
+D34	Ruby	yes	5	5	
+D34	Elixir	yes	5	5	
+D34	Erlang	yes	5	5	
+D34	Go	yes	5	5	
+D34	Swift	yes	5	5	
+D34	Objective-C	yes	5	5	
+D34	Dart	yes	5	5	
+D34	Rust	yes	5	5	
+D34	JavaScript	yes	5	5	
+D34	TypeScript	yes	5	5	
+D34	HTML	yes	5	5	The page says 'Any language' and reads history by path, not by syntax. Whether markup counts as production code depends on production-code.md, which is not shown here. | The page says any language, independent of syntax, and excludes no markup, so HTML is included. Its population is production code 
+D34	CSS	yes	5	5	The page says 'Any language' and reads history by path, not by syntax. Whether styles count as production code depends on production-code.md, which is not shown here. | The page says any language, independent of syntax, and excludes no styles, so CSS is included. Its population is production code as
+D34	C	yes	5	5	
+D34	C++	yes	5	5	
+D34	R	yes	5	5	
+D35	C#	yes	5	5	
+D35	F#	yes	5	5	
+D35	Visual Basic .NET	yes	5	5	Included, but it is unverified whether VB.NET appears on the production-lines list in production-code.md.
+D35	Java	yes	5	5	
+D35	Kotlin	yes	5	5	
+D35	Scala	yes	5	5	
+D35	Python	yes	5	5	
+D35	PHP	yes	5	5	
+D35	Ruby	yes	5	5	
+D35	Elixir	yes	5	5	
+D35	Erlang	yes	5	5	Included, but it is unverified whether Erlang appears on the production-lines list in production-code.md.
+D35	Go	yes	5	5	
+D35	Swift	yes	5	5	
+D35	Objective-C	yes	5	5	
+D35	Dart	yes	5	5	
+D35	Rust	yes	5	5	
+D35	JavaScript	yes	5	5	
+D35	TypeScript	yes	5	5	
+D35	HTML	no	1	5	The page applies to languages on the production-lines list in production-code.md, and that list is not shown. The examples are all about code modules, imports and declarations, so markup is assumed not to be on it. It would apply if the list includes HTML. | The page applies to languages on the prod
+D35	CSS	no	1	5	The page applies to languages on the production-lines list in production-code.md, and that list is not shown. Stylesheets are assumed not to be on it. It would apply if the list includes CSS. | The production-lines list is not shown. CSS is a style language, not a programming language, so I excluded
+D35	C	yes	5	5	
+D35	C++	yes	5	5	
+D35	R	yes	5	5	I assumed R is on the production-lines list as a general programming language, but the list is not shown. | R is assumed to be on the production-lines list in production-code.md, but that list is not shown here. | Included, but it is unverified whether R appears on the production-lines list in produ
+D36	C#	yes	5	5	
+D36	F#	yes	5	5	
+D36	Visual Basic .NET	yes	5	5	
+D36	Java	yes	5	5	
+D36	Kotlin	yes	5	5	
+D36	Scala	yes	5	5	
+D36	Python	yes	5	5	
+D36	PHP	yes	5	5	
+D36	Ruby	yes	5	5	
+D36	Elixir	yes	5	5	
+D36	Erlang	yes	5	5	
+D36	Go	yes	5	5	
+D36	Swift	yes	5	5	
+D36	Objective-C	yes	5	5	
+D36	Dart	yes	5	5	
+D36	Rust	yes	5	5	
+D36	JavaScript	yes	5	5	
+D36	TypeScript	yes	5	5	
+D36	HTML	yes	5	5	The page says 'Any language' without excluding markup, so HTML is included. The dimension reads CI and build configuration rather than code, so it applies to the repository regardless of its language.
+D36	CSS	yes	5	5	Same reasoning as HTML: 'Any language' includes styles, and the dimension depends only on pipeline configuration.
+D36	C	yes	5	5	
+D36	C++	yes	5	5	
+D36	R	yes	5	5	
+D37	C#	yes	5	5	
+D37	F#	yes	5	5	
+D37	Visual Basic .NET	yes	5	5	
+D37	Java	yes	5	5	
+D37	Kotlin	yes	5	5	
+D37	Scala	yes	5	5	
+D37	Python	yes	5	5	
+D37	PHP	yes	5	5	
+D37	Ruby	yes	5	5	
+D37	Elixir	yes	5	5	
+D37	Erlang	yes	5	5	
+D37	Go	yes	5	5	
+D37	Swift	yes	5	5	
+D37	Objective-C	yes	5	5	
+D37	Dart	yes	5	5	
+D37	Rust	yes	5	5	
+D37	JavaScript	yes	5	5	
+D37	TypeScript	yes	5	5	
+D37	HTML	yes	5	5	
+D37	CSS	yes	5	5	
+D37	C	yes	5	5	
+D37	C++	yes	5	5	
+D37	R	yes	5	5	
+D40	C#	yes	5	5	
+D40	F#	yes	5	5	
+D40	Visual Basic .NET	yes	5	5	
+D40	Java	yes	5	5	
+D40	Kotlin	yes	5	5	
+D40	Scala	yes	5	5	
+D40	Python	yes	5	5	
+D40	PHP	yes	5	5	
+D40	Ruby	yes	5	5	
+D40	Elixir	yes	5	5	
+D40	Erlang	yes	5	5	
+D40	Go	yes	5	5	
+D40	Swift	yes	5	5	
+D40	Objective-C	yes	5	5	
+D40	Dart	yes	5	5	
+D40	Rust	yes	5	5	
+D40	JavaScript	yes	5	5	
+D40	TypeScript	yes	5	5	
+D40	HTML	yes	5	5	
+D40	CSS	yes	5	5	
+D40	C	yes	5	5	
+D40	C++	yes	5	5	
+D40	R	yes	5	5	
+D41	C#	yes	5	5	
+D41	F#	yes	5	5	
+D41	Visual Basic .NET	yes	5	5	
+D41	Java	yes	5	5	
+D41	Kotlin	yes	5	5	
+D41	Scala	yes	5	5	
+D41	Python	yes	5	5	
+D41	PHP	yes	5	5	
+D41	Ruby	yes	5	5	
+D41	Elixir	yes	5	5	
+D41	Erlang	yes	5	5	
+D41	Go	yes	5	5	
+D41	Swift	yes	5	5	
+D41	Objective-C	yes	5	5	
+D41	Dart	yes	5	5	
+D41	Rust	yes	5	5	
+D41	JavaScript	yes	5	5	
+D41	TypeScript	yes	5	5	
+D41	HTML	yes	5	5	The page says 'Any language' and reads only committed Kubernetes YAML and seccomp JSON, not source code, so markup is not excluded.
+D41	CSS	yes	5	5	The page says 'Any language' and reads only committed Kubernetes YAML and seccomp JSON, not source code, so styles are not excluded.
+D41	C	yes	5	5	
+D41	C++	yes	5	5	
+D41	R	yes	5	5	
+D42	C#	yes	4	5	The page applies only to Kubernetes manifests written in YAML and says it does not depend on the product language, so no programming language's code is read.
+D42	F#	yes	4	5	
+D42	Visual Basic .NET	yes	4	5	
+D42	Java	yes	4	5	
+D42	Kotlin	yes	4	5	
+D42	Scala	yes	4	5	
+D42	Python	yes	4	5	
+D42	PHP	yes	4	5	
+D42	Ruby	yes	4	5	
+D42	Elixir	yes	4	5	
+D42	Erlang	yes	4	5	
+D42	Go	yes	4	5	
+D42	Swift	yes	4	5	
+D42	Objective-C	yes	4	5	
+D42	Dart	yes	4	5	
+D42	Rust	yes	4	5	
+D42	JavaScript	yes	4	5	Excluded for the same reason: only YAML Kubernetes manifests are in scope.
+D42	TypeScript	yes	4	5	
+D42	HTML	yes	4	5	The page reads Kubernetes YAML manifests and says it does not depend on the product's language, so a careful reader applies it to a repository in any language, markup included. | Excluded: markup is not the YAML manifest file kind the page reads. | The page names Kubernetes YAML manifests, not a sou
+D42	CSS	yes	4	5	The page reads Kubernetes YAML manifests and says it does not depend on the product's language, so a careful reader applies it to a repository in any language, styles included. | The page names Kubernetes YAML manifests, not a source language. It says the dimension does not depend on the product's l
+D42	C	yes	4	5	
+D42	C++	yes	4	5	
+D42	R	yes	4	5	
+D44	C#	yes	5	5	
+D44	F#	yes	5	5	
+D44	Visual Basic .NET	yes	5	5	
+D44	Java	yes	5	5	
+D44	Kotlin	yes	5	5	Kotlin is not named directly. It is covered by 'other languages that pin a JDK' (for example a Gradle Java toolchain), and Spring Boot is also used from Kotlin. | Not named directly. Included under 'other languages that pin a JDK', for example through a Gradle Java toolchain, and Spring Boot applies
+D44	Scala	yes	5	5	
+D44	Python	yes	5	5	
+D44	PHP	yes	5	5	
+D44	Ruby	yes	5	5	
+D44	Elixir	yes	5	5	
+D44	Erlang	yes	5	5	
+D44	Go	yes	5	5	
+D44	Swift	no	0	5	Excluded: no Swift runtime or framework is listed, and the list is closed. | Excluded. Neither the Swift runtime nor any Swift framework is on the closed list.
+D44	Objective-C	no	0	5	Excluded: no runtime or framework for it is listed. | Excluded. No Objective-C runtime or framework is on the closed list.
+D44	Dart	yes	5	5	
+D44	Rust	yes	5	5	
+D44	JavaScript	yes	5	5	
+D44	TypeScript	yes	5	5	
+D44	HTML	no	0	5	Excluded. HTML has no listed runtime. Vue and Angular are tied to npm manifests, which belong to JavaScript and TypeScript, not to HTML. | Excluded. The page reads declaration files only, and HTML has no runtime or framework on the list, although Vue and Angular projects contain markup.
+D44	CSS	no	0	5	Excluded. CSS has no runtime or framework on the list.
+D44	C	no	0	5	Excluded: no runtime or framework for it is listed.
+D44	C++	no	0	5	Excluded: no runtime or framework for it is listed.
+D44	R	no	0	5	Excluded: no runtime or framework for it is listed.
+DM1	C#	yes	5	5	
+DM1	F#	yes	5	5	
+DM1	Visual Basic .NET	yes	5	5	
+DM1	Java	yes	5	5	
+DM1	Kotlin	yes	5	5	
+DM1	Scala	yes	5	5	
+DM1	Python	yes	5	5	Included because it is named. Held references are found only where type hints are used.
+DM1	PHP	yes	5	5	
+DM1	Ruby	no	0	5	Excluded. The page gives Ruby as an example of code without field types, where no held references can be found. | Excluded: the page names Ruby as code without field types, where the dimension finds no held references. | Excluded. The page gives Ruby as an example of code without field types, where 
+DM1	Elixir	yes	3	5	Excluded. Struct fields have no declared types. Typespecs can describe them, but only as separate annotations, so this is borderline. | Included: struct field types can be stated through @type typespecs, though these are annotations rather than declarations. | Included. Struct fields can state their
+DM1	Erlang	yes	5	5	Included. Record fields can carry type annotations (-record(r, {f :: type()})), which counts as a stated field type. | Included: record fields can carry type annotations. | Included. Record fields can carry type annotations (-record(r, {a :: integer()})). | Included. Record definitions can annotate 
+DM1	Go	yes	5	5	
+DM1	Swift	yes	5	5	
+DM1	Objective-C	yes	5	5	Included. Not listed by the page, but ivars and properties declare their types. | Not in the example list, but instance variables and properties declare their types.
+DM1	Dart	yes	5	5	
+DM1	Rust	yes	5	5	
+DM1	JavaScript	yes	5	5	Included: the page lists it, with types stated by constructed initial values or annotations. | Included because the page lists it explicitly. Types are stated only through the type that a member's initial value constructs. | Included because the page lists it. Types come only from the value a member
+DM1	TypeScript	yes	5	5	
+DM1	HTML	no	0	5	
+DM1	CSS	no	0	5	
+DM1	C	yes	5	5	Included. Struct fields state their types, though aggregate roots are unusual in C. | Included: struct fields declare types, although C has no classes. | Included. Struct fields have declared types, though C has no classes and the domain-driven design style is unusual in C. | Included. Struct fields
+DM1	C++	yes	5	5	Included. Not listed by the page, but class members have declared types. | Not in the example list, but class and struct members declare their types.
+DM1	R	no	2	5	Excluded. R has no typed field declarations in its common object systems. | Included: S4 class slots declare types, but this is uncommon for domain modelling. | Excluded. R objects and lists have no declared member types. S4 slots are a marginal case. | Included. S4 classes declare slot types, but m
+DM2	C#	yes	5	5	
+DM2	F#	yes	5	5	
+DM2	Visual Basic .NET	yes	5	5	
+DM2	Java	yes	5	5	
+DM2	Kotlin	yes	5	5	
+DM2	Scala	yes	5	5	
+DM2	Python	yes	5	5	Members have declared types only when type annotations are used. The page names this case explicitly, so Python is included. | Included because the page lists it, but only Python with type annotations counts. | Included. It applies only where type annotations are used, as the page states. | Included
+DM2	PHP	yes	5	5	Members have declared types only with typed properties. The page names this case explicitly, so PHP is included. | Included. It applies only where properties are typed, as the page states. | Included. Counts only with typed properties. | Applies only to typed properties (PHP 7.4+); included on that 
+DM2	Ruby	no	0	5	Members have no declared types in the language itself. Sorbet and RBS are external, so Ruby is excluded. | Excluded: Ruby members have no declared type. | Excluded. Ruby attributes have no declared types. | Excluded. Members have no declared types. | Members have no declared types (Sorbet/RBS are ex
+DM2	Elixir	yes	3	5	Struct fields have no declared type. Only optional @type typespecs exist, so a careful reader would exclude Elixir. | Included: struct member types can be declared through @type typespecs, but this is an annotation rather than a declaration. | Included. Struct field types can be declared through @ty
+DM2	Erlang	yes	3	5	Record fields can carry optional type annotations, but these are typespecs, not declared member types. Excluded. | Included: record fields can carry type annotations. | Included. Record fields can carry type annotations. | Included. Record field type annotations are optional declared types. | Record
+DM2	Go	yes	5	5	
+DM2	Swift	yes	5	5	
+DM2	Objective-C	yes	5	5	Properties and ivars have declared types, but it is not among the page's examples.
+DM2	Dart	yes	5	5	
+DM2	Rust	yes	5	5	
+DM2	JavaScript	no	0	5	Members have no declared types, so JavaScript is excluded. | Excluded: plain JavaScript members have no declared type. Unlike DM1, this page does not list it or count constructed initial values. | Excluded. Plain JavaScript members have no declared type, so a member holds no id here. | Excluded. Mem
+DM2	TypeScript	yes	5	5	
+DM2	HTML	no	0	5	
+DM2	CSS	no	0	5	
+DM2	C	yes	5	5	Struct members have declared types, so C is included, although domain modelling in C is uncommon. | Included: struct members have declared types. | Included. Struct members have declared types, though domain models in C are rare. | Included. Struct members are typed, but C rarely declares a domain m
+DM2	C++	yes	5	5	Class members have declared types; not named in the examples but meets the criterion.
+DM2	R	no	2	5	Members have no declared types in ordinary R code. S4 slots are typed, but this is niche, so R is excluded. | Included: S4 slots have declared types, but this is uncommon. | Excluded. R has no declared member types. | Included. Only S4 slots declare types. | No declared member types; excluded.
+DM3	C#	yes	5	5	
+DM3	F#	yes	5	5	
+DM3	Visual Basic .NET	yes	5	5	
+DM3	Java	yes	5	5	
+DM3	Kotlin	yes	5	5	
+DM3	Scala	yes	5	5	
+DM3	Python	yes	5	5	
+DM3	PHP	yes	5	5	
+DM3	Ruby	yes	5	5	Included. Classes have attributes, and modules or gems can mark a boundary. Members are untyped, but the page does not require typed members.
+DM3	Elixir	yes	5	5	Structs are named types with fields, and modules can mark boundaries. | Included. Structs are named types with fields, and modules or applications can mark a boundary. | Structs defined in modules give named types with fields, so it is included. | Elixir structs are named types with fields, and modu
+DM3	Erlang	yes	5	5	Records are named types with fields, and modules or applications can mark a boundary, so Erlang is included. | Records are named types with fields, and modules exist. Records are a thin construct, but they meet the stated feature. | Included. Records are named types with fields, and modules or appli
+DM3	Go	yes	5	5	
+DM3	Swift	yes	5	5	
+DM3	Objective-C	yes	5	5	It has classes with properties, and frameworks or projects mark boundaries. Included. | Classes have properties, but there is no package system. Frameworks or projects can mark boundaries.
+DM3	Dart	yes	5	5	
+DM3	Rust	yes	5	5	
+DM3	JavaScript	yes	5	5	Classes with fields and ES modules or packages exist, but there are no declared types. It is included because classes are named types. | JavaScript has classes with fields and ES modules, so it is included even though it has no static type declarations.
+DM3	TypeScript	yes	5	5	
+DM3	HTML	no	0	5	
+DM3	CSS	no	0	5	
+DM3	C	yes	5	5	Structs are named types with members, and libraries or projects can mark a boundary, but C has no module system in the language. Included. | Structs give named types with data members, but C has no module or package system. Only projects or directories could mark a context boundary. | Included. C ha
+DM3	C++	yes	5	5	
+DM3	R	yes	5	5	S4 and R6 classes have named slots or fields, and packages mark boundaries, but this is uncommon. Included. | S4 and R6 classes have data members (slots or fields), and packages can mark boundaries, but this style is unusual in R. | Included. R has S4 and R5 classes with slots and packages that can 
+DM4	C#	yes	5	5	
+DM4	F#	no	2	5	The page excludes only F# aggregates written as modules of functions. F# can also declare object-oriented classes as entities, so F# is included. | Excluded. The page treats F# aggregates (modules of functions) as immutable by design, so never rich or anemic, although F# classes could be mutable. | 
+DM4	Visual Basic .NET	yes	5	5	
+DM4	Java	yes	5	5	
+DM4	Kotlin	yes	5	5	
+DM4	Scala	yes	5	5	
+DM4	Python	yes	5	5	
+DM4	PHP	yes	5	5	
+DM4	Ruby	yes	5	5	
+DM4	Elixir	no	0	5	The page names Elixir records as immutable by design and never rich or anemic, so Elixir is excluded. | Excluded. The page names Elixir records as immutable by design. Elixir is also not on the no-domain-model test list. | Excluded. The page names its records as immutable by design. | The page exclu
+DM4	Erlang	no	0	5	The page names Erlang records as immutable by design. Erlang does appear in the no-domain-model test order, but that path leads only to 'not measured', so Erlang is excluded. | Excluded. The page names Erlang records as immutable. Erlang is on the no-domain-model test list, but there it leads only t
+DM4	Go	yes	5	5	
+DM4	Swift	yes	5	5	
+DM4	Objective-C	yes	5	5	It is object-oriented but not in the example list. Included. | Not in the example list, but it is object-oriented and can declare mutable domain entities. | Not in the example list, but it is object-oriented and can declare domain entities, so rule A can apply. | Included. It is object-oriented but 
+DM4	Dart	yes	5	5	
+DM4	Rust	yes	5	5	
+DM4	JavaScript	yes	5	5	
+DM4	TypeScript	yes	5	5	
+DM4	HTML	no	0	5	
+DM4	CSS	no	0	5	
+DM4	C	no	0	5	C is not object-oriented, so it is excluded. | Excluded. C is not object-oriented. | Excluded. C is not object-oriented. | Excluded. C is not object-oriented.
+DM4	C++	yes	5	5	It is object-oriented but not in the example list. Included. | Not in the example list, but it is object-oriented and can declare mutable domain entities. | Not in the example list, but it is object-oriented and can declare domain entities, so rule A can apply. | Included. It is object-oriented but 
+DM4	R	no	0	5	R's object-oriented systems (S4, R5, R6) are rarely used for domain entities. A careful reader would not treat R as object-oriented code here, so it is excluded. | Excluded. Not listed and not typically object-oriented domain-entity code, although R5/R6 classes exist. | Excluded. R's class systems (
+DM5	C#	yes	5	5	
+DM5	F#	yes	5	5	Included under the general unit. Immutable F# types simply cannot offend.
+DM5	Visual Basic .NET	yes	5	5	
+DM5	Java	yes	5	5	
+DM5	Kotlin	yes	5	5	
+DM5	Scala	yes	5	5	
+DM5	Python	yes	5	5	
+DM5	PHP	yes	5	5	
+DM5	Ruby	yes	5	5	
+DM5	Elixir	yes	5	5	The page says immutable-data languages count in the population but cannot offend, so Elixir is included. | Its entities count in the population but cannot offend, because data is immutable. | Included. The page says entities in immutable languages count in the population but cannot offend. | The pag
+DM5	Erlang	yes	5	5	The page says immutable-data languages count in the population but cannot offend, so Erlang is included. | Its entities count in the population but cannot offend, because data is immutable. | Included. The page says entities in immutable languages count in the population but cannot offend. | The pag
+DM5	Go	yes	5	5	
+DM5	Swift	yes	5	5	
+DM5	Objective-C	yes	5	5	
+DM5	Dart	yes	5	5	
+DM5	Rust	yes	5	5	
+DM5	JavaScript	yes	5	5	
+DM5	TypeScript	yes	5	5	
+DM5	HTML	no	0	5	HTML is markup, which declares no entities, so it is excluded.
+DM5	CSS	no	0	5	CSS is styles, which declare no entities, so it is excluded.
+DM5	C	yes	5	5	The general unit covers entities in every language present, and C structs can model entities. Included. | The general unit covers entities in every language present, but entity-style domain models in C are rare. | Included. The general unit covers entities in every language present. C has structs bu
+DM5	C++	yes	5	5	
+DM5	R	yes	5	5	The general unit covers entities in every language present, and R can model entities. Included, though this is uncommon. | The general unit covers every language present, but entity-style domain models in R are rare. | Included. The general unit covers entities in every language present. Domain enti
+DM6	C#	yes	5	5	
+DM6	F#	yes	5	5	
+DM6	Visual Basic .NET	yes	5	5	
+DM6	Java	yes	5	5	
+DM6	Kotlin	yes	5	5	
+DM6	Scala	yes	5	5	
+DM6	Python	yes	5	5	
+DM6	PHP	yes	5	5	
+DM6	Ruby	yes	5	5	
+DM6	Elixir	yes	5	5	
+DM6	Erlang	yes	5	5	
+DM6	Go	yes	5	5	
+DM6	Swift	yes	5	5	
+DM6	Objective-C	yes	5	5	
+DM6	Dart	yes	5	5	
+DM6	Rust	yes	5	5	
+DM6	JavaScript	yes	5	5	
+DM6	TypeScript	yes	5	5	
+DM6	HTML	no	0	5	
+DM6	CSS	no	0	5	
+DM6	C	yes	5	5	C has no classes or modules, but it declares structs and enums, which the page lists. | It declares structs and enums, so it qualifies, though a domain layer in C is uncommon. | Included. C declares structs and enums, which are types. | C declares structs and enums but has no module construct. It qu
+DM6	C++	yes	5	5	
+DM6	R	yes	5	5	R declares classes through S4 setClass and R5 setRefClass, and its packages are declared in a DESCRIPTION manifest. It counts as declaring types or modules, but this is less conventional than in the other languages. | It declares classes (S4/R6) and packages, so it qualifies, though a domain layer i
+DM7	C#	yes	5	5	
+DM7	F#	yes	5	5	
+DM7	Visual Basic .NET	yes	5	5	
+DM7	Java	yes	5	5	
+DM7	Kotlin	yes	5	5	
+DM7	Scala	yes	5	5	
+DM7	Python	yes	5	5	
+DM7	PHP	yes	5	5	
+DM7	Ruby	yes	5	5	
+DM7	Elixir	yes	5	5	It declares named types through structs (defstruct), behaviours and protocols, so I counted it. It has no classes or interfaces in the usual sense. | Included. Structs and protocols count as named types. | Elixir structs and protocols count as named types.
+DM7	Erlang	yes	5	5	Its named types are records and -type declarations, and behaviours act like contracts. These are a loose fit for 'named types'. | It declares named records and -type types, and behaviours act as contracts. These are weaker than classes or interfaces, but I read them as named type declarations. | Inc
+DM7	Go	yes	5	5	
+DM7	Swift	yes	5	5	
+DM7	Objective-C	yes	5	5	
+DM7	Dart	yes	5	5	
+DM7	Rust	yes	5	5	
+DM7	JavaScript	yes	5	5	It declares classes, which the page names, but it has no interfaces or protocols. | Included. Classes are named types, even though JavaScript has no interfaces. | JavaScript declares named classes but has no interfaces. Repository classes without contracts still count.
+DM7	TypeScript	yes	5	5	
+DM7	HTML	no	0	5	
+DM7	CSS	no	0	5	
+DM7	C	yes	5	5	Its named types are only structs, which the page lists. It has no interfaces, so a repository contract would be a struct of function pointers. | It declares named structs, which the page names. It has no interfaces, so a repository would be a struct of function pointers. | Included. Structs are name
+DM7	C++	yes	5	5	
+DM7	R	yes	5	5	It has named types only through S4 or Reference classes (setClass, setRefClass). | It declares named types through S4, R5 and R6 classes. Much R code uses none of them. | Included. S4 setClass declares named classes, but this is marginal. | S4 and R5 classes are named types, though this style is rar
+DM9	C#	yes	5	5	
+DM9	F#	yes	5	5	
+DM9	Visual Basic .NET	yes	5	5	
+DM9	Java	yes	5	5	
+DM9	Kotlin	yes	5	5	
+DM9	Scala	yes	5	5	
+DM9	Python	yes	5	5	Classes are named types with members, so Python qualifies.
+DM9	PHP	yes	5	5	Classes are named types with members, so PHP qualifies.
+DM9	Ruby	yes	5	5	Classes are named types with members, so Ruby qualifies.
+DM9	Elixir	yes	5	5	Structs, declared with defstruct inside a module, have named fields, which fits. | Its structs are named types with fields as members. Most of its code is module functions, which the page assigns to the module as the place. | Its only named types with members are structs declared with defstruct insi
+DM9	Erlang	yes	5	5	Records with fields may count as named types with members, but they are not classes or structs in the usual sense. The 'production-lines list' is also not shown on the page. | Its records are named types with fields, which I read as members. The production-lines list is not given here, so I assumed 
+DM9	Go	yes	5	5	It has no classes, but structs and interfaces are named types with members. | Structs and interfaces are named types with members, so Go qualifies.
+DM9	Swift	yes	5	5	
+DM9	Objective-C	yes	5	5	
+DM9	Dart	yes	5	5	
+DM9	Rust	yes	5	5	
+DM9	JavaScript	yes	5	5	ES classes are named types with members, so JavaScript qualifies.
+DM9	TypeScript	yes	5	5	
+DM9	HTML	no	0	5	
+DM9	CSS	no	0	5	
+DM9	C	yes	5	5	Structs declare named types with members (fields), which fits. The production-lines list is not shown. | Its structs are named types with members. It has no methods, so predicates would sit in module functions. | It has no classes, but structs are named types with members, which the page gives as an
+DM9	C++	yes	5	5	
+DM9	R	yes	5	5	S4 and Reference classes declare slots or fields and methods. The production-lines list is not shown. | Its S4, R5 and R6 classes have slots or fields as members, but many R codebases declare no such types. | Named types with members exist only through S4 setClass, R5 setRefClass or R6 classes, so I
+DM10	C#	yes	5	5	
+DM10	F#	yes	5	5	
+DM10	Visual Basic .NET	yes	5	5	
+DM10	Java	yes	5	5	
+DM10	Kotlin	yes	5	5	
+DM10	Scala	yes	5	5	
+DM10	Python	yes	5	5	
+DM10	PHP	yes	5	5	
+DM10	Ruby	yes	5	5	
+DM10	Elixir	yes	5	5	
+DM10	Erlang	yes	5	5	Erlang can persist data (for example with Mnesia), but a DDD-style aggregate model is rare. I included it.
+DM10	Go	yes	5	5	
+DM10	Swift	yes	5	5	
+DM10	Objective-C	yes	5	5	
+DM10	Dart	yes	5	5	
+DM10	Rust	yes	5	5	
+DM10	JavaScript	yes	5	5	
+DM10	TypeScript	yes	5	5	
+DM10	HTML	no	0	5	The page does not exclude markup. Still, HTML is not code that saves domain objects to storage through repositories or sessions, so it is excluded. | I excluded it because markup cannot save domain objects to storage. The page says 'any language', but the condition it sets cannot hold for markup. | 
+DM10	CSS	no	0	5	The page does not exclude styles. Still, CSS cannot save domain objects to storage, so it is excluded. | I excluded it because styles cannot save domain objects to storage. | The page says 'any language', but CSS cannot save domain objects to storage, so it lacks the feature and is excluded. | Exclu
+DM10	C	yes	5	5	C can save domain objects to storage, though repository or unit-of-work patterns are uncommon in it. I included it. | It can save to storage, but a domain-driven aggregate model in C is rare. It is included because the feature exists. | Code in C can save domain objects to storage, but an aggregate-
+DM10	C++	yes	5	5	
+DM10	R	yes	5	5	R can write to storage, but DDD-style aggregate persistence in R is very unusual. I included it because the condition can hold. | It can write to databases, but domain-driven aggregate modelling in R is rare. It is included because the feature exists. | R can write to storage, but a DDD-style domain
+DM11	C#	yes	5	5	
+DM11	F#	yes	5	5	F# classes and records can be entities, though module-and-fold aggregates are excluded. I included it. | Aggregates written as a module and fold are excluded, but F# can still declare entity types such as classes or records. | Aggregates written as a module and fold are excluded, but F# can declare 
+DM11	Visual Basic .NET	yes	5	5	
+DM11	Java	yes	5	5	
+DM11	Kotlin	yes	5	5	
+DM11	Scala	yes	5	5	
+DM11	Python	yes	5	5	
+DM11	PHP	yes	5	5	
+DM11	Ruby	yes	5	5	
+DM11	Elixir	yes	5	5	The page names Elixir schema modules as entities, though aggregates written as modules with a fold are out of scope. I included it. | The page explicitly names Elixir schemas as entities, while aggregates written as a module and fold are excluded. I included it. | The page counts Elixir schemas as e
+DM11	Erlang	yes	5	5	Erlang has no classes or constructors. Entities could be records or persistence-mapped modules. The page keeps such entities in scope and scores them clean, so it applies. | It can declare entities as records, and the page keeps constructor-less languages in the population as clean. I included it, b
+DM11	Go	yes	5	5	
+DM11	Swift	yes	5	5	
+DM11	Objective-C	yes	5	5	
+DM11	Dart	yes	5	5	
+DM11	Rust	yes	5	5	
+DM11	JavaScript	yes	5	5	
+DM11	TypeScript	yes	5	5	
+DM11	HTML	no	0	5	I excluded it because markup cannot declare aggregates or entities. | HTML cannot declare aggregates or entities, so it is excluded.
+DM11	CSS	no	0	5	I excluded it because styles cannot declare aggregates or entities. | CSS cannot declare aggregates or entities, so it is excluded.
+DM11	C	yes	5	5	C has no constructors, but it can declare a struct mapped to a table. The page covers constructor-less languages and scores their entities clean. | The page counts a struct mapped to a table as an entity, so C can declare entities, which are then built by literal or by function. I included it. | Str
+DM11	C++	yes	5	5	
+DM11	R	yes	5	5	R rarely declares entities, but it can, for example with R6 or S4 classes or ORM-like models. A careful reader would include it. | It can declare entity classes through R6 or S4, but this is rare. I included it. | Entities are possible through S4 or R6 classes, but this is uncommon. | R can declare 
+DM12	C#	yes	5	5	
+DM12	F#	no	0	5	It is a .NET language with the same DateTime APIs, but the page names only C# and Visual Basic .NET and says no other language is covered. | F# is also a .NET language with the same ambient sources, but the page names only C# and Visual Basic .NET and says it covers no other language. | F# is a .NET
+DM12	Visual Basic .NET	yes	5	5	
+DM12	Java	no	0	5	
+DM12	Kotlin	no	0	5	
+DM12	Scala	no	0	5	
+DM12	Python	no	0	5	
+DM12	PHP	no	0	5	
+DM12	Ruby	no	0	5	
+DM12	Elixir	no	0	5	
+DM12	Erlang	no	0	5	
+DM12	Go	no	0	5	
+DM12	Swift	no	0	5	
+DM12	Objective-C	no	0	5	
+DM12	Dart	no	0	5	
+DM12	Rust	no	0	5	
+DM12	JavaScript	no	0	5	
+DM12	TypeScript	no	0	5	
+DM12	HTML	no	0	5	
+DM12	CSS	no	0	5	
+DM12	C	no	0	5	
+DM12	C++	no	0	5	
+DM12	R	no	0	5	
+ED1	C#	yes	5	5	
+ED1	F#	yes	5	5	
+ED1	Visual Basic .NET	yes	5	5	
+ED1	Java	yes	5	5	
+ED1	Kotlin	yes	5	5	
+ED1	Scala	yes	5	5	
+ED1	Python	yes	5	5	
+ED1	PHP	yes	5	5	
+ED1	Ruby	yes	5	5	
+ED1	Elixir	yes	5	5	
+ED1	Erlang	yes	5	5	
+ED1	Go	yes	5	5	
+ED1	Swift	yes	5	5	
+ED1	Objective-C	yes	5	5	
+ED1	Dart	yes	5	5	
+ED1	Rust	yes	5	5	
+ED1	JavaScript	yes	5	5	
+ED1	TypeScript	yes	5	5	
+ED1	HTML	no	0	5	HTML is markup, not code that handles delivered events or messages; inline event attributes are really JavaScript, so it was excluded. | HTML has event attributes such as onclick, but the handling code there is JavaScript. HTML markup itself does not handle delivered messages, so it is excluded. | E
+ED1	CSS	no	0	5	CSS is a style language with no event or message handling, so it was excluded.
+ED1	C	yes	5	5	C has no handler frameworks of the usual kind, but it can register callbacks for broker messages, so it applies. | Has no handler or consumer frameworks of its own, but callbacks registered for delivered messages are possible through function pointers. | C has no handler types, but it can register c
+ED1	C++	yes	5	5	
+ED1	R	yes	5	5	Event or message handling in R is uncommon, but any programming language can register callbacks for delivered messages. | Message handling is rare in R, though event callbacks exist (for example Shiny observers and later/promises), so it was included. | R is seldom used for message-driven services, 
+ED2	C#	yes	5	5	
+ED2	F#	yes	5	5	
+ED2	Visual Basic .NET	yes	5	5	
+ED2	Java	yes	5	5	
+ED2	Kotlin	yes	5	5	
+ED2	Scala	yes	5	5	
+ED2	Python	yes	5	5	Handlers declare the message through type hints or registration. Included. | No compile-time generic handler interface is required, but handler classes typed over a message (Generic/typing, framework handlers) declare which message they handle. | Python handlers declare the handled message through t
+ED2	PHP	yes	5	5	Handlers declare their message through type-hinted handle/__invoke methods (for example Symfony Messenger), so it was included. | PHP handlers declare the message through a type hint or attribute (for example Symfony Messenger), so it is included. | No generics, but handlers declare the message thro
+ED2	Ruby	yes	5	5	Ruby is dynamically typed, but handler frameworks declare the handled message class. Included. | Dynamically typed; handlers declare their message only by convention or registration, so it was included as a careful reading. | Ruby is dynamically typed. Handler frameworks still declare the handled me
+ED2	Elixir	yes	5	5	Elixir pattern-matches on the message in handle_call, analogous to the Erlang case. Included. | Uses synchronous request callbacks (handle_call) that match the message like Erlang, so it was included by analogy. | Elixir matches messages in handle_call clauses like Erlang does, so it is included. Th
+ED2	Erlang	yes	5	5	
+ED2	Go	yes	5	5	Interfaces and generics allow handler types per message type, so it was included. | Go can declare a handler over a message type with generics (since 1.18) or typed handler registration, so it is included. | Included. Go has no generic handler interface by convention, but handlers are commonly decla
+ED2	Swift	yes	5	5	
+ED2	Objective-C	yes	4	5	Handlers could declare messages through protocols. This is uncommon, but included. | Protocol-based handlers can declare their messages, but the idiom is uncommon. | Objective-C has no common pattern for a handler declaring the message type it handles (only lightweight generics or protocols), so it 
+ED2	Dart	yes	5	5	
+ED2	Rust	yes	5	5	
+ED2	JavaScript	yes	5	5	JavaScript has no static types, but handlers can still declare their message through registration or a decorator. Included. | No type-level declaration; handlers declare their message through registration or the class pattern, so it was included. | JavaScript has no generics. Handlers can still decl
+ED2	TypeScript	yes	5	5	
+ED2	HTML	no	0	5	
+ED2	CSS	no	0	5	
+ED2	C	no	1	5	C has no generic handler interfaces or idiomatic typed handler declarations. Excluded. | Has no generics, interfaces or callback pattern matching through which a handler declares its message type, so it was excluded. | C has no generic interfaces or pattern-matched callbacks, so a handler cannot dec
+ED2	C++	yes	5	5	Template handler interfaces are possible but uncommon. Included.
+ED2	R	no	1	5	R has no idiomatic message-type handler declarations. Excluded. | Has no handler-per-message-type idiom and no typed declaration, so it was excluded. | R has no common handler-declares-message-type mechanism, so it is excluded. | Included. Message-handler architectures are rare in R, but the languag
+ED3	C#	yes	5	5	
+ED3	F#	yes	5	5	
+ED3	Visual Basic .NET	yes	5	5	
+ED3	Java	yes	5	5	
+ED3	Kotlin	yes	5	5	
+ED3	Scala	yes	5	5	
+ED3	Python	yes	5	5	
+ED3	PHP	yes	5	5	
+ED3	Ruby	yes	5	5	
+ED3	Elixir	yes	5	5	Events are named as structs or atoms, so it was included. | In Elixir, events are named as structs or atoms, so it is included.
+ED3	Erlang	yes	5	5	No classes or structs, but records and tagged tuples or atoms can name events, which counts as a named event in code. | Has no classes; events are named as records, or as tagged tuples and atoms, which count as values of a closed set. | Erlang has no classes. Events can still be named as records or 
+ED3	Go	yes	5	5	
+ED3	Swift	yes	5	5	
+ED3	Objective-C	yes	5	5	
+ED3	Dart	yes	5	5	
+ED3	Rust	yes	5	5	
+ED3	JavaScript	yes	5	5	Events are named as classes or as string or constant sets, so it was included. | JavaScript has classes and constant sets that can name events, so it qualifies even though it has no static types. | No native enums or records, but classes and closed sets of string constants name events.
+ED3	TypeScript	yes	5	5	
+ED3	HTML	no	0	5	HTML is markup with no declared event types, so it was excluded. | HTML is markup and declares no named event types, so it is excluded.
+ED3	CSS	no	0	5	CSS is a style language with no event types, so it was excluded. | CSS is a stylesheet language and declares no named event types, so it is excluded.
+ED3	C	yes	5	5	Structs and enums can name events, so the page applies. | Events can be named as structs or as enum values, so it was included.
+ED3	C++	yes	5	5	
+ED3	R	yes	5	5	Events can be named through S4 or R5 classes or factor levels, so an event can have a name in the code, though this is unusual. | Events can be named as S4 or R6 classes, but this is rare. | In R, events can be named as S4 or R6 classes or as values of a closed set, so it is included. | R can name e
+ED4	C#	yes	5	5	
+ED4	F#	yes	5	5	
+ED4	Visual Basic .NET	yes	5	5	
+ED4	Java	yes	5	5	
+ED4	Kotlin	yes	5	5	
+ED4	Scala	yes	5	5	
+ED4	Python	yes	5	5	
+ED4	PHP	yes	5	5	
+ED4	Ruby	yes	5	5	
+ED4	Elixir	yes	5	5	
+ED4	Erlang	yes	5	5	
+ED4	Go	yes	5	5	
+ED4	Swift	yes	5	5	
+ED4	Objective-C	yes	5	5	
+ED4	Dart	yes	5	5	
+ED4	Rust	yes	5	5	
+ED4	JavaScript	yes	5	5	
+ED4	TypeScript	yes	5	5	
+ED4	HTML	no	0	5	
+ED4	CSS	no	0	5	
+ED4	C	yes	5	5	
+ED4	C++	yes	5	5	
+ED4	R	yes	5	5	
+ES1	C#	yes	5	5	
+ES1	F#	yes	5	5	
+ES1	Visual Basic .NET	yes	5	5	
+ES1	Java	yes	5	5	
+ES1	Kotlin	yes	5	5	
+ES1	Scala	yes	5	5	
+ES1	Python	yes	5	5	
+ES1	PHP	yes	5	5	
+ES1	Ruby	yes	5	5	
+ES1	Elixir	yes	5	5	
+ES1	Erlang	yes	5	5	
+ES1	Go	yes	5	5	
+ES1	Swift	yes	5	5	
+ES1	Objective-C	yes	5	5	
+ES1	Dart	yes	5	5	
+ES1	Rust	yes	5	5	
+ES1	JavaScript	yes	5	5	
+ES1	TypeScript	yes	5	5	
+ES1	HTML	no	0	5	
+ES1	CSS	no	0	5	
+ES1	C	yes	5	5	C has no framework for event sourcing, but event folds can be written as functions over structs, so it is included.
+ES1	C++	yes	5	5	
+ES1	R	yes	5	5	The page applies to any language whose code is event-sourced. That is rare in R but possible. | R is a programming language and event-sourced code can be written in it, though this is rare. It is included because the page sets no language limit beyond event-sourced source code. | Event sourcing in R
+ES2	C#	yes	5	5	
+ES2	F#	yes	5	5	
+ES2	Visual Basic .NET	yes	5	5	
+ES2	Java	yes	5	5	
+ES2	Kotlin	yes	5	5	
+ES2	Scala	yes	5	5	
+ES2	Python	yes	5	5	
+ES2	PHP	yes	5	5	
+ES2	Ruby	yes	5	5	
+ES2	Elixir	yes	5	5	It is a single-assignment language like Erlang, so the page applies, but no event can ever be mutable. | Included. Elixir is single-assignment like Erlang, so its events would never count as mutable, but the dimension still applies. | Like Erlang, its values are immutable, so no event is ever mutabl
+ES2	Erlang	yes	5	5	Included. The page names Erlang explicitly and says its events can never be mutable. It is in scope but can only score as immutable. | Included. The page names Erlang among single-assignment languages where no event is mutable. The dimension still applies; such events simply never count as mutable. 
+ES2	Go	yes	5	5	
+ES2	Swift	yes	5	5	
+ES2	Objective-C	yes	5	5	
+ES2	Dart	yes	5	5	
+ES2	Rust	yes	5	5	
+ES2	JavaScript	yes	5	5	
+ES2	TypeScript	yes	5	5	
+ES2	HTML	no	0	5	Left out. The page needs code that stores and replays events and reads type declarations. Markup has neither, so it cannot have event sourcing. | Excluded. The page reads type declarations in event-sourced code, and markup cannot declare persisted event types. | Excluded. The page says 'any language
+ES2	CSS	no	0	5	Left out. Styles have no event sourcing and no type declarations. | Excluded. The page reads type declarations in event-sourced code, and stylesheets cannot declare persisted event types. | Excluded. Styles cannot implement event sourcing, and they declare no types.
+ES2	C	yes	5	5	Structs serve as type declarations, so the page applies. | Included. C has structs, which the page counts as type declarations, and event-sourced code can be written in it. Its event sourcing is uncommon. | Its type declarations are structs, which count as the language's equivalent of classes.
+ES2	C++	yes	5	5	
+ES2	R	yes	5	5	It has class and struct-like equivalents (S4 or R5 classes or lists) and could be event-sourced, though this is unusual. | Included. R has event-sourcing-capable code and type equivalents (S4 and R5 classes, lists), but such code is unusual in R. | Included. R has class systems (S4, R5/R6) that can 
+ES3	C#	yes	5	5	
+ES3	F#	yes	5	5	
+ES3	Visual Basic .NET	yes	5	5	
+ES3	Java	yes	5	5	
+ES3	Kotlin	yes	5	5	
+ES3	Scala	yes	5	5	
+ES3	Python	yes	5	5	
+ES3	PHP	yes	5	5	
+ES3	Ruby	yes	5	5	
+ES3	Elixir	yes	5	5	
+ES3	Erlang	yes	5	5	
+ES3	Go	yes	5	5	
+ES3	Swift	yes	5	5	
+ES3	Objective-C	yes	5	5	
+ES3	Dart	yes	5	5	
+ES3	Rust	yes	5	5	
+ES3	JavaScript	yes	5	5	
+ES3	TypeScript	yes	5	5	
+ES3	HTML	yes	3	5	The page says 'Any language' and does not exclude markup, so HTML is included. Markup cannot itself declare event types appended to an event store, so in practice it would rarely contribute. | Included because the page says 'Any language' and does not exclude markup. In practice markup cannot keep s
+ES3	CSS	yes	3	5	The page says 'Any language' and does not exclude styles, so CSS is included. Styles cannot declare stored event types, so in practice CSS would not contribute. | Included because the page says 'Any language' and does not exclude styles. In practice styles cannot keep an event log, so the dimension 
+ES3	C	yes	5	5	Included. C can declare stored event types as structs. Event sourcing in C is rare.
+ES3	C++	yes	5	5	
+ES3	R	yes	5	5	Included. R can declare stored event types through its class systems. Event sourcing in R is rare.
+GD1	C#	yes	5	5	
+GD1	F#	yes	5	5	
+GD1	Visual Basic .NET	yes	5	5	
+GD1	Java	yes	5	5	
+GD1	Kotlin	yes	5	5	
+GD1	Scala	yes	5	5	
+GD1	Python	yes	5	5	
+GD1	PHP	yes	5	5	
+GD1	Ruby	yes	5	5	
+GD1	Elixir	yes	5	5	
+GD1	Erlang	yes	5	5	Erlang string literals are lists of characters (or binaries), but double-quoted string literal syntax exists, so the language has string literals.
+GD1	Go	yes	5	5	
+GD1	Swift	yes	5	5	
+GD1	Objective-C	yes	5	5	
+GD1	Dart	yes	5	5	
+GD1	Rust	yes	5	5	
+GD1	JavaScript	yes	5	5	
+GD1	TypeScript	yes	5	5	
+GD1	HTML	no	0	5	
+GD1	CSS	no	0	5	
+GD1	C	yes	5	5	
+GD1	C++	yes	5	5	
+GD1	R	yes	5	5	
+IC1	C#	yes	5	5	
+IC1	F#	yes	5	5	
+IC1	Visual Basic .NET	yes	5	5	
+IC1	Java	yes	5	5	
+IC1	Kotlin	yes	5	5	
+IC1	Scala	yes	5	5	
+IC1	Python	yes	5	5	
+IC1	PHP	yes	5	5	
+IC1	Ruby	yes	5	5	
+IC1	Elixir	yes	5	5	
+IC1	Erlang	yes	5	5	
+IC1	Go	yes	5	5	
+IC1	Swift	yes	5	5	
+IC1	Objective-C	yes	5	5	
+IC1	Dart	yes	5	5	
+IC1	Rust	yes	5	5	
+IC1	JavaScript	yes	5	5	
+IC1	TypeScript	yes	5	5	
+IC1	HTML	no	0	5	
+IC1	CSS	no	0	5	
+IC1	C	yes	5	5	
+IC1	C++	yes	5	5	
+IC1	R	yes	5	5	
+M1	C#	yes	5	5	
+M1	F#	yes	5	5	
+M1	Visual Basic .NET	yes	5	5	
+M1	Java	yes	5	5	
+M1	Kotlin	yes	5	5	
+M1	Scala	yes	5	5	
+M1	Python	yes	5	5	
+M1	PHP	yes	5	5	
+M1	Ruby	yes	5	5	
+M1	Elixir	yes	5	5	
+M1	Erlang	yes	5	5	
+M1	Go	yes	5	5	
+M1	Swift	yes	5	5	
+M1	Objective-C	yes	5	5	
+M1	Dart	yes	5	5	
+M1	Rust	yes	5	5	
+M1	JavaScript	yes	5	5	
+M1	TypeScript	yes	5	5	
+M1	HTML	yes	5	5	
+M1	CSS	yes	5	5	
+M1	C	yes	5	5	
+M1	C++	yes	5	5	
+M1	R	yes	5	5	
+M2	C#	yes	5	5	
+M2	F#	yes	5	5	
+M2	Visual Basic .NET	yes	5	5	
+M2	Java	yes	5	5	
+M2	Kotlin	yes	5	5	
+M2	Scala	yes	5	5	
+M2	Python	yes	5	5	
+M2	PHP	yes	5	5	
+M2	Ruby	yes	5	5	
+M2	Elixir	yes	5	5	
+M2	Erlang	yes	5	5	
+M2	Go	yes	5	5	
+M2	Swift	yes	5	5	
+M2	Objective-C	yes	5	5	
+M2	Dart	yes	5	5	
+M2	Rust	yes	5	5	
+M2	JavaScript	yes	5	5	
+M2	TypeScript	yes	5	5	
+M2	HTML	yes	5	5	
+M2	CSS	yes	5	5	
+M2	C	yes	5	5	
+M2	C++	yes	5	5	
+M2	R	yes	5	5	
+M3	C#	yes	5	5	
+M3	F#	yes	5	5	
+M3	Visual Basic .NET	yes	5	5	
+M3	Java	yes	5	5	
+M3	Kotlin	yes	5	5	
+M3	Scala	yes	5	5	
+M3	Python	yes	5	5	
+M3	PHP	yes	5	5	
+M3	Ruby	yes	5	5	
+M3	Elixir	yes	5	5	
+M3	Erlang	yes	5	5	
+M3	Go	yes	5	5	
+M3	Swift	yes	5	5	
+M3	Objective-C	yes	5	5	
+M3	Dart	yes	5	5	
+M3	Rust	yes	5	5	
+M3	JavaScript	yes	5	5	
+M3	TypeScript	yes	5	5	
+M3	HTML	yes	5	5	The page says 'Any language' and does not exclude markup. It reads the layout of production code and tests, so HTML is included, though it rarely has tests set apart. | The page says 'Any language' and excludes nothing, so HTML is included. Whether HTML files count as production code depends on prod
+M3	CSS	yes	5	5	The page says 'Any language' and does not exclude styles. It reads the layout of production code and tests, so CSS is included, though it rarely has tests set apart. | The page says 'Any language' and excludes nothing, so CSS is included. Whether CSS files count as production code depends on product
+M3	C	yes	5	5	
+M3	C++	yes	5	5	
+M3	R	yes	5	5	
+M4	C#	yes	5	5	
+M4	F#	yes	5	5	
+M4	Visual Basic .NET	yes	5	5	
+M4	Java	yes	5	5	
+M4	Kotlin	yes	5	5	
+M4	Scala	yes	5	5	
+M4	Python	yes	5	5	
+M4	PHP	yes	5	5	
+M4	Ruby	yes	5	5	
+M4	Elixir	yes	5	5	
+M4	Erlang	yes	5	5	
+M4	Go	yes	5	5	
+M4	Swift	yes	5	5	
+M4	Objective-C	yes	5	5	
+M4	Dart	yes	5	5	
+M4	Rust	yes	5	5	
+M4	JavaScript	yes	5	5	
+M4	TypeScript	yes	5	5	
+M4	HTML	yes	5	5	
+M4	CSS	yes	5	5	
+M4	C	yes	5	5	
+M4	C++	yes	5	5	
+M4	R	yes	5	5	
+P1	C#	yes	5	5	
+P1	F#	yes	5	5	
+P1	Visual Basic .NET	yes	5	5	
+P1	Java	yes	5	5	
+P1	Kotlin	yes	5	5	
+P1	Scala	yes	5	5	
+P1	Python	yes	5	5	
+P1	PHP	yes	5	5	
+P1	Ruby	yes	5	5	
+P1	Elixir	yes	5	5	
+P1	Erlang	yes	5	5	
+P1	Go	yes	5	5	
+P1	Swift	yes	5	5	
+P1	Objective-C	yes	5	5	
+P1	Dart	yes	5	5	
+P1	Rust	yes	5	5	
+P1	JavaScript	yes	5	5	
+P1	TypeScript	yes	5	5	
+P1	HTML	yes	5	5	
+P1	CSS	yes	5	5	
+P1	C	yes	5	5	
+P1	C++	yes	5	5	
+P1	R	yes	5	5	
+P2	C#	yes	5	5	
+P2	F#	yes	5	5	
+P2	Visual Basic .NET	yes	5	5	
+P2	Java	yes	5	5	
+P2	Kotlin	yes	5	5	
+P2	Scala	yes	5	5	
+P2	Python	yes	5	5	
+P2	PHP	yes	5	5	
+P2	Ruby	yes	5	5	
+P2	Elixir	yes	5	5	
+P2	Erlang	yes	5	5	
+P2	Go	yes	5	5	
+P2	Swift	yes	5	5	
+P2	Objective-C	yes	5	5	
+P2	Dart	yes	5	5	
+P2	Rust	yes	5	5	
+P2	JavaScript	yes	5	5	
+P2	TypeScript	yes	5	5	
+P2	HTML	no	0	5	
+P2	CSS	no	0	5	
+P2	C	yes	5	5	
+P2	C++	yes	5	5	
+P2	R	yes	5	5	R is a programming language, but R repositories are mostly analysis scripts or packages rather than operated services. The page still says any programming language, so R is included. | R is a programming language, but it is mostly used for analysis scripts and packages rather than shipped services. 
+P3	C#	yes	5	5	
+P3	F#	yes	5	5	
+P3	Visual Basic .NET	yes	5	5	
+P3	Java	yes	5	5	
+P3	Kotlin	yes	5	5	
+P3	Scala	yes	5	5	
+P3	Python	yes	5	5	
+P3	PHP	yes	5	5	
+P3	Ruby	yes	5	5	
+P3	Elixir	yes	5	5	
+P3	Erlang	yes	5	5	
+P3	Go	yes	5	5	
+P3	Swift	yes	5	5	
+P3	Objective-C	yes	5	5	
+P3	Dart	yes	5	5	
+P3	Rust	yes	5	5	
+P3	JavaScript	yes	5	5	
+P3	TypeScript	yes	5	5	
+P3	HTML	yes	5	5	
+P3	CSS	yes	5	5	
+P3	C	yes	5	5	
+P3	C++	yes	5	5	
+P3	R	yes	5	5	
+P4	C#	yes	5	5	
+P4	F#	yes	5	5	
+P4	Visual Basic .NET	yes	5	5	
+P4	Java	yes	5	5	
+P4	Kotlin	yes	5	5	
+P4	Scala	yes	5	5	
+P4	Python	yes	5	5	
+P4	PHP	yes	5	5	
+P4	Ruby	yes	5	5	
+P4	Elixir	yes	5	5	
+P4	Erlang	yes	5	5	
+P4	Go	yes	5	5	
+P4	Swift	yes	5	5	
+P4	Objective-C	yes	5	5	
+P4	Dart	yes	5	5	
+P4	Rust	yes	5	5	
+P4	JavaScript	yes	5	5	
+P4	TypeScript	yes	5	5	
+P4	HTML	yes	5	5	
+P4	CSS	yes	5	5	
+P4	C	yes	5	5	
+P4	C++	yes	5	5	
+P4	R	yes	5	5	
+P5	C#	yes	5	5	
+P5	F#	yes	5	5	
+P5	Visual Basic .NET	yes	5	5	
+P5	Java	yes	5	5	
+P5	Kotlin	yes	5	5	
+P5	Scala	yes	5	5	
+P5	Python	yes	5	5	
+P5	PHP	yes	5	5	
+P5	Ruby	yes	5	5	
+P5	Elixir	yes	5	5	
+P5	Erlang	yes	5	5	
+P5	Go	yes	5	5	
+P5	Swift	yes	5	5	
+P5	Objective-C	yes	5	5	
+P5	Dart	yes	5	5	
+P5	Rust	yes	5	5	
+P5	JavaScript	yes	5	5	
+P5	TypeScript	yes	5	5	
+P5	HTML	yes	5	5	The page says any language, but its in-product backup check reads production code, which HTML and CSS rarely contain. The other evidence (IaC, manifests, docs) does not depend on language, so HTML is included. | The page says 'Any language' with no exclusion, so markup is included. In practice the e
+P5	CSS	yes	5	5	The page says any language, but its in-product backup check reads production code, which HTML and CSS rarely contain. The other evidence (IaC, manifests, docs) does not depend on language, so CSS is included. | The page says 'Any language' with no exclusion, so styles are included. In practice the e
+P5	C	yes	5	5	
+P5	C++	yes	5	5	
+P5	R	yes	5	5	
+P6	C#	yes	5	5	
+P6	F#	yes	5	5	
+P6	Visual Basic .NET	yes	5	5	
+P6	Java	yes	5	5	
+P6	Kotlin	yes	5	5	
+P6	Scala	yes	5	5	
+P6	Python	yes	5	5	
+P6	PHP	yes	5	5	
+P6	Ruby	yes	5	5	
+P6	Elixir	yes	5	5	
+P6	Erlang	yes	5	5	
+P6	Go	yes	5	5	
+P6	Swift	yes	5	5	
+P6	Objective-C	yes	5	5	
+P6	Dart	yes	5	5	
+P6	Rust	yes	5	5	
+P6	JavaScript	yes	5	5	
+P6	TypeScript	yes	5	5	
+P6	HTML	yes	5	5	The page says 'Any language' and reads repository release records, not the code. Markup is not excluded. | The page says 'any language' and reads release records, not code. So markup counts, although such a repository's version stamp would sit in manifests or tags rather than in HTML itself.
+P6	CSS	yes	5	5	The page says 'Any language' and reads repository release records, not the code. Styles are not excluded. | Same reasoning as HTML: 'any language' with no exclusion, and the dimension reads repository-level release records.
+P6	C	yes	5	5	
+P6	C++	yes	5	5	
+P6	R	yes	5	5	
+P7	C#	yes	5	5	
+P7	F#	yes	5	5	
+P7	Visual Basic .NET	yes	5	5	
+P7	Java	yes	5	5	
+P7	Kotlin	yes	5	5	
+P7	Scala	yes	5	5	
+P7	Python	yes	5	5	
+P7	PHP	yes	5	5	
+P7	Ruby	yes	5	5	
+P7	Elixir	yes	5	5	
+P7	Erlang	yes	5	5	Erlang sends HTTP through httpc and libraries such as hackney. Whether it is on the production-lines list is not stated here.
+P7	Go	yes	5	5	
+P7	Swift	yes	5	5	Included. Much Swift is device UI code, which is excluded from the population, but server-side Swift and libraries make outbound calls. | Applies, but SwiftUI and other UI-layer code is left out of the population. Server or library Swift is still in scope. | Included. Swift can send HTTP from server
+P7	Objective-C	yes	5	5	Applies, but app UI-layer code is left out of the population. Non-UI code is still in scope. | Included. Most Objective-C code is UI-layer app code, which is excluded, but non-UI layers and libraries that send HTTP are in scope. | The UI layer is excluded. Non-UI networking code using NSURLSession r
+P7	Dart	yes	5	5	Included. Flutter app packages are excluded, but server or CLI Dart is in scope. | Applies, but Flutter app packages are left out of the population. Server or library Dart is still in scope. | Included. Flutter app packages are excluded, but Dart servers, CLIs and libraries that send HTTP are in sco
+P7	Rust	yes	5	5	
+P7	JavaScript	yes	5	5	Browser UI code is excluded, but server-side, CLI and library code (for example Node) that sends HTTP is in scope. | Browser code is excluded. Node.js services, libraries and CLIs that send HTTP requests are in scope.
+P7	TypeScript	yes	5	5	Browser UI code is excluded, but server-side, CLI and library code that sends HTTP is in scope. | Browser code is excluded. Node.js and other server-side or library code is in scope.
+P7	HTML	no	0	5	Excluded. Markup does not itself send HTTP requests from service code, and the page excludes UI code that runs in the browser. | Excluded. Markup does not send HTTP requests from service code, and browser UI code is outside the population. | Excluded. HTML is markup, and the page refers to code that
+P7	CSS	no	0	5	Excluded. Styles cannot send HTTP requests in the page's sense. | Excluded. Styles do not send HTTP requests. | Excluded. CSS is a style language and cannot make outbound HTTP calls from service code.
+P7	C	yes	5	5	The production-lines list is not shown. I included C because C code can send HTTP requests (libcurl). | C sends HTTP through libcurl and similar. Code that implements an HTTP client stack is excluded. | C can send HTTP requests (for example libcurl). An HTTP client's own implementation is excluded. 
+P7	C++	yes	5	5	
+P7	R	yes	5	5	Included. R can make HTTP calls (httr, curl), but the page refers to a 'production-lines list' it does not show, so membership is assumed. | The page does not reproduce the 'production-lines list'. I included R because R code can send HTTP requests (httr, curl). | Included. R can send HTTP through p
+P8	C#	yes	5	5	
+P8	F#	yes	5	5	
+P8	Visual Basic .NET	yes	5	5	
+P8	Java	yes	5	5	
+P8	Kotlin	yes	5	5	
+P8	Scala	yes	5	5	
+P8	Python	yes	5	5	
+P8	PHP	yes	5	5	
+P8	Ruby	yes	5	5	
+P8	Elixir	yes	5	5	
+P8	Erlang	yes	5	5	Relational ORMs are rare, but the app can run SQL through epgsql or mysql-otp. | Erlang can own a relational schema through SQL drivers. Mnesia is not relational. | It can own a relational schema through SQL it runs itself, or through libraries. Mnesia is not relational.
+P8	Go	yes	5	5	
+P8	Swift	yes	5	5	Per-user local stores (Core Data or SQLite in the user's own directories) are excluded. Server-side Swift (for example Vapor Fluent migrations) can own a schema. | Local per-user stores are excluded. Server-side Swift with ORMs and migrations (for example Fluent) can own a relational schema.
+P8	Objective-C	yes	5	5	Included. Apps can run SQL or Core Data against their own store, although per-user local stores are excluded from the population. | The usual persistence is Core Data over SQLite, which is not a classic relational ORM. The app can still run SQL through SQLite or FMDB. | Mostly per-user local stores,
+P8	Dart	yes	5	5	Flutter local databases are per-user stores and excluded. Server-side Dart can own a relational schema. | Flutter local databases are excluded. Dart server code can own a schema through an ORM or SQL it runs itself.
+P8	Rust	yes	5	5	
+P8	JavaScript	yes	5	5	
+P8	TypeScript	yes	5	5	
+P8	HTML	no	0	5	Excluded. Markup cannot own or run a database schema. | Excluded. Markup does not own a database schema.
+P8	CSS	no	0	5	Excluded. Styles cannot own or run a database schema. | Excluded. Styles do not own a database schema.
+P8	C	yes	5	5	Included. C can run SQL itself (for example sqlite3), which the page counts. | Included. C code can run its own SQL (for example SQLite CREATE TABLE), which the page counts. | No common ORM or migration tool, but application code can run CREATE TABLE itself (for example through the SQLite or libpq A
+P8	C++	yes	5	5	Included for the same reason as C: it can run its own schema SQL. | Same as C: the schema can be owned through SQL the application runs itself, or through ORMs such as ODB or sqlpp11. | C++ can own a schema by executing SQL itself. There is rarely an ORM, but schema statements the application runs c
+P8	R	yes	5	5	Included. R can execute SQL through DBI, though it rarely owns an application schema. | Included. R application code can own a schema by running SQL itself through DBI, although this is uncommon. | R can own a schema through DBI by executing SQL. This is less common in application code, but the page
+P9	C#	yes	5	5	
+P9	F#	yes	5	5	
+P9	Visual Basic .NET	yes	5	5	
+P9	Java	yes	5	5	
+P9	Kotlin	yes	5	5	
+P9	Scala	yes	5	5	
+P9	Python	yes	5	5	
+P9	PHP	yes	5	5	
+P9	Ruby	yes	5	5	
+P9	Elixir	yes	5	5	
+P9	Erlang	yes	5	5	Included: Erlang has the cover tool for line coverage, though a web/domain layering is less conventional.
+P9	Go	yes	5	5	
+P9	Swift	yes	5	5	
+P9	Objective-C	yes	5	5	
+P9	Dart	yes	5	5	
+P9	Rust	yes	5	5	
+P9	JavaScript	yes	5	5	
+P9	TypeScript	yes	5	5	
+P9	HTML	no	0	5	Excluded. Markup has no executable lines that a test run records as line coverage. | Excluded. Markup has no executable lines that a test run records. | Excluded: the page requires a language whose own tests can run and record executed lines. HTML is markup with no test suite or line coverage of its
+P9	CSS	no	0	5	Excluded. Styles have no executable lines that a test run records as line coverage. | Excluded. Styles have no executable lines that a test run records. | Excluded: CSS is a stylesheet language with no executable lines or test suite of its own, so domain line coverage cannot be recorded for it.
+P9	C	yes	5	5	Line coverage is available (gcov), but a web or controller layer is uncommon in C.
+P9	C++	yes	5	5	
+P9	R	yes	5	5	Included. covr records line coverage, though domain or controller layering is uncommon in R. | Line coverage can be recorded with covr. A domain or controller split is unusual, but the page only requires runnable tests and line coverage. | Included: R has line-coverage tooling (covr) for package tes
+P10	C#	yes	5	5	
+P10	F#	yes	5	5	
+P10	Visual Basic .NET	yes	5	5	Applies on both halves, because the page names it in the surface half.
+P10	Java	yes	5	5	
+P10	Kotlin	yes	5	5	
+P10	Scala	yes	5	5	
+P10	Python	yes	5	5	
+P10	PHP	yes	5	5	
+P10	Ruby	yes	5	5	
+P10	Elixir	yes	5	5	
+P10	Erlang	yes	5	5	Not named in the page, but Erlang packages are published through manifests to Hex (rebar3 or mix), and Hex is listed. Versioning half only. | Applies on the versioning half only, through Hex and rebar3 package manifests. | Published through Hex or rebar3, which the page lists. Versioning half only. 
+P10	Go	yes	5	5	
+P10	Swift	yes	5	5	
+P10	Objective-C	yes	5	5	Not named, but it is published via CocoaPods podspecs, which are listed. Versioning half only. | Applies on the versioning half only, through CocoaPods (which the page lists). | Published through CocoaPods, which the page lists, though the page does not name the language. Versioning half only. | Inc
+P10	Dart	yes	5	5	
+P10	Rust	yes	5	5	
+P10	JavaScript	yes	5	5	
+P10	TypeScript	yes	5	5	
+P10	HTML	no	0	5	Excluded. It is markup and is not itself published as a linkable library package. | Excluded. Markup is not published as a library package through its own manifest. | Excluded: markup is not published as a library package with its own manifest; any such package is an npm or JavaScript package. | Exc
+P10	CSS	no	0	5	Excluded. CSS can ship inside npm packages, but it is a stylesheet language and has no importable API to version as a library. | Excluded. Stylesheets may ship inside npm packages, but they are not libraries that code links against or imports. | Excluded: stylesheets shipped in npm packages are cove
+P10	C	yes	5	5	No standard package manager. Libraries can still be published through manifests that declare a version (Conan, vcpkg), so the versioning half is included. | Applies on the versioning half only. The listed examples omit C, but C packages can be published through manifests such as Conan or vcpkg. | No
+P10	C++	yes	5	5	No standard package manager. Libraries can still be published through manifests that declare a version (Conan, vcpkg), so the versioning half is included. | Applies on the versioning half only. The listed examples omit C++, but Conan and vcpkg manifests exist. | Same as C: published through Conan or
+P10	R	yes	5	5	Not named, but R packages are published to CRAN through a DESCRIPTION manifest with a Version field. Versioning half only. | Applies on the versioning half only. R packages are published to CRAN through a DESCRIPTION manifest, although R is not among the listed examples. | Not in the examples, but R
+P11	C#	yes	5	5	
+P11	F#	yes	5	5	
+P11	Visual Basic .NET	yes	5	5	SpecFlow and Reqnroll are mainly used from C#, but SpecFlow historically generated VB code-behind, and .NET runners run in VB projects. | No VB-specific runner, but .NET Gherkin runners (SpecFlow historically, Reqnroll) can bind step definitions in VB projects. | SpecFlow and Reqnroll run on .NET an
+P11	Java	yes	5	5	
+P11	Kotlin	yes	5	5	
+P11	Scala	yes	5	5	
+P11	Python	yes	5	5	
+P11	PHP	yes	5	5	
+P11	Ruby	yes	5	5	
+P11	Elixir	yes	5	5	Gherkin runners such as white_bread and cabbage exist but are niche. | Gherkin runners such as white_bread and cabbage exist but are niche. | Included: Gherkin frameworks such as white_bread and cabbage exist, but they are niche. | Included: Gherkin runners such as Cabbage and WhiteBread exist.
+P11	Erlang	yes	5	5	The BDD frameworks (cucumberl, for example) are niche but exist. | Gherkin runners such as cucumberl exist but are niche. | BDD frameworks exist but are niche (for example cucumberl). | Included: Gherkin runners exist for Erlang (for example cucumberl), but they are niche. | Included: Gherkin runner
+P11	Go	yes	5	5	
+P11	Swift	yes	5	5	
+P11	Objective-C	yes	5	5	Cucumberish provides Gherkin for Objective-C and Swift via XCTest.
+P11	Dart	yes	5	5	
+P11	Rust	yes	5	5	
+P11	JavaScript	yes	5	5	
+P11	TypeScript	yes	5	5	
+P11	HTML	no	0	5	Excluded. It is markup with no BDD framework of its own. | Excluded: markup has no BDD framework of its own. Feature files that test web UIs belong to projects in a programming language. | Excluded: no BDD framework is written in or runs on markup.
+P11	CSS	no	0	5	Excluded. It is a stylesheet language with no BDD framework of its own. | Excluded: a stylesheet language has no BDD framework. | Excluded: no BDD framework is written in or runs on styles.
+P11	C	yes	4	5	No well-known C-native Gherkin runner. C code is usually specified through cucumber-cpp or the Cucumber wire protocol. Included as having BDD tooling available. | There is no native Gherkin runner. cucumber-cpp or the Cucumber wire protocol can drive C code. | Included: C has BDD-style frameworks (C
+P11	C++	yes	5	5	
+P11	R	yes	5	5	The cucumber R package exists but is niche. | The CRAN 'cucumber' package provides a Gherkin runner, but it is niche. | A cucumber package exists on CRAN, but it is niche. | Included: a cucumber package for R exists on CRAN, but it is niche. | Included: an R cucumber package exists, but it is little
+P12	C#	yes	5	5	
+P12	F#	yes	5	5	
+P12	Visual Basic .NET	yes	5	5	
+P12	Java	yes	5	5	
+P12	Kotlin	yes	5	5	
+P12	Scala	yes	5	5	
+P12	Python	yes	5	5	
+P12	PHP	yes	5	5	
+P12	Ruby	yes	5	5	
+P12	Elixir	yes	5	5	
+P12	Erlang	yes	5	5	
+P12	Go	yes	5	5	
+P12	Swift	yes	5	5	
+P12	Objective-C	yes	5	5	
+P12	Dart	yes	5	5	
+P12	Rust	yes	5	5	
+P12	JavaScript	yes	5	5	
+P12	TypeScript	yes	5	5	
+P12	HTML	yes	5	5	The page says 'any language', which includes markup by rule. HTML rarely has its own test inventory, though. | The page says 'any language', which per the rules includes markup. HTML rarely has its own test inventory, though. | The page says 'any language' and names no exclusion, so markup is includ
+P12	CSS	yes	5	5	The page says 'any language', which includes styles by rule. CSS rarely has its own test inventory, though. | The page says 'any language', which per the rules includes styles. CSS rarely has its own test inventory, though. | The page says 'any language' and names no exclusion, so styles are include
+P12	C	yes	5	5	
+P12	C++	yes	5	5	
+P12	R	yes	5	5	
+PF1	C#	yes	5	5	
+PF1	F#	yes	5	5	Not named, but it can use the .NET benchmark library the page names. | Not named on its own. It is covered by the '.NET benchmark library' (BenchmarkDotNet).
+PF1	Visual Basic .NET	yes	5	5	Covered by the '.NET benchmark library' example (BenchmarkDotNet). | Not named, but it can use the .NET benchmark library the page names. | Not named on its own. It is covered by the '.NET benchmark library' (BenchmarkDotNet).
+PF1	Java	yes	5	5	
+PF1	Kotlin	yes	5	5	Not named directly, but it is covered by the JVM microbenchmark harness (JMH) and kotlinx-benchmark.
+PF1	Scala	yes	5	5	
+PF1	Python	yes	5	5	
+PF1	PHP	yes	5	5	
+PF1	Ruby	yes	5	5	
+PF1	Elixir	yes	5	5	
+PF1	Erlang	yes	5	5	
+PF1	Go	yes	5	5	
+PF1	Swift	yes	5	5	
+PF1	Objective-C	yes	5	5	Not named, but XCTest performance measurement serves as a benchmark facility. | Not named on the page. It has benchmark facilities through XCTest measure blocks. | Not named. XCTest performance measurement works as a benchmark harness. | Not named in the examples. It is included because XCTest perfo
+PF1	Dart	yes	5	5	
+PF1	Rust	yes	5	5	
+PF1	JavaScript	yes	5	5	
+PF1	TypeScript	yes	5	5	Not named, but it uses the JavaScript bench libraries.
+PF1	HTML	no	0	5	Excluded. Markup has no benchmark frameworks. | Excluded: markup has no benchmark framework.
+PF1	CSS	no	0	5	Excluded. Styles have no benchmark frameworks. | Excluded: styles have no benchmark framework.
+PF1	C	yes	5	5	Not named on the page. C has benchmark harnesses and can use frameworks such as Google Benchmark from C++. | Not named. Benchmark harnesses exist for C, such as Google Benchmark used from C/C++ projects. | Not named in the examples. It is included because C benchmark harnesses exist and C code can b
+PF1	C++	yes	5	5	Not named on the page. It has Google Benchmark and nanobench. | Not named. It has benchmark frameworks such as Google Benchmark and nanobench. | Not named in the examples. It is included because Google Benchmark and nanobench are standard C++ benchmark frameworks.
+PF1	R	yes	5	5	Not named, but the bench and microbenchmark packages exist. | Not named on the page. It has the microbenchmark and bench packages. | Not named. It has benchmark packages such as bench and microbenchmark. | Not named in the examples. It is included because R has the microbenchmark and bench packages.
+PF2	C#	yes	5	5	
+PF2	F#	yes	5	5	
+PF2	Visual Basic .NET	yes	5	5	
+PF2	Java	yes	5	5	
+PF2	Kotlin	yes	5	5	
+PF2	Scala	yes	5	5	
+PF2	Python	no	0	5	
+PF2	PHP	no	0	5	
+PF2	Ruby	no	0	5	
+PF2	Elixir	no	0	5	
+PF2	Erlang	no	0	5	
+PF2	Go	yes	5	5	
+PF2	Swift	yes	5	5	
+PF2	Objective-C	no	0	5	
+PF2	Dart	yes	5	5	
+PF2	Rust	no	0	5	
+PF2	JavaScript	no	0	5	
+PF2	TypeScript	no	0	5	
+PF2	HTML	no	0	5	
+PF2	CSS	no	0	5	
+PF2	C	no	0	5	
+PF2	C++	no	0	5	
+PF2	R	no	0	5	
+PF3	C#	yes	5	5	
+PF3	F#	yes	5	5	
+PF3	Visual Basic .NET	yes	5	5	
+PF3	Java	yes	5	5	Java has no async keyword. The page still defines a Java asynchronous context (methods that return a reactive publisher), so I included it. | Java has no async keyword, but the page explicitly defines its asynchronous context as methods returning a reactive publisher, so I included it. | Included, b
+PF3	Kotlin	yes	5	5	
+PF3	Scala	yes	5	5	The page explicitly defines its context as methods returning Future/IO/ZIO, so I included it. | Scala is included only through methods that return a Future or an effect, which the page lists explicitly.
+PF3	Python	yes	5	5	
+PF3	PHP	no	0	5	
+PF3	Ruby	no	0	5	
+PF3	Elixir	no	0	5	
+PF3	Erlang	no	0	5	
+PF3	Go	no	0	5	
+PF3	Swift	yes	5	5	
+PF3	Objective-C	no	0	5	Objective-C uses blocks and GCD, which have no async/await function colour. The page does not list it, so I left it out. | It has no async/await function colour; asynchrony uses blocks and GCD. The page also treats GCD queues as places where blocking is allowed. Not listed, so I excluded it. | Exclu
+PF3	Dart	yes	5	5	
+PF3	Rust	yes	5	5	
+PF3	JavaScript	yes	5	5	
+PF3	TypeScript	yes	5	5	
+PF3	HTML	no	0	5	
+PF3	CSS	no	0	5	
+PF3	C	no	0	5	
+PF3	C++	no	0	5	C++20 coroutines (co_await) arguably give C++ an asynchronous function colour. The page does not define an asynchronous context for C++, so I left it out. | C++20 coroutines (co_await) give a form of async function colour. The page's list of asynchronous contexts 'as each language defines one' does 
+PF3	R	no	0	5	R has no asynchronous function colour (the promises/future packages are libraries), and the page does not list it, so I excluded it.
+R1	C#	no	0	5	
+R1	F#	no	0	5	
+R1	Visual Basic .NET	no	0	5	
+R1	Java	no	0	5	
+R1	Kotlin	no	0	5	
+R1	Scala	no	0	5	
+R1	Python	no	0	5	
+R1	PHP	no	0	5	
+R1	Ruby	no	0	5	
+R1	Elixir	no	0	5	
+R1	Erlang	no	0	5	
+R1	Go	no	0	5	
+R1	Swift	no	0	5	
+R1	Objective-C	no	0	5	
+R1	Dart	no	0	5	
+R1	Rust	no	0	5	
+R1	JavaScript	yes	5	5	
+R1	TypeScript	yes	5	5	
+R1	HTML	no	0	5	Script embedded in HTML pages is explicitly excluded, so HTML does not apply. | Script embedded in HTML pages is explicitly excluded. Single-file components (.vue/.svelte) count as JavaScript/TypeScript, not HTML. | The page counts single-file components (Vue, Svelte) by their script language and ex
+R1	CSS	no	0	5	
+R1	C	no	0	5	
+R1	C++	no	0	5	
+R1	R	no	0	5	
+R2	C#	no	0	5	
+R2	F#	no	0	5	
+R2	Visual Basic .NET	no	0	5	
+R2	Java	no	0	5	
+R2	Kotlin	no	0	5	
+R2	Scala	no	0	5	
+R2	Python	no	0	5	
+R2	PHP	no	0	5	
+R2	Ruby	no	0	5	
+R2	Elixir	no	0	5	
+R2	Erlang	no	0	5	
+R2	Go	no	0	5	
+R2	Swift	no	0	5	
+R2	Objective-C	no	0	5	
+R2	Dart	no	0	5	
+R2	Rust	no	0	5	
+R2	JavaScript	yes	5	5	
+R2	TypeScript	yes	5	5	
+R2	HTML	no	0	5	Script inside HTML pages is explicitly not read, so HTML does not apply.
+R2	CSS	no	0	5	
+R2	C	no	0	5	
+R2	C++	no	0	5	
+R2	R	no	0	5	
+R3	C#	no	0	5	
+R3	F#	no	0	5	
+R3	Visual Basic .NET	no	0	5	
+R3	Java	no	0	5	
+R3	Kotlin	no	0	5	
+R3	Scala	no	0	5	
+R3	Python	no	0	5	
+R3	PHP	no	0	5	
+R3	Ruby	no	0	5	
+R3	Elixir	no	0	5	
+R3	Erlang	no	0	5	
+R3	Go	no	0	5	
+R3	Swift	no	0	5	
+R3	Objective-C	no	0	5	
+R3	Dart	no	0	5	
+R3	Rust	no	0	5	
+R3	JavaScript	yes	5	5	
+R3	TypeScript	yes	5	5	
+R3	HTML	no	0	5	
+R3	CSS	no	0	5	
+R3	C	no	0	5	
+R3	C++	no	0	5	
+R3	R	no	0	5	
+R4	C#	no	0	5	
+R4	F#	no	0	5	
+R4	Visual Basic .NET	no	0	5	
+R4	Java	no	0	5	
+R4	Kotlin	no	0	5	
+R4	Scala	no	0	5	
+R4	Python	no	0	5	
+R4	PHP	no	0	5	
+R4	Ruby	no	0	5	
+R4	Elixir	no	0	5	
+R4	Erlang	no	0	5	
+R4	Go	no	0	5	
+R4	Swift	no	0	5	
+R4	Objective-C	no	0	5	
+R4	Dart	no	0	5	
+R4	Rust	no	0	5	
+R4	JavaScript	yes	5	5	
+R4	TypeScript	yes	5	5	
+R4	HTML	no	0	5	HTML page lines feed the 'incidental frontend' threshold, but the population and the unit are JavaScript and TypeScript files only, so HTML is not covered. | HTML page lines are used only to decide whether the frontend is incidental. HTML files are not in the population, so HTML does not apply.
+R4	CSS	no	0	5	
+R4	C	no	0	5	
+R4	C++	no	0	5	
+R4	R	no	0	5	
+R5	C#	no	0	5	
+R5	F#	no	0	5	
+R5	Visual Basic .NET	no	0	5	
+R5	Java	no	0	5	
+R5	Kotlin	no	0	5	
+R5	Scala	no	0	5	
+R5	Python	no	0	5	
+R5	PHP	no	0	5	
+R5	Ruby	no	0	5	
+R5	Elixir	no	0	5	
+R5	Erlang	no	0	5	
+R5	Go	no	0	5	
+R5	Swift	no	0	5	
+R5	Objective-C	no	0	5	
+R5	Dart	no	0	5	
+R5	Rust	no	0	5	
+R5	JavaScript	yes	5	5	
+R5	TypeScript	yes	5	5	
+R5	HTML	no	0	5	
+R5	CSS	no	0	5	
+R5	C	no	0	5	
+R5	C++	no	0	5	
+R5	R	no	0	5	
+R6	C#	no	0	5	dotnet test and dotnet build count as wiring, but the scope is JS/TS frontend repositories, not C# code. | dotnet test and dotnet build count as wiring only within a JS/TS frontend repository. C# code itself is not the population. | dotnet test and dotnet build count as wiring, but the scope is the 
+R6	F#	no	0	5	
+R6	Visual Basic .NET	no	0	5	
+R6	Java	no	0	5	
+R6	Kotlin	no	0	5	
+R6	Scala	no	0	5	
+R6	Python	no	0	5	pytest, ruff and mypy count as wiring, but the scope is JS/TS frontend repositories, not Python code. | pytest, ruff and mypy count as wiring only within a JS/TS frontend repository. Python code itself is not the population. | pytest, ruff and mypy count as wiring, but the scope is the JS/TS fronten
+R6	PHP	no	0	5	
+R6	Ruby	no	0	5	rubocop counts as wiring only within a JS/TS frontend repository. Ruby code itself is not the population. | rubocop counts as lint wiring, but the scope is the JS/TS frontend. It does not apply to Ruby code as such. | rubocop counts as wiring, but the scope is only a JS/TS frontend.
+R6	Elixir	no	0	5	
+R6	Erlang	no	0	5	
+R6	Go	no	0	5	Tools such as go test or go build count as wiring, but the dimension applies only to repositories with a JS/TS frontend declared in package.json. The measured code is JS/TS, not Go. | Tools such as go test or go build count toward the legs, but only in repositories with a JS/TS frontend declared in 
+R6	Swift	no	0	5	
+R6	Objective-C	no	0	5	
+R6	Dart	no	0	5	
+R6	Rust	no	0	5	cargo test and cargo check count as wiring, but the scope is JS/TS frontend repositories, not Rust code. | cargo test and cargo check count as wiring only within a JS/TS frontend repository. Rust code itself is not the population. | cargo test and cargo check count as wiring, but the scope is the JS
+R6	JavaScript	yes	5	5	
+R6	TypeScript	yes	5	5	
+R6	HTML	no	0	5	
+R6	CSS	no	0	5	
+R6	C	no	0	5	
+R6	C++	no	0	5	
+R6	R	no	0	5	
+R7	C#	no	0	5	
+R7	F#	no	0	5	
+R7	Visual Basic .NET	no	0	5	
+R7	Java	no	0	5	
+R7	Kotlin	no	0	5	
+R7	Scala	no	0	5	
+R7	Python	no	0	5	
+R7	PHP	no	0	5	
+R7	Ruby	no	0	5	
+R7	Elixir	no	0	5	
+R7	Erlang	no	0	5	
+R7	Go	no	0	5	
+R7	Swift	no	0	5	
+R7	Objective-C	no	0	5	
+R7	Dart	no	0	5	
+R7	Rust	no	0	5	
+R7	JavaScript	yes	5	5	
+R7	TypeScript	yes	5	5	
+R7	HTML	no	0	5	Vue/Svelte/Astro single-file components contain markup, but the page reads them as module files and counts lines up to the end of their script, so they are treated as JS/TS cells, not HTML.
+R7	CSS	no	0	5	
+R7	C	no	0	5	
+R7	C++	no	0	5	
+R7	R	no	0	5	
+R8	C#	no	0	5	
+R8	F#	no	0	5	
+R8	Visual Basic .NET	no	0	5	
+R8	Java	no	0	5	
+R8	Kotlin	no	0	5	
+R8	Scala	no	0	5	
+R8	Python	no	0	5	
+R8	PHP	no	0	5	
+R8	Ruby	no	0	5	
+R8	Elixir	no	0	5	
+R8	Erlang	no	0	5	
+R8	Go	no	0	5	
+R8	Swift	no	0	5	
+R8	Objective-C	no	0	5	
+R8	Dart	no	0	5	
+R8	Rust	no	0	5	
+R8	JavaScript	yes	5	5	
+R8	TypeScript	yes	5	5	
+R8	HTML	no	0	5	
+R8	CSS	no	0	5	
+R8	C	no	0	5	
+R8	C++	no	0	5	
+R8	R	no	0	5	
+R9	C#	no	0	5	
+R9	F#	no	0	5	
+R9	Visual Basic .NET	no	0	5	
+R9	Java	no	0	5	
+R9	Kotlin	no	0	5	
+R9	Scala	no	0	5	
+R9	Python	no	0	5	
+R9	PHP	no	0	5	
+R9	Ruby	no	0	5	
+R9	Elixir	no	0	5	
+R9	Erlang	no	0	5	
+R9	Go	no	0	5	
+R9	Swift	no	0	5	
+R9	Objective-C	no	0	5	
+R9	Dart	no	0	5	
+R9	Rust	no	0	5	
+R9	JavaScript	yes	5	5	
+R9	TypeScript	yes	5	5	
+R9	HTML	no	0	5	Single-file components are read whole, but as JS/TS modules in the import graph, not as HTML markup.
+R9	CSS	no	0	5	
+R9	C	no	0	5	
+R9	C++	no	0	5	
+R9	R	no	0	5	
+R10	C#	no	0	5	
+R10	F#	no	0	5	
+R10	Visual Basic .NET	no	0	5	
+R10	Java	no	0	5	
+R10	Kotlin	no	0	5	
+R10	Scala	no	0	5	
+R10	Python	no	0	5	
+R10	PHP	no	0	5	
+R10	Ruby	no	0	5	
+R10	Elixir	no	0	5	
+R10	Erlang	no	0	5	
+R10	Go	no	0	5	
+R10	Swift	no	0	5	
+R10	Objective-C	no	0	5	
+R10	Dart	no	0	5	
+R10	Rust	no	0	5	
+R10	JavaScript	yes	5	5	
+R10	TypeScript	yes	5	5	
+R10	HTML	no	0	5	Vue/Svelte single-file components are in scope, but only their JS/TS tokens are measured. The template markup is not counted as an HTML cell. | Single-file components are included and JSX text is tokenized, but tokens are defined as JavaScript/TypeScript tokens, so these are JS/TS cells.
+R10	CSS	no	0	5	Style blocks in single-file components are not tokenised as JS/TS, so CSS is excluded.
+R10	C	no	0	5	
+R10	C++	no	0	5	
+R10	R	no	0	5	
+R11	C#	no	0	5	
+R11	F#	no	0	5	
+R11	Visual Basic .NET	no	0	5	
+R11	Java	no	0	5	
+R11	Kotlin	no	0	5	
+R11	Scala	no	0	5	
+R11	Python	no	0	5	
+R11	PHP	no	0	5	
+R11	Ruby	no	0	5	
+R11	Elixir	no	0	5	
+R11	Erlang	no	0	5	
+R11	Go	no	0	5	
+R11	Swift	no	0	5	
+R11	Objective-C	no	0	5	
+R11	Dart	no	0	5	
+R11	Rust	no	0	5	
+R11	JavaScript	yes	5	5	
+R11	TypeScript	yes	5	5	
+R11	HTML	no	0	5	Excluded. Vue and Svelte single-file components are named, but plain HTML is not frontend code under this page. | Vue and Svelte single-file components hold HTML templates, but the page never names HTML as a language it reads. I excluded it. | Single-file components are included for their imports, w
+R11	CSS	yes	5	5	Stylesheets count only for one narrow case: rule 6, a relative import through an installed-dependency folder. CSS is included for that limited case. | The page says stylesheets count only for one case of rule 6: a relative path through an installed-dependency folder, written in a stylesheet. So the 
+R11	C	no	0	5	
+R11	C++	no	0	5	
+R11	R	no	0	5	
+S1	C#	yes	5	5	
+S1	F#	yes	5	5	
+S1	Visual Basic .NET	yes	5	5	
+S1	Java	yes	5	5	
+S1	Kotlin	yes	5	5	
+S1	Scala	yes	5	5	
+S1	Python	yes	5	5	
+S1	PHP	yes	5	5	
+S1	Ruby	yes	5	5	
+S1	Elixir	yes	5	5	
+S1	Erlang	yes	5	5	
+S1	Go	yes	5	5	
+S1	Swift	yes	5	5	
+S1	Objective-C	yes	5	5	
+S1	Dart	yes	5	5	
+S1	Rust	yes	5	5	
+S1	JavaScript	yes	5	5	
+S1	TypeScript	yes	5	5	
+S1	HTML	yes	5	5	Included only for the third-party script integrity check, which covers shipped markup. | Included because the third-party script integrity control applies to the markup a repository ships. | HTML is included through the third-party script integrity control, which covers shipped markup. | HTML applie
+S1	CSS	no	2	5	Excluded. CSS cannot serve HTTP or do crypto, and the script integrity check covers markup, not stylesheets. | Excluded. Crypto and web controls cover programming-language code and serving configuration, and script integrity covers markup. No part names stylesheets. | Excluded. Stylesheets are not c
+S1	C	yes	5	5	
+S1	C++	yes	5	5	
+S1	R	yes	5	5	
+SC1	C#	yes	5	5	The page says the ecosystem decides, not the language. C# is included because it is the main NuGet language.
+SC1	F#	yes	5	5	Included as a language whose projects restore NuGet packages. Only those projects are read.
+SC1	Visual Basic .NET	yes	5	5	Included as a language whose projects restore NuGet packages. Only those projects are read.
+SC1	Java	no	0	5	
+SC1	Kotlin	no	0	5	
+SC1	Scala	no	0	5	
+SC1	Python	no	0	5	
+SC1	PHP	no	0	5	
+SC1	Ruby	no	0	5	
+SC1	Elixir	no	0	5	
+SC1	Erlang	no	0	5	
+SC1	Go	yes	5	5	
+SC1	Swift	no	0	5	
+SC1	Objective-C	no	0	5	
+SC1	Dart	no	0	5	
+SC1	Rust	no	0	5	
+SC1	JavaScript	yes	5	5	
+SC1	TypeScript	yes	5	5	It applies through the npm-family ecosystem, which the page names explicitly.
+SC1	HTML	no	0	5	Not included. A web project may have a package.json, but the page ties the npm ecosystem to JavaScript and TypeScript packages.
+SC1	CSS	no	0	5	Not included, for the same reason as HTML.
+SC1	C	no	0	5	The .NET/NuGet examples name C++ projects but not C. A C project in Visual Studio could restore NuGet packages, but C is excluded as not named.
+SC1	C++	yes	5	5	Included because the page names C++ projects that restore NuGet packages. It applies only in that .NET context, not to C++ in general. | It applies only to C++ projects that restore NuGet packages. The page names C++ as an example of a .NET/NuGet project. | Only C++ projects that restore NuGet packa
+SC1	R	no	0	5	
+X1	C#	yes	5	5	
+X1	F#	no	0	5	
+X1	Visual Basic .NET	no	0	5	
+X1	Java	no	0	5	
+X1	Kotlin	yes	5	5	
+X1	Scala	yes	5	5	
+X1	Python	yes	5	5	
+X1	PHP	no	0	5	
+X1	Ruby	yes	5	5	
+X1	Elixir	no	0	5	
+X1	Erlang	no	0	5	
+X1	Go	no	0	5	
+X1	Swift	no	0	5	
+X1	Objective-C	no	0	5	
+X1	Dart	yes	5	5	
+X1	Rust	yes	5	5	
+X1	JavaScript	yes	5	5	
+X1	TypeScript	yes	5	5	
+X1	HTML	no	0	5	
+X1	CSS	no	0	5	
+X1	C	no	0	5	
+X1	C++	no	0	5	
+X1	R	no	0	5	
+X2	C#	yes	5	5	
+X2	F#	yes	5	5	
+X2	Visual Basic .NET	yes	5	5	
+X2	Java	yes	5	5	Applies only to Android I/O that takes a CancellationSignal. Other Java is listed as having no caller token and gives no unit. | It applies only to Android I/O that takes a CancellationSignal. Other Java code gives no unit. | Applies only to Android I/O that takes a CancellationSignal. The page says
+X2	Kotlin	yes	5	5	
+X2	Scala	no	0	5	Excluded. The page says languages with no caller token, such as Scala, give no unit. | Excluded. The page lists it as a language with no caller token, and such code gives no unit. | Named as a language with no caller token, so its code gives no unit. Excluded.
+X2	Python	yes	5	5	
+X2	PHP	yes	5	5	
+X2	Ruby	no	0	5	Excluded. The page says languages with no caller token, such as Ruby, give no unit. | Excluded. The page lists it as a language with no caller token, and such code gives no unit. | Named as a language with no caller token, so its code gives no unit. Excluded.
+X2	Elixir	no	0	5	Not named on the page. Processes are stopped from outside, which matches the 'no caller token' pattern, so I excluded it. | Not named. Excluded, since the page enumerates the languages it covers. | Left out. It is not named, and process cancellation from outside resembles the page's 'no caller token
+X2	Erlang	no	0	5	Not named on the page. Processes are stopped from outside, which matches the 'no caller token' pattern, so I excluded it. | Not named. Excluded, since the page enumerates the languages it covers. | Left out. It is not named, and process cancellation from outside resembles the page's 'no caller token
+X2	Go	yes	5	5	
+X2	Swift	yes	5	5	
+X2	Objective-C	no	0	5	Not named on the page. NSOperation or NSProgress cancellation is not a token passed in, so I excluded it. | Excluded. It is not among the languages the page lists. | Not named. The page lists its covered languages by category, so it is excluded. | Left out. It is not named, although NSOperation or N
+X2	Dart	yes	5	5	
+X2	Rust	yes	5	5	
+X2	JavaScript	yes	5	5	
+X2	TypeScript	yes	5	5	
+X2	HTML	no	0	5	
+X2	CSS	no	0	5	
+X2	C	no	0	5	Not named and has no standard caller-cancellation mechanism. Excluded.
+X2	C++	no	0	5	Not named on the page. C++20 std::stop_token could be read as a caller token, but the page enumerates languages and does not list C++, so I excluded it. | Excluded. It is not among the languages the page lists, even though C++20 has stop_token. | Not named. std::stop_token exists, but the page does 
+X2	R	no	0	5	Not named. Excluded.
+X3	C#	yes	5	5	
+X3	F#	no	0	5	
+X3	Visual Basic .NET	no	0	5	
+X3	Java	yes	5	5	
+X3	Kotlin	yes	5	5	
+X3	Scala	yes	5	5	
+X3	Python	yes	5	5	
+X3	PHP	yes	5	5	
+X3	Ruby	yes	5	5	
+X3	Elixir	no	0	5	
+X3	Erlang	yes	5	5	
+X3	Go	yes	5	5	
+X3	Swift	yes	5	5	
+X3	Objective-C	no	0	5	
+X3	Dart	yes	5	5	
+X3	Rust	no	0	5	
+X3	JavaScript	yes	5	5	
+X3	TypeScript	yes	5	5	
+X3	HTML	no	0	5	Script blocks of single-file components are in scope, but they are JavaScript or TypeScript code. HTML itself is not on the closed list, so it is excluded.
+X3	CSS	no	0	5	
+X3	C	no	0	5	
+X3	C++	no	0	5	
+X3	R	no	0	5	
+X4	C#	yes	5	5	
+X4	F#	yes	5	5	No F# logger is named, but F# can use .NET loggers such as Microsoft.Extensions.Logging and Serilog, which carry fields. | There is no F# example, but F# uses the .NET field-carrying loggers (Microsoft.Extensions.Logging, Serilog).
+X4	Visual Basic .NET	yes	5	5	No VB logger is named, but VB can use .NET loggers such as Microsoft.Extensions.Logging and Serilog, which carry fields. | There is no VB.NET example, but it uses the same .NET field-carrying loggers.
+X4	Java	yes	5	5	
+X4	Kotlin	yes	5	5	It can call SLF4J directly. Wrappers like kotlin-logging may take a finished string, but the language does have field-carrying loggers.
+X4	Scala	yes	5	5	scala-logging is excluded, but Scala can use SLF4J directly, which is a field-carrying logger. | scala-logging interpolation is excluded, but Scala code can call SLF4J or log4j 2 directly with templates. | scala-logging is excluded because it takes interpolation apart itself. Scala code can still ca
+X4	Python	yes	5	5	
+X4	PHP	yes	5	5	
+X4	Ruby	yes	5	5	The standard Logger is excluded. Gems such as semantic_logger do carry fields. | Ruby's standard Logger is excluded, but gems such as semantic_logger carry named fields. | Its standard Logger is excluded. Libraries such as semantic_logger take a constant message plus a payload hash, so the language 
+X4	Elixir	yes	5	5	Not named, but Elixir's Logger supports metadata fields. | Not named, but Elixir's Logger carries metadata fields, and it sits on OTP's logger, which is named. | Logger takes a constant message plus metadata keyword fields, which fits the 'constant message plus named fields' form. | Elixir's Logger 
+X4	Erlang	yes	5	5	
+X4	Go	yes	5	5	
+X4	Swift	yes	5	5	
+X4	Objective-C	yes	4	5	Not named. os_log takes a format template plus arguments, which arguably counts as a template logger. | Not named. os_log keeps the format string apart from its arguments, which arguably counts as a field-carrying logger. | os_log keeps its format arguments apart from the format string (with privacy
+X4	Dart	no	2	5	package:logging is excluded. Other Dart loggers that carry fields are uncommon. | Dart's package:logging is excluded. Other Dart packages accept structured fields, so the language is kept, but this is marginal. | Excluded. package:logging is named out of scope, and no common Dart logger takes templa
+X4	Rust	yes	5	5	
+X4	JavaScript	yes	5	5	
+X4	TypeScript	yes	5	5	
+X4	HTML	no	0	5	
+X4	CSS	no	0	5	
+X4	C	yes	3	5	Not named. A few libraries offer structured logging, and syslog-style format calls are borderline. | Not named. Structured C loggers exist but are uncommon. Included because the language-level condition can be met. | Excluded. C loggers are mostly printf-style (syslog, log.c), and the page excludes 
+X4	C++	yes	5	5	Not named, but spdlog with fmt templates is a template-plus-values logger. | Not named. Template-plus-values loggers such as spdlog exist, so the condition can be met. | Included. spdlog and quill take a fmt-style template plus the values separately, which matches the 'template plus values' form. | 
+X4	R	yes	3	5	Not named, but the logger and lgr packages support templates and fields. | Not named. Packages such as logger can carry fields, but this is marginal. | Excluded. The common R loggers (logger with glue, futile.logger with sprintf) format the message themselves or take a finished string, so a field-ca
+X5	C#	yes	5	5	
+X5	F#	no	0	5	
+X5	Visual Basic .NET	no	0	5	
+X5	Java	no	0	5	
+X5	Kotlin	no	0	5	
+X5	Scala	no	0	5	
+X5	Python	no	0	5	
+X5	PHP	no	0	5	
+X5	Ruby	no	0	5	
+X5	Elixir	no	0	5	
+X5	Erlang	no	0	5	
+X5	Go	no	0	5	
+X5	Swift	no	0	5	
+X5	Objective-C	no	0	5	
+X5	Dart	no	0	5	
+X5	Rust	no	0	5	
+X5	JavaScript	no	0	5	
+X5	TypeScript	no	0	5	
+X5	HTML	no	0	5	
+X5	CSS	no	0	5	
+X5	C	no	0	5	
+X5	C++	no	0	5	
+X5	R	no	0	5	
+X6	C#	yes	5	5	
+X6	F#	yes	5	5	
+X6	Visual Basic .NET	yes	5	5	
+X6	Java	yes	5	5	
+X6	Kotlin	yes	5	5	
+X6	Scala	yes	5	5	
+X6	Python	yes	5	5	
+X6	PHP	yes	5	5	
+X6	Ruby	yes	5	5	
+X6	Elixir	yes	5	5	
+X6	Erlang	yes	5	5	
+X6	Go	yes	5	5	
+X6	Swift	yes	5	5	
+X6	Objective-C	yes	5	5	
+X6	Dart	yes	5	5	
+X6	Rust	yes	5	5	
+X6	JavaScript	yes	5	5	
+X6	TypeScript	yes	5	5	
+X6	HTML	no	0	5	
+X6	CSS	no	0	5	
+X6	C	yes	5	5	C has no regex in its standard library, but it can cut strings (strstr, substring copies), and POSIX regex.h is common. That meets 'regular expressions or cut strings'. | C has no standard regular expressions (POSIX regex is a library), but it can cut strings with strstr and similar functions, so it
+X6	C++	yes	5	5	
+X6	R	yes	5	5	
+X7	C#	yes	5	5	
+X7	F#	yes	5	5	
+X7	Visual Basic .NET	yes	5	5	
+X7	Java	yes	5	5	
+X7	Kotlin	yes	5	5	
+X7	Scala	yes	5	5	
+X7	Python	yes	5	5	
+X7	PHP	yes	5	5	
+X7	Ruby	yes	5	5	
+X7	Elixir	yes	5	5	
+X7	Erlang	yes	5	5	
+X7	Go	yes	5	5	
+X7	Swift	yes	5	5	
+X7	Objective-C	yes	5	5	
+X7	Dart	yes	5	5	
+X7	Rust	yes	5	5	
+X7	JavaScript	yes	5	5	
+X7	TypeScript	yes	5	5	
+X7	HTML	no	1	5	The pending-state rule covers UI components and server-rendered views, which hold markup. But the page names single-file component languages, script files and Razor, not plain HTML. So I left HTML out. | The silent-fallback-function rule covers programming languages only, so HTML is out under it. Th
+X7	CSS	no	0	5	Styles cannot show a loading state that waits on a failing value. I left CSS out. | Left out. A stylesheet cannot wait on an asynchronous value or show a failure state. The pending-state rule names components and views, not styles, even though it concerns web UI. | Excluded. CSS is styles only, with
+X7	C	yes	5	5	Included. C has functions and failure signalled through error return values and failed parse results such as strtol or sscanf.
+X7	C++	yes	5	5	
+X7	R	yes	5	5	
+X8	C#	yes	5	5	
+X8	F#	no	0	5	
+X8	Visual Basic .NET	no	0	5	
+X8	Java	no	0	5	
+X8	Kotlin	no	0	5	
+X8	Scala	no	0	5	
+X8	Python	no	0	5	
+X8	PHP	no	0	5	
+X8	Ruby	no	0	5	
+X8	Elixir	no	0	5	
+X8	Erlang	no	0	5	
+X8	Go	no	0	5	
+X8	Swift	no	0	5	
+X8	Objective-C	no	0	5	
+X8	Dart	no	0	5	
+X8	Rust	no	0	5	
+X8	JavaScript	yes	5	5	Included. JavaScript files and inline scripts are the definition side. JavaScript held in C# strings also counts, but that text sits in C# files.
+X8	TypeScript	no	0	5	TypeScript is named only as a guard (typed JavaScript), not as part of the JavaScript side. The JavaScript side lists .js, .mjs and .cjs files only, so I left TypeScript out. | Left out. The page mentions TypeScript only as a possible guard. It defines the JavaScript side as .js/.mjs/.cjs files, inl
+X8	HTML	yes	5	5	HTML is read only for the inline <script> blocks in the repository's own markup, which form part of the JavaScript side. I included it because those files are searched. | Included because inline <script> blocks in the repository's own HTML markup are explicitly searched as the JavaScript side of the
+X8	CSS	no	0	5	
+X8	C	no	0	5	
+X8	C++	no	0	5	
+X8	R	no	0	5	
+X9	C#	yes	5	5	
+X9	F#	yes	5	5	
+X9	Visual Basic .NET	yes	5	5	VB.NET's short-circuit operators are AndAlso and OrElse. Plain And and Or do not short-circuit, but the language has short-circuit forms, so it applies. | Its plain And/Or operators do not short-circuit, but AndAlso/OrElse do, so it qualifies. | Its short-circuit operators are AndAlso and OrElse. Pl
+X9	Java	yes	5	5	
+X9	Kotlin	yes	5	5	
+X9	Scala	yes	5	5	
+X9	Python	yes	5	5	
+X9	PHP	yes	5	5	
+X9	Ruby	yes	5	5	
+X9	Elixir	yes	5	5	
+X9	Erlang	yes	5	5	
+X9	Go	yes	5	5	
+X9	Swift	yes	5	5	
+X9	Objective-C	yes	5	5	
+X9	Dart	yes	5	5	
+X9	Rust	yes	5	5	
+X9	JavaScript	yes	5	5	
+X9	TypeScript	yes	5	5	
+X9	HTML	no	0	5	
+X9	CSS	no	0	5	Media queries use 'and' and 'or', but these are not short-circuit logical operators in a programming sense, so I excluded CSS.
+X9	C	yes	5	5	
+X9	C++	yes	5	5	
+X9	R	yes	5	5	R has short-circuit && and || (as distinct from the vectorised & and |), so it applies. | Has the short-circuit operators && and || (separate from the vectorised & and |), so it qualifies. | && and || short-circuit in R. & and | are vectorised and do not, but the short-circuit forms exist, so it app
+X10	C#	yes	5	5	
+X10	F#	yes	5	5	
+X10	Visual Basic .NET	yes	5	5	
+X10	Java	yes	5	5	
+X10	Kotlin	yes	5	5	
+X10	Scala	yes	5	5	
+X10	Python	yes	5	5	
+X10	PHP	yes	5	5	
+X10	Ruby	yes	5	5	
+X10	Elixir	yes	5	5	
+X10	Erlang	yes	5	5	
+X10	Go	yes	5	5	
+X10	Swift	yes	5	5	
+X10	Objective-C	yes	5	5	
+X10	Dart	yes	5	5	
+X10	Rust	yes	5	5	
+X10	JavaScript	yes	5	5	
+X10	TypeScript	yes	5	5	
+X10	HTML	no	0	5	
+X10	CSS	no	0	5	
+X10	C	yes	5	5	
+X10	C++	yes	5	5	
+X10	R	yes	5	5	
+X12	C#	yes	5	5	
+X12	F#	yes	5	5	Uses match and if/elif expressions, which qualify as multi-way branches and if/elif chains.
+X12	Visual Basic .NET	yes	5	5	
+X12	Java	yes	5	5	
+X12	Kotlin	yes	5	5	
+X12	Scala	yes	5	5	
+X12	Python	yes	5	5	
+X12	PHP	yes	5	5	
+X12	Ruby	yes	5	5	
+X12	Elixir	yes	5	5	No else-if chain, but it has case and cond multi-way branches, so it qualifies. | It has case and cond as multi-way branches but no else-if. The case form is enough for the page's either/or wording. | Elixir has no else-if, but it has the multi-way branches case and cond.
+X12	Erlang	yes	5	5	No else-if chain, but it has multi-way branches on one value (case, and if with multiple guard clauses), so it qualifies. | It has case and if expressions as multi-way branches but no else-if chain. The case form is enough for the page's either/or wording. | Has no else-if chain, but it has multi-wa
+X12	Go	yes	5	5	
+X12	Swift	yes	5	5	
+X12	Objective-C	yes	5	5	
+X12	Dart	yes	5	5	
+X12	Rust	yes	5	5	
+X12	JavaScript	yes	5	5	
+X12	TypeScript	yes	5	5	
+X12	HTML	no	0	5	
+X12	CSS	no	0	5	
+X12	C	yes	5	5	
+X12	C++	yes	5	5	
+X12	R	yes	5	5	
+X13	C#	yes	5	5	
+X13	F#	yes	5	5	Not listed, but it uses the same .NET System.Diagnostics.Process as C#, which can redirect both streams. | Not in the example list, but it uses the .NET System.Diagnostics.Process with both streams redirectable. | Not in the example list, but it uses .NET's System.Diagnostics.Process, which redirect
+X13	Visual Basic .NET	yes	5	5	
+X13	Java	yes	5	5	
+X13	Kotlin	yes	5	5	
+X13	Scala	yes	5	5	
+X13	Python	yes	5	5	
+X13	PHP	yes	5	5	Not listed, but proc_open can pipe both stdout and stderr. | Not in the example list, but proc_open pipes both stdout and stderr. | Not in the example list, but proc_open pipes both stdout and stderr back to the parent. | Not in the example list, but proc_open can pipe both stdout and stderr. | Not 
+X13	Ruby	yes	5	5	
+X13	Elixir	yes	5	5	Explicitly listed. Ports carrying only stdout are not counted, but they are still child-process starts. | It is listed as an example. Ports usually carry only stdout, so many starts count only in the denominator, but the dimension still applies. | Named as an example, though a plain port carries onl
+X13	Erlang	yes	5	5	Explicitly listed. Ports carrying only stdout are not counted, but they are still child-process starts. | It is listed as an example. Ports usually carry only stdout, so many starts count only in the denominator, but the dimension still applies. | Named as an example, though a plain port carries onl
+X13	Go	yes	5	5	
+X13	Swift	yes	5	5	
+X13	Objective-C	yes	5	5	Not listed, but NSTask with NSPipe for both standardOutput and standardError qualifies. | Not in the example list, but NSTask with NSPipe for both stdout and stderr qualifies. | Not in the example list, but NSTask with NSPipe for both standardOutput and standardError is the common Foundation process
+X13	Dart	yes	5	5	
+X13	Rust	yes	5	5	
+X13	JavaScript	yes	5	5	
+X13	TypeScript	yes	5	5	
+X13	HTML	no	0	5	
+X13	CSS	no	0	5	
+X13	C	yes	5	5	The ISO C standard library has no such facility, since popen gives only one stream. The POSIX pipe/fork/exec and posix_spawn APIs are a common process library that can pipe both, so it is included. | The ISO standard library's popen gives only one stream. POSIX pipe/fork/exec and posix_spawn are the
+X13	C++	yes	5	5	The standard library has no such facility. POSIX APIs and Boost.Process can pipe both streams, so it is included. | Same as C: POSIX APIs or Boost.Process allow piping both streams. | The standard library has no process API. POSIX calls and Boost.Process let both streams be piped, and those are comm
+X13	R	yes	5	5	Not listed, but system2(stdout=TRUE, stderr=TRUE) and the common processx package can pipe both streams. | system2 can capture both stdout and stderr, and the processx package pipes both, so it is included with some doubt. | system2(stdout=TRUE, stderr=TRUE) and the processx package can pipe and col
+X14	C#	yes	5	5	
+X14	F#	yes	5	5	
+X14	Visual Basic .NET	yes	5	5	
+X14	Java	yes	5	5	
+X14	Kotlin	yes	5	5	
+X14	Scala	yes	5	5	
+X14	Python	yes	5	5	
+X14	PHP	yes	5	5	
+X14	Ruby	yes	5	5	
+X14	Elixir	yes	5	5	
+X14	Erlang	yes	5	5	
+X14	Go	yes	5	5	
+X14	Swift	yes	5	5	
+X14	Objective-C	yes	5	5	
+X14	Dart	yes	5	5	
+X14	Rust	yes	5	5	
+X14	JavaScript	yes	5	5	
+X14	TypeScript	yes	5	5	
+X14	HTML	no	0	5	
+X14	CSS	no	0	5	
+X14	C	yes	5	5	
+X14	C++	yes	5	5	
+X14	R	yes	5	5	
+X15	C#	yes	5	5	
+X15	F#	yes	5	5	
+X15	Visual Basic .NET	yes	5	5	
+X15	Java	yes	5	5	
+X15	Kotlin	yes	5	5	
+X15	Scala	yes	5	5	
+X15	Python	yes	5	5	
+X15	PHP	yes	5	5	PHP reads integers from bytes through unpack, which counts as having the feature.
+X15	Ruby	yes	5	5	
+X15	Elixir	yes	5	5	Binary pattern matching reads fixed-width integers from binaries, so it is included. | Binary pattern matching reads integers from buffers being parsed.
+X15	Erlang	yes	5	5	Binary pattern matching reads fixed-width integers from binaries, so it is included. | Binary pattern matching reads integers from buffers being parsed.
+X15	Go	yes	5	5	
+X15	Swift	yes	5	5	
+X15	Objective-C	yes	5	5	
+X15	Dart	yes	5	5	
+X15	Rust	yes	5	5	
+X15	JavaScript	yes	5	5	
+X15	TypeScript	yes	5	5	
+X15	HTML	no	0	5	Excluded because markup has no code that reads integers from a stream. | Excluded because markup cannot read integers out of a byte stream.
+X15	CSS	no	0	5	Excluded because styles have no code that reads integers from a stream. | Excluded because styles cannot read integers out of a byte stream.
+X15	C	yes	5	5	
+X15	C++	yes	5	5	
+X15	R	yes	5	5	Binary parsing is uncommon in R, but readBin and raw vectors let R code read integers from a byte stream, so it has the feature. | It can read binary integers via readBin from connections or raw vectors, so it is included. | R can read integers from a binary stream with readBin, and raw vectors serv
+X16	C#	yes	5	5	
+X16	F#	yes	5	5	
+X16	Visual Basic .NET	yes	5	5	
+X16	Java	yes	5	5	
+X16	Kotlin	yes	5	5	
+X16	Scala	yes	5	5	
+X16	Python	yes	5	5	
+X16	PHP	yes	5	5	
+X16	Ruby	yes	5	5	
+X16	Elixir	yes	5	5	
+X16	Erlang	yes	5	5	Erlang strings are lists or binaries, and repetition is by recursion, which the page explicitly counts. | Erlang has no loop statements, but the page counts recursion that has a stopping test. Its strings are character lists or binaries, which still count as strings. | Erlang strings are character l
+X16	Go	yes	5	5	
+X16	Swift	yes	5	5	
+X16	Objective-C	yes	5	5	
+X16	Dart	yes	5	5	
+X16	Rust	yes	5	5	
+X16	JavaScript	yes	5	5	
+X16	TypeScript	yes	5	5	
+X16	HTML	no	0	5	
+X16	CSS	no	0	5	
+X16	C	yes	5	5	C strings are char arrays, not a built-in type, but C has strings in the ordinary sense and truncation loops over them are common. | C has no string type, only NUL-terminated char arrays. These are commonly treated as strings and are shortened in loops, so it applies. | C has no built-in string type
+X16	C++	yes	5	5	
+X16	R	yes	5	5	
+X17	C#	yes	5	5	
+X17	F#	yes	5	5	
+X17	Visual Basic .NET	yes	5	5	
+X17	Java	yes	5	5	
+X17	Kotlin	yes	5	5	
+X17	Scala	yes	5	5	
+X17	Python	yes	5	5	
+X17	PHP	yes	5	5	
+X17	Ruby	yes	5	5	
+X17	Elixir	yes	5	5	
+X17	Erlang	yes	5	5	
+X17	Go	yes	5	5	
+X17	Swift	yes	5	5	
+X17	Objective-C	yes	5	5	
+X17	Dart	yes	5	5	
+X17	Rust	yes	5	5	
+X17	JavaScript	yes	5	5	
+X17	TypeScript	yes	5	5	
+X17	HTML	no	0	5	
+X17	CSS	no	0	5	
+X17	C	yes	5	5	
+X17	C++	yes	5	5	
+X17	R	yes	5	5	
+X18	C#	yes	5	5	
+X18	F#	yes	5	5	
+X18	Visual Basic .NET	yes	5	5	
+X18	Java	yes	5	5	
+X18	Kotlin	yes	5	5	
+X18	Scala	yes	5	5	
+X18	Python	yes	5	5	
+X18	PHP	yes	5	5	PHP releases most resources at the end of each request, but fclose and explicit connection closing still exist, so it applies. | Request-scoped cleanup is common, but fclose and explicit connection closing exist, so it applies.
+X18	Ruby	yes	5	5	
+X18	Elixir	yes	5	5	Elixir is garbage-collected, but files and sockets need an explicit close, and the page mentions 'with' chains and 'after'. | Same reasoning as Erlang: File.open and File.close, and sockets that need explicit closing. | Files and ports close when the owning process exits, but explicit File.close and
+X18	Erlang	yes	5	5	Erlang is garbage-collected, but files, ports and sockets must be closed explicitly, and the page names an 'after' release. | File handles are processes linked to their owner. Code still opens files and sockets and must call file:close or gen_tcp:close, so it applies. | Files and ports close when th
+X18	Go	yes	5	5	
+X18	Swift	yes	5	5	
+X18	Objective-C	yes	5	5	
+X18	Dart	yes	5	5	
+X18	Rust	yes	5	5	Rust releases most values by scope, but the page explicitly covers Rust transactions, mem::forget, ManuallyDrop and into_raw, so it applies. | Most Rust resources are released by drop. The page still names Rust sites such as mem::forget, ManuallyDrop and into_raw, so it applies. | Drop releases many
+X18	JavaScript	yes	5	5	Browser code rarely holds explicit resources. Node file handles, sockets and the `using` declaration (which the page names) qualify. | Node file handles, streams and sockets, and the 'using' declaration the page names, need explicit release, so it applies.
+X18	TypeScript	yes	5	5	Same as JavaScript: Node file handles, sockets and the `using` declaration qualify. | Node file handles, streams and sockets, and the 'using' declaration the page names, need explicit release, so it applies.
+X18	HTML	no	0	5	
+X18	CSS	no	0	5	
+X18	C	yes	5	5	
+X18	C++	yes	5	5	
+X18	R	yes	5	5	R is garbage-collected, but connections must be closed explicitly with close() or on.exit. | R holds connections that must be released with close(). Unclosed connections are only warned about at garbage collection, so it applies. | Connections must be closed explicitly with close(), so it applies, t
+X19	C#	yes	5	5	
+X19	F#	yes	5	5	
+X19	Visual Basic .NET	yes	5	5	
+X19	Java	yes	5	5	Java cannot set environment variables or the working directory directly. It does have process-wide runtime state the page names: System.setOut/setErr/setIn, Locale.setDefault, TimeZone.setDefault and System properties. | Java cannot change the working directory or environment variables of the runnin
+X19	Kotlin	yes	5	5	On the JVM it has the same runtime process-globals as Java.
+X19	Scala	yes	5	5	On the JVM it has the same runtime process-globals as Java.
+X19	Python	yes	5	5	
+X19	PHP	yes	5	5	
+X19	Ruby	yes	5	5	
+X19	Elixir	yes	5	5	
+X19	Erlang	yes	5	5	
+X19	Go	yes	5	5	
+X19	Swift	yes	5	5	
+X19	Objective-C	yes	5	5	
+X19	Dart	yes	5	5	Platform.environment is read-only, but Directory.current can be set and is process-global. | Environment variables are read-only, but Directory.current sets the process working directory. | Platform.environment cannot be modified, but the Directory.current setter changes the working directory, so it
+X19	Rust	yes	5	5	
+X19	JavaScript	yes	5	5	Browser JavaScript cannot change the working directory or environment variables. Node.js can, through process.chdir and process.env, so I included it. | Browser JavaScript has no process-global state of this kind. Node.js has process.chdir and process.env, so it applies. | Browser JavaScript has no 
+X19	TypeScript	yes	5	5	Same as JavaScript: process-global writes exist only under runtimes such as Node.js. | Same as JavaScript: it applies through Node.js (process.chdir and process.env). | Same as JavaScript: it applies through Node.js process.chdir and process.env. | Same as JavaScript: Node has process.chdir and proc
+X19	HTML	no	0	5	
+X19	CSS	no	0	5	
+X19	C	yes	5	5	
+X19	C++	yes	5	5	
+X19	R	yes	5	5	
+X20	C#	yes	5	5	
+X20	F#	yes	5	5	
+X20	Visual Basic .NET	yes	5	5	
+X20	Java	yes	5	5	
+X20	Kotlin	yes	5	5	
+X20	Scala	yes	5	5	
+X20	Python	no	0	5	
+X20	PHP	no	0	5	
+X20	Ruby	no	0	5	
+X20	Elixir	no	0	5	
+X20	Erlang	no	0	5	
+X20	Go	no	0	5	
+X20	Swift	no	0	5	
+X20	Objective-C	no	0	5	
+X20	Dart	yes	5	5	
+X20	Rust	no	0	5	
+X20	JavaScript	no	0	5	
+X20	TypeScript	no	0	5	
+X20	HTML	no	0	5	
+X20	CSS	no	0	5	
+X20	C	no	0	5	
+X20	C++	no	0	5	
+X20	R	no	0	5	
+X21	C#	yes	5	5	
+X21	F#	yes	5	5	
+X21	Visual Basic .NET	yes	5	5	
+X21	Java	yes	5	5	
+X21	Kotlin	yes	5	5	
+X21	Scala	yes	5	5	
+X21	Python	yes	5	5	
+X21	PHP	yes	5	5	
+X21	Ruby	yes	5	5	
+X21	Elixir	yes	5	5	Only the conditions of cond clauses count. Elixir's when guards are excluded because they cannot have effects. | Included only for cond clause conditions. The page excludes Elixir `when` guards. | Only cond clause conditions count. when guards are explicitly not counted, but cond is enough for Elixi
+X21	Erlang	no	0	5	
+X21	Go	yes	5	5	
+X21	Swift	yes	5	5	
+X21	Objective-C	no	0	5	
+X21	Dart	yes	5	5	
+X21	Rust	yes	5	5	
+X21	JavaScript	yes	5	5	
+X21	TypeScript	yes	5	5	
+X21	HTML	no	0	5	
+X21	CSS	no	0	5	
+X21	C	no	0	5	
+X21	C++	no	0	5	
+X21	R	no	0	5	R's switch() matches its arms by constant names or positions. No arm runs an arbitrary guard expression, so I excluded R. | R's switch() selects an argument by name or position after evaluating one expression. It has no guard clause or arbitrary per-arm condition, so it is excluded. | R's switch() m
+X22	C#	yes	5	5	
+X22	F#	yes	5	5	
+X22	Visual Basic .NET	yes	5	5	
+X22	Java	yes	5	5	
+X22	Kotlin	yes	5	5	
+X22	Scala	yes	5	5	
+X22	Python	yes	5	5	
+X22	PHP	yes	5	5	Not in the page's example list, but it has try/finally and the finally block can read a local flag. | The page does not list PHP, but PHP has try/finally, and a finally block can read a local flag. | Not in the example list, but PHP's finally can read a local flag that the body sets. | Included. It 
+X22	Ruby	yes	5	5	
+X22	Elixir	no	0	5	
+X22	Erlang	no	0	5	
+X22	Go	yes	5	5	Not in the example list. A deferred closure can read a local flag, which serves as the always-run cleanup. | Go has no finally. A deferred closure is the language's always-run cleanup and can read a local flag, so it counts as an equivalent. | No finally, but a deferred closure is the equivalent alw
+X22	Swift	yes	5	5	Not in the example list. A defer block can read a local flag. | A Swift defer block is always-run cleanup and can read a local flag set in the body. | A defer block is the equivalent always-run cleanup and can read a local flag. | A defer block can read a local Bool that the body sets. | Included. A
+X22	Objective-C	yes	5	5	Not in the example list. An @finally block can read a local flag. | Objective-C has @try/@finally, which can read a local BOOL flag. | @finally can read a local flag. | @try/@finally exists and can read a local BOOL. | Included. @try/@finally can read a local BOOL.
+X22	Dart	yes	5	5	
+X22	Rust	yes	3	5	Rust has no finally. A drop or scope guard capturing a flag (for example through Cell) is the nearest equivalent, so I included it with less confidence. | Rust has no cleanup block. Cleanup runs through Drop/RAII, which cannot read a body-local flag except through captured closures from crates like 
+X22	JavaScript	yes	5	5	
+X22	TypeScript	yes	5	5	
+X22	HTML	no	0	5	
+X22	CSS	no	0	5	
+X22	C	no	0	5	Standard C has no always-run cleanup construct. Goto-cleanup does not run on every exit, and __attribute__((cleanup)) is a non-standard extension, so I excluded C. | C has no always-run cleanup block construct, so it is excluded. | Standard C has no always-run cleanup block; goto-cleanup is not one,
+X22	C++	yes	3	5	C++ has no finally. A RAII scope guard whose lambda captures a local flag by reference is its equivalent. | C++ has no finally. Cleanup runs through RAII destructors, which do not directly read a body-local flag, so it is excluded. | No finally. A RAII scope guard with a lambda that captures by refe
+X22	R	yes	5	5	on.exit() is an always-run cleanup and can read a local flag the function body sets. | R's on.exit() runs cleanup on every exit and can read the function's local variables, so it counts as an equivalent. | on.exit() is an always-run cleanup that can read the function's local flag. | on.exit() runs a
+X23	C#	yes	5	5	
+X23	F#	yes	5	5	
+X23	Visual Basic .NET	yes	5	5	
+X23	Java	yes	5	5	
+X23	Kotlin	yes	5	5	
+X23	Scala	yes	5	5	
+X23	Python	yes	5	5	
+X23	PHP	yes	5	5	
+X23	Ruby	yes	5	5	
+X23	Elixir	yes	5	5	Included because the page names it, even though Logger macros may defer evaluation. That makes it a guard, not an exclusion.
+X23	Erlang	yes	5	5	Included. It is not in the page's examples, but Erlang evaluates arguments before the call. | The page does not list Erlang, but Erlang evaluates arguments before the call. | Not in the example list, but Erlang evaluates arguments eagerly. | Not in the page's example list, but Erlang evaluates argum
+X23	Go	yes	5	5	
+X23	Swift	yes	5	5	
+X23	Objective-C	yes	5	5	Included. It is not in the page's examples, but Objective-C evaluates arguments before the call. | The page does not list Objective-C, but Objective-C evaluates arguments before the call. | Not in the example list, but Objective-C evaluates arguments eagerly. | Same reasoning as C: arguments are eva
+X23	Dart	yes	5	5	
+X23	Rust	yes	5	5	
+X23	JavaScript	yes	5	5	
+X23	TypeScript	yes	5	5	
+X23	HTML	no	0	5	
+X23	CSS	no	0	5	
+X23	C	yes	5	5	Included. It is not in the page's examples, but C evaluates arguments before the call. Logging macros may compile calls away, and the page treats that as a guard, not as out of scope. | The page does not list C, but C evaluates function arguments before the call. Logging macros can defer evaluation,
+X23	C++	yes	5	5	Included for the same reason as C: arguments are evaluated before the call. It is not in the page's examples. | The page does not list C++, but C++ evaluates arguments before the call. | Not in the example list, but C++ evaluates arguments eagerly. | Same reasoning as C: arguments are evaluated befo
+X23	R	no	0	5	Excluded. R passes function arguments as lazily evaluated promises, so the page's rule for lazy evaluation excludes it. | R evaluates arguments lazily (promises), so the page's exclusion of lazily evaluating languages applies. | R evaluates arguments lazily (promises), so the page puts it out of sco
+X24	C#	yes	5	5	
+X24	F#	yes	5	5	
+X24	Visual Basic .NET	yes	5	5	
+X24	Java	yes	5	5	
+X24	Kotlin	yes	5	5	
+X24	Scala	yes	5	5	
+X24	Python	yes	5	5	
+X24	PHP	yes	5	5	
+X24	Ruby	yes	5	5	
+X24	Elixir	yes	5	5	
+X24	Erlang	yes	5	5	Included: it can build markup from literals and values (iolists, io_lib:format), though this is less common.
+X24	Go	yes	5	5	
+X24	Swift	yes	5	5	
+X24	Objective-C	yes	5	5	
+X24	Dart	yes	5	5	
+X24	Rust	yes	5	5	
+X24	JavaScript	yes	5	5	
+X24	TypeScript	yes	5	5	
+X24	HTML	no	0	5	Excluded. The page covers programming languages that build markup as strings, and it puts markup files out of scope. | Excluded: the page covers programming languages whose code outputs markup, and says markup files themselves are not in scope. | HTML is markup, not a programming language, and the p
+X24	CSS	no	0	5	Excluded. CSS is not a programming language and does not build markup strings. | Excluded: CSS is a style language, not a programming language that builds markup strings. | CSS is styles, not a programming language that builds markup strings. Excluded.
+X24	C	yes	5	5	Included: it builds markup through sprintf and concatenation, which count as format placeholders and holes.
+X24	C++	yes	5	5	
+X24	R	yes	5	5	Included: it builds HTML/XML strings with paste and sprintf and parses documents with xml2.
+X25	C#	yes	5	5	
+X25	F#	yes	5	5	
+X25	Visual Basic .NET	yes	5	5	
+X25	Java	yes	5	5	
+X25	Kotlin	yes	5	5	
+X25	Scala	yes	5	5	
+X25	Python	yes	5	5	Included: it has no enforced private fields, but key-based settings lookups with fallbacks are common, which meets the 'or looking up settings by key' branch. | Python's privacy is a naming convention only, but its classes hold instance state and do keyed lookups. Included.
+X25	PHP	yes	5	5	
+X25	Ruby	yes	5	5	
+X25	Elixir	yes	5	5	Included. Elixir has no classes, but it looks up settings by key in maps and keyword lists. | Included: it has no private mutable fields, but it looks up settings by key in maps and keyword lists (Keyword.get, Map.get with defaults). | No types holding private state, but settings can be looked up by
+X25	Erlang	yes	5	5	Included. Erlang has no classes, but it looks up settings by key in maps and proplists. | Included: it has no classes, but it looks up settings by key through maps, proplists and application env. | No types holding private state, but settings can be looked up by key (maps:get, proplists), and the pa
+X25	Go	yes	5	5	Unexported struct fields count as private state. | Go has no private keyword, but unexported struct fields act as private state. Included.
+X25	Swift	yes	5	5	
+X25	Objective-C	yes	5	5	
+X25	Dart	yes	5	5	
+X25	Rust	yes	5	5	
+X25	JavaScript	yes	5	5	
+X25	TypeScript	yes	5	5	
+X25	HTML	no	0	5	Excluded: markup has no types or settings lookups.
+X25	CSS	no	0	5	Excluded: a style language has no types or settings lookups.
+X25	C	yes	5	5	Included. C has no private members, but it can look up settings by key, and the page counts code outside every type as one scope per file. | Included: it has no built-in maps or private members, but static/opaque struct state and key-based config lookup functions are common. | No private type member
+X25	C++	yes	5	5	
+X25	R	yes	5	5	Included. R looks up settings by key in named lists and options, and it has R5/R6 classes. | Included: it has R6/S4 private state and looks up named lists and options by key (getOption with default). | Private state is weak (environments, R5/R6 classes), but lookups by key in named lists are common.
+X26	C#	yes	5	5	
+X26	F#	yes	5	5	Included. It is not named, but it runs on .NET with threads and non-concurrent collections such as Dictionary. | Included: it is not named on the page, but it runs on .NET with threads, events and mutable .NET collections, like C#. | Not listed, but it runs on .NET threads and shares non-concurrent 
+X26	Visual Basic .NET	yes	5	5	
+X26	Java	yes	5	5	
+X26	Kotlin	yes	5	5	
+X26	Scala	yes	5	5	
+X26	Python	yes	5	5	
+X26	PHP	no	0	5	
+X26	Ruby	yes	5	5	
+X26	Elixir	no	0	5	
+X26	Erlang	no	0	5	
+X26	Go	yes	5	5	
+X26	Swift	yes	5	5	
+X26	Objective-C	yes	5	5	Included. It is not named, but GCD and thread callbacks can mutate NSMutableArray and similar collections at the same time as other code. | Included: it is not named, but it has GCD/NSThread callbacks and non-thread-safe NSMutableArray/NSMutableDictionary. | Not listed, but GCD and thread callbacks 
+X26	Dart	no	0	5	
+X26	Rust	yes	5	5	Included: it applies only through unsafe code, as the page states.
+X26	JavaScript	yes	5	5	Included, but only through memory shared with a worker, as the page states. | Included: it applies only through memory shared with a worker (SharedArrayBuffer). | Applies only through memory shared with a worker, as the page states.
+X26	TypeScript	yes	5	5	Included, but only through memory shared with a worker, as the page states. | Included: it applies only through memory shared with a worker (SharedArrayBuffer). | Applies only through memory shared with a worker, as the page states.
+X26	HTML	no	0	5	
+X26	CSS	no	0	5	
+X26	C	yes	5	5	Included. It is not named, but thread callbacks can write shared memory without atomic operations. | Included: it is not named, but pthread and signal callbacks can touch shared non-atomic memory and collections concurrently. | Not listed, but pthread and signal callbacks can share memory and data s
+X26	C++	yes	5	5	Included. It is not named, but threads and callbacks can share std containers that are not made for concurrent use. | Included: it is not named, but std::thread callbacks can touch std containers concurrently. | Not listed, but std::thread and async callbacks can share STL containers. | C++ is not n
+X26	R	no	0	5	Excluded. Standard R runs code on a single thread, and its parallelism uses separate processes, so no shared collection is touched at overlapping times. | Excluded: base R runs single-threaded and its event-loop callbacks (later/promises) never overlap; parallel workers are separate processes sharin
+X27	C#	yes	5	5	
+X27	F#	no	0	5	
+X27	Visual Basic .NET	no	0	5	
+X27	Java	no	0	5	
+X27	Kotlin	no	0	5	
+X27	Scala	no	0	5	
+X27	Python	no	0	5	
+X27	PHP	no	0	5	
+X27	Ruby	no	0	5	
+X27	Elixir	no	0	5	
+X27	Erlang	no	0	5	
+X27	Go	no	0	5	
+X27	Swift	no	0	5	
+X27	Objective-C	no	0	5	
+X27	Dart	no	0	5	
+X27	Rust	no	0	5	
+X27	JavaScript	no	0	5	
+X27	TypeScript	no	0	5	
+X27	HTML	no	0	5	
+X27	CSS	no	0	5	
+X27	C	no	0	5	
+X27	C++	no	0	5	
+X27	R	no	0	5	
+X28	C#	yes	5	5	
+X28	F#	yes	5	5	
+X28	Visual Basic .NET	yes	5	5	
+X28	Java	yes	5	5	
+X28	Kotlin	yes	5	5	
+X28	Scala	yes	5	5	
+X28	Python	yes	5	5	
+X28	PHP	yes	5	5	
+X28	Ruby	yes	5	5	
+X28	Elixir	yes	5	5	when clauses are excluded. Other and/or (&&/||) conditions still qualify.
+X28	Erlang	yes	5	5	Guards, including every Erlang if, are excluded. Conditions built with andalso/orelse elsewhere still qualify, so it applies.
+X28	Go	yes	5	5	
+X28	Swift	yes	5	5	
+X28	Objective-C	yes	5	5	Not in the page's examples, but it has C array subscripts, NSArray objectAtIndex: and short-circuit && and ||. | Not listed, but it has positional reads (objectAtIndex:, C subscripts) and short-circuit && and ||. | Objective-C is not in the examples, but it has positional reads (objectAtIndex, subsc
+X28	Dart	yes	5	5	
+X28	Rust	yes	5	5	
+X28	JavaScript	yes	5	5	
+X28	TypeScript	yes	5	5	
+X28	HTML	no	0	5	
+X28	CSS	no	0	5	
+X28	C	yes	5	5	Not in the page's examples, but it has array and string subscripts and short-circuit && and ||. | Not listed, but it has array and string subscripts and short-circuit && and ||. | C is not in the examples, but it has array subscripts and && / ||. Included. | Not named, but it has array subscripts an
+X28	C++	yes	5	5	Not in the page's examples, but it has subscripts, at() and short-circuit && and ||. | Not listed, but it has subscripts and .at(), plus short-circuit && and ||. | C++ is not in the examples, but it has subscripts and at(), plus && / ||. Included. | Not named, but it has subscripts, at() and short-c
+X28	R	yes	5	5	Not in the example list, but it has && and || and positional indexing, so it has the required features. | Not in the page's examples, but it has positional indexing and short-circuit && and ||. | Not listed, but it has positional indexing and short-circuit && and ||. | R is not in the examples, but 
+X29	C#	yes	5	5	
+X29	F#	yes	5	5	Idiomatic code is functional, but the language has for loops, Seq and List.iter callbacks, and indexing. | It has for loops, for-in and Seq or List callbacks, plus indexed access, so it has the feature.
+X29	Visual Basic .NET	yes	5	5	
+X29	Java	yes	5	5	
+X29	Kotlin	yes	5	5	
+X29	Scala	yes	5	5	
+X29	Python	yes	5	5	
+X29	PHP	yes	5	5	
+X29	Ruby	yes	5	5	
+X29	Elixir	yes	5	5	It has no imperative loops, but for comprehensions and Enum callbacks with Enum.at count as per-element loops with positional reads. | It has no counted loops, but it has for comprehensions, Enum.each and Enum.map callbacks, and positional reads (Enum.at, elem). | Elixir has no counted loops. It doe
+X29	Erlang	yes	5	5	It has no loop statements, but per-element callbacks (lists:foreach, lists:map) count as loops, and lists:nth and element give positional reads. A careful reader would include it. | It has no loop statements, but the page counts per-element callbacks (lists:foreach, lists:map), and positional reads 
+X29	Go	yes	5	5	
+X29	Swift	yes	5	5	
+X29	Objective-C	yes	5	5	
+X29	Dart	yes	5	5	
+X29	Rust	yes	5	5	
+X29	JavaScript	yes	5	5	
+X29	TypeScript	yes	5	5	
+X29	HTML	no	0	5	Excluded: markup has no loops or positional reads. | Excluded. Markup has no loops or positional reads.
+X29	CSS	no	0	5	Excluded: styles have no loops or positional reads. | Excluded. Styles have no loops over collections or positional reads.
+X29	C	yes	5	5	
+X29	C++	yes	5	5	
+X29	R	yes	5	5	
+X30	C#	yes	5	5	
+X30	F#	yes	5	5	It is not in the examples but has not, || and <>, so it qualifies. | Not in the page's examples, but it has not, || and <>. | F# is not in the page's examples, but it has not, || and <>, so it is included. | Not in the page's example list, but it has not, || and <>, so it meets the stated feature te
+X30	Visual Basic .NET	yes	5	5	It is not in the examples but has Not, OrElse and <>, so it qualifies. | Not in the page's examples, but it has Not, Or/OrElse and <>. | VB.NET is not in the page's examples, but it has Not, OrElse and <>, so it is included. | Not in the page's example list, but it has Not, OrElse/Or and <>, so it m
+X30	Java	yes	5	5	
+X30	Kotlin	yes	5	5	
+X30	Scala	yes	5	5	
+X30	Python	yes	5	5	
+X30	PHP	yes	5	5	
+X30	Ruby	yes	5	5	
+X30	Elixir	yes	5	5	Not in the page's examples, but it has not/!, or/|| and !=. | Not in the page's example list, but it has not/or and !=, so it meets the stated feature test. | Not in the example list, but it has `not`/`!`, `or`/`||` and `!=`.
+X30	Erlang	yes	5	5	
+X30	Go	yes	5	5	
+X30	Swift	yes	5	5	
+X30	Objective-C	yes	5	5	
+X30	Dart	yes	5	5	
+X30	Rust	yes	5	5	
+X30	JavaScript	yes	5	5	
+X30	TypeScript	yes	5	5	
+X30	HTML	no	0	5	The page counts only the script part of single-file components. That script is JavaScript or TypeScript, so HTML markup itself is excluded.
+X30	CSS	no	0	5	
+X30	C	yes	5	5	
+X30	C++	yes	5	5	
+X30	R	yes	5	5	Not in the page's examples, but it has !, || and !=. | Not in the page's example list, but it has !, || and !=, so it meets the stated feature test. | Not in the example list, but it has `!`, `||` and `!=`.
+X31	C#	no	0	5	
+X31	F#	no	0	5	
+X31	Visual Basic .NET	no	0	5	
+X31	Java	no	0	5	
+X31	Kotlin	no	0	5	
+X31	Scala	no	0	5	
+X31	Python	no	0	5	
+X31	PHP	no	0	5	
+X31	Ruby	no	0	5	
+X31	Elixir	no	0	5	
+X31	Erlang	yes	5	5	
+X31	Go	no	0	5	
+X31	Swift	no	0	5	
+X31	Objective-C	no	0	5	
+X31	Dart	no	0	5	
+X31	Rust	no	0	5	
+X31	JavaScript	no	0	5	
+X31	TypeScript	no	0	5	
+X31	HTML	no	0	5	
+X31	CSS	no	0	5	
+X31	C	no	0	5	
+X31	C++	no	0	5	
+X31	R	no	0	5	
+X32	C#	yes	5	5	
+X32	F#	yes	5	5	
+X32	Visual Basic .NET	yes	5	5	
+X32	Java	no	0	5	
+X32	Kotlin	no	0	5	
+X32	Scala	no	0	5	
+X32	Python	no	0	5	
+X32	PHP	no	0	5	
+X32	Ruby	no	0	5	
+X32	Elixir	no	0	5	
+X32	Erlang	no	0	5	
+X32	Go	no	0	5	
+X32	Swift	no	0	5	
+X32	Objective-C	no	0	5	
+X32	Dart	no	0	5	
+X32	Rust	no	0	5	
+X32	JavaScript	no	0	5	
+X32	TypeScript	no	0	5	
+X32	HTML	no	0	5	
+X32	CSS	no	0	5	
+X32	C	no	0	5	
+X32	C++	no	0	5	
+X32	R	no	0	5	
