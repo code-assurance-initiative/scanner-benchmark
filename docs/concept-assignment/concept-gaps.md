@@ -1,19 +1,17 @@
 # Concept gaps
 
-## Concepts assigned to no scored dimension (34)
+## Concepts assigned to no scored dimension (31)
 
 - accessibility-checks-in-ci: Accessibility checks enforced
 - alt-text-quality: Alt text is meaningful
 - architecture-rules-unenforced: Architecture decisions not enforced
-- ci-secret-exposure: CI secret exposed to untrusted code
-- ci-token-excessive-permissions: CI job token broader than the job needs
 - compiled-code-size: Oversized compiled method bodies
 - container-missing-resource-requests: Workload without resource requests
 - dependency-release-cooldown-missing: Dependency updates adopted without a release-age cooldown
 - domain-event-never-handled: Domain event raised but never handled
 - environment-separation: Dev / test / prod configuration separation
 - event-schema-change-without-upcaster: Persisted event schema changed without an upcaster
-- form-error-not-associated: Form error not programmatically associated with its field
+- floating-promise: Floating promise / dropped asynchronous result
 - heading-and-label-text-quality: Heading and label text is descriptive
 - inconsistent-naming: Inconsistent naming
 - internal-api-inconsistency: Inconsistent internal API conventions
@@ -21,11 +19,10 @@
 - long-method: Overlong method or function
 - low-value-comments: Low-value or misleading comments
 - malicious-dependency: Known-malicious dependency
-- missing-input-validation: Business value accepted without the check its rule needs
-- missing-subresource-integrity: Third-party script or stylesheet loaded without integrity check
 - module-off-main-sequence: Module far from the main sequence (abstractness vs. instability)
 - non-idempotent-message-handler: Non-idempotent message handler
 - null-dereference: Possible null dereference
+- personal-data-inventory: Personal-data fields handled
 - pointless-catch-rethrow: Catch that only rethrows
 - primitive-obsession: Primitive obsession (missing value object)
 - react-hook-missing-dependency: Effect or memoised callback with a missing dependency

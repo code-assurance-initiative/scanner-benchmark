@@ -34,10 +34,15 @@ scanner's own grouping"), so two engines could count the same entry in different
 - **`taxonomy.json` concepts carry `dimensions`:** the scored CAI dimensions the concept evidences, an empty list where
   it evidences none. The assignment is CAI's, made by models, not by people: five fresh `claude-opus-5-5` sessions
   with no tools each voted on every concept, seeing batches of 12 concepts with their descriptions and every scored
-  dimension's name and *Property* section, and never an engine's mapping; the majority decides. 242 of the 276
-  concepts evidence at least one dimension, and 42 assignments were decided three votes to two. The record is in
+  dimension's name and *Property* section, and never an engine's mapping; the majority decides. The assignment in
+  the taxonomy is the second run, made after CAI corrected D29's *Property* section (CAI commit `f6b5478`): 245 of
+  the 276 concepts evidence at least one dimension, and 14 assignments were decided three votes to two. The two runs
+  differed on 40 concepts: 24 changed only in D29, in S1 (the dimension of web security controls) or in both, and
+  16 elsewhere. Between the runs only D29's
+  *Property* text changed, but it was part of every batch's prompt, so the runs do not separate the effect of that
+  change from the variance of five votes. The record is in
   [`docs/concept-assignment/`](concept-assignment/): every concept's votes, the assignments decided three to two, and
-  the concepts and dimensions left without a counterpart.
+  the concepts left without a dimension.
 - **A scored run's report carries `caiDimensions`:** per CAI dimension, matching re-run within the dimension, exactly as
   `dimensions` does for the engine's grouping. A dimension's entries are those whose concept the taxonomy assigns to it,
   plus every `"*"` clean region. Its results are those whose concepts the taxonomy assigns to it, so one finding counts
