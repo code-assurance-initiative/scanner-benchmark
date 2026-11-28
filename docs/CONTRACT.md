@@ -1,6 +1,29 @@
-# Harness contract (v1.9)
+# Harness contract (v1.10)
 
 The fixed interfaces between the parts of this harness. Change only with a version bump.
+
+## What changed in 1.10 (2026-11-26) — a withdrawn plant or trap
+
+A key may correct a plant or a trap without changing the unit's code. A `must-fire` or `must-not-fire` entry found
+wrong (by validation before a holdout is sealed, or by a dispute after reveal) is not deleted but relabelled
+`withdrawn`, keeping its one `concept`, its site and any `commit` or `subject`. Keys that use the label declare
+`schemaVersion` `"1.3"`; `validate` refuses it under 1.0-1.2. Other entries are corrected as before, by editing them:
+a clean region is narrowed or dropped, a score band or a not-applicable entry is dropped.
+
+- **What it does:** a `withdrawn` entry takes every result that would have matched it as a plant or trap: its concept
+  (with umbrella and family), its site within the line tolerance and scopes, its subject and its commit. Such a result
+  has the outcome `withdrawn`: it is neither a hit nor noise, and it is outside the result count, like
+  `summary-of-concept`. The report counts these results in a new summary figure, `withdrawn` (0 for a key without the
+  label), and gives the entry itself the outcome `withdrawn` with the results it took. The entry counts in no recall,
+  trap-resistance or noise figure.
+- **Precedence:** after plants and redundant hits (a result that finds a plant is still a hit), before traps, clean
+  regions and not-applicable concepts. So a result of the withdrawn entry's concept at its site is never charged noise,
+  even inside a clean region. A result of another concept, or outside the site, is matched as before and can still be
+  noise.
+- **Why:** without it, an engine that correctly reports a removed plant's defect, or a removed trap that was in fact a
+  defect, would be charged noise for code the key no longer describes.
+- **No outcome changes for keys without the label:** every key of schemaVersion 1.0-1.2, and every 1.3 key with no
+  `withdrawn` entry, scores exactly as under contract 1.9.
 
 ## What changed in 1.9 (2026-11-26) — CAI's dimensions come from the taxonomy, not from an engine's mapping
 

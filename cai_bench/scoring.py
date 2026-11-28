@@ -38,6 +38,7 @@ Precedence when one result could match several entries — the first that applie
   1. a `must-fire` entry it can be consumed by (one-to-one, key order, located entries before repository-level ones)
                                                                                                    -> tp
   2. a `must-fire` entry already consumed (another result on the same planted site)                -> redundant
+  2a. a `withdrawn` entry (contract 1.10)                                                          -> withdrawn
   3. a `must-not-fire` trap                                                                        -> trap-fp
   4. a `clean` region                                                                              -> clean-fp
   5. a `not-applicable` concept                                                                    -> na-fp
@@ -45,8 +46,8 @@ Precedence when one result could match several entries — the first that applie
      from the message), of a concept the key plants at located sites (contract 1.4)                -> summary-of-concept
   7. any other result of a concept the key covers                                                  -> unmatched-fp
   8. a result of a concept the key does not cover at all                                           -> uncovered
-Outcomes 3–5 and 7 are noise. `redundant` and `summary-of-concept` are neither hits nor noise (`summary-of-concept`
-is outside the result count). `uncovered` is reported, never counted as noise.
+Outcomes 3–5 and 7 are noise. `redundant`, `summary-of-concept` and `withdrawn` are neither hits nor noise
+(`summary-of-concept` and `withdrawn` are outside the result count). `uncovered` is reported, never counted as noise.
 
 Paths (contract 1.4): a result path made repository-relative (paths.repo_relative; the SARIF uriBaseId chain, the
 configured prefixes, a built-in checkout root, or the checkout directory named after the key's repo) is compared with
@@ -131,7 +132,7 @@ def _covers(entry, result, tol, whole_file=False):
     return lo - t <= result["line"] <= hi + t
 
 
-FAMILY_LABELS = ("must-fire", "must-not-fire")
+FAMILY_LABELS = ("must-fire", "must-not-fire", "withdrawn")
 
 # Dependency manifests and lock files (lower-case basenames). A dependency/licence/EOL result located in one of them
 # names its package in the message; the line is often 1 or the first reference, not the planted declaration.
@@ -504,6 +505,19 @@ class Matcher:
                     claim(i, "redundant", e, e["concept"], how)
                     ent_out[e["id"]]["redundant"].append(i)
 
+        # contract 1.10: a withdrawn entry (removed from the key, its code left in the unit) takes, before any trap,
+        # clean region or not-applicable concept, every result that would have matched it: neither a hit nor noise
+        wd = [e for e in self.entries if e["label"] == "withdrawn"]
+        wd = [e for e in wd if e["_file"]] + [e for e in wd if not e["_file"]]
+        for e in wd:
+            ent_out[e["id"]] = {"outcome": "withdrawn", "results": [], "redundant": []}
+        for i, r in enumerate(self.results):
+            if res_out[i] is None:
+                e, how = first(wd, r)
+                if e:
+                    claim(i, "withdrawn", e, e["concept"], how)
+                    ent_out[e["id"]]["results"].append(i)
+
         for label, outcome in (("must-not-fire", "trap-fp"), ("clean", "clean-fp"), ("not-applicable", "na-fp")):
             group = [e for e in self.entries if e["label"] == label]
             group = [e for e in group if e["_file"]] + [e for e in group if not e["_file"]]
@@ -595,7 +609,7 @@ def _ratio(n, d):
 def empty_counts():
     return {"tp": 0, "fn": 0, "fp": 0, "tn": 0, "trapFp": 0, "trapTn": 0,
             "results": 0, "noise": 0, "redundant": 0, "uncovered": 0, "summaryRows": 0, "summaryOfConcept": 0,
-            "fileLevelTp": 0}
+            "fileLevelTp": 0, "withdrawn": 0}
 
 
 def finish(c):
@@ -608,6 +622,8 @@ def finish(c):
 
 
 def add_entry(c, label, outcome, file_level=False):
+    if label == "withdrawn":  # contract 1.10: counts nowhere
+        return
     if label == "must-fire":
         c["tp" if outcome == "TP" else "fn"] += 1
         c["fileLevelTp"] += 1 if file_level else 0
@@ -626,6 +642,9 @@ def add_result(c, outcome):
         return
     if outcome == "summary-of-concept":  # contract 1.4: neither a hit nor noise, outside the result count
         c["summaryOfConcept"] += 1
+        return
+    if outcome == "withdrawn":  # contract 1.10: a result on a withdrawn entry's site: neither a hit nor noise
+        c["withdrawn"] += 1
         return
     c["results"] += 1
     if outcome in NOISE:
@@ -770,7 +789,7 @@ def score_bands(entries, scores, mapping):
 
 # --- the whole run --------------------------------------------------------------------------------------------------
 
-CONTRACTS = ("1.4", "1.5", "1.6", "1.7", "1.8", "1.9")
+CONTRACTS = ("1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "1.10")
 
 
 def score(key, results, mapping, scores=None, contract=None, taxonomy=None, source=None):

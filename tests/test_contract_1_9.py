@@ -6,7 +6,7 @@ from cai_bench import CONTRACT_VERSION
 from cai_bench.engine_report import _rows
 from cai_bench.mapping import Mapping
 from cai_bench.sarif import read_results
-from cai_bench.scoring import NO_CAI_DIMENSION, score
+from cai_bench.scoring import CONTRACTS, NO_CAI_DIMENSION, score
 from cai_bench.taxonomy import concept_dimensions
 from tests.helpers import key, mf, mnf, res, sarif
 
@@ -37,7 +37,7 @@ class CaiDimensions(unittest.TestCase):
                      mnf("TRAP", "sql-injection", "src/c.cs", [7, 7]))
 
     def test_the_contract_is_1_9(self):
-        self.assertEqual(CONTRACT_VERSION, "1.9")
+        self.assertIn("1.9", CONTRACTS)
 
     def test_rows_follow_the_taxonomy_not_the_mapping(self):
         r = run(self.k, res("SQLI", "src/a.cs", 10), res("HDR", "src/b.cs", 5))
