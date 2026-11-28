@@ -833,6 +833,47 @@
           }
         ]
       }
+    },
+    {
+      "set": "holdout-2027",
+      "repository": "code-assurance-initiative/holdout-2027 (private until reveal, 15 July 2027)",
+      "methodFile": "docs/PROTOCOL.md",
+      "methodCommit": "3288a046cacb208db65bb2e858a125fe83ff03e5",
+      "methodSha256": "bfc46a7153ed098dbf216d970ae00881d6fb4213c5a1f0039b7c18b9470b8a38",
+      "publishedCopy": "docs/preregistrations/holdout-2027",
+      "inputs": {
+        "README.md": "6cb02bb59a55a23e8a7d5fbdb553b1ed1acf16f75039346341ffe5a75ae48de6",
+        "research/catalogue-review.json": "e8188600252d3825eab8e804fa561631dbe2c0155a248bcb57bd0221b47ca6cf",
+        "research/categories.json": "315d7d6f6a65a42378e0b304fc73d2cfca46fb784d319f9f040d428af90e1ae6",
+        "tools/catalogue.py": "daddea45676e38bf739e74fd331f8b7992708be02279623be4ed92f5058994df",
+        "tools/cell_table.py": "85ce0b5709c72e340a6c71fa2bd6579417b9369d1aef90fd85166b5c1c2e261d",
+        "tools/concept_assign.py": "5cc24ddfc36c9d7ad38d06e161cb94d082881caf19aa39b539de0b1d6447f049",
+        "tools/derive_quota.py": "9d68745ef1058943ced5bbc712023104a693528b92368c5b070842fa70e5709a",
+        "tools/sample_draw.py": "6f4d5f366f709f3e5167a965256fe9ddd06f8c4d6febc788482a9bbc30a1233c",
+        "tools/text_judge.py": "626f29a92878c2321a2ca8458ad01cda735cf155b5b0e76d34dcb212b00ca394",
+        "docs/PROTOCOL.md": "bfc46a7153ed098dbf216d970ae00881d6fb4213c5a1f0039b7c18b9470b8a38",
+        "docs/cell-table-gaps.md": "0493b880f9227fa2cfd04587770ab33aef521ced1de6a02abae343fb84032aaa",
+        "docs/cell-table.tsv": "f1b696ce7278739ff693eea1e1275591839e8671fbf5f2f5871b4bf4bd107974",
+        "docs/concept-assignment-gaps.md": "9c97cab094e8d8b26cb00ba815495aaca957e3654f1657f45b108c65eb57a968",
+        "docs/concept-assignment.tsv": "bf02b50f1c7f063c732d500f13efcaafa7f2022ff954955c6383bbc659e0135a",
+        "docs/concept-gaps.md": "08b50fbabb845f6ce76c41581e49db140a80f3c88ae5feb37498e3356e417ef8",
+        "docs/levels.tsv": "a0485247395ec60dd7fcdb6ddb75f3369f969fa3367e8ba0c1318e84368b591c",
+        "docs/quota.json": "0b087ceef0b3e25eccc0a1d5e30fcdb35371776a979a05f097479a3add5ba506"
+      },
+      "taxonomy": {
+        "commit": "d1859ca",
+        "sha256": "f745c22c0f061373a251951239a452a4edb794217d135d43e56bcbb3f9c0da18"
+      },
+      "harness": {
+        "commit": "d1859ca",
+        "contract": "1.10"
+      },
+      "dimensionPages": {
+        "repository": "code-assurance-initiative/CodeAssuranceIndex",
+        "commit": "f6b5478b0a82aca594f74e895707d14bd6bbe1e0"
+      },
+      "committedAt": "2026-11-28T17:32:14+01:00",
+      "note": "protocol seal: the protocol and every pre-registered input published in full here; units, keys and results private until reveal"
     }
   ]
 }
